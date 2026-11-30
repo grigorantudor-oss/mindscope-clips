@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>How surgeons rebuild a torn ACL</title>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/three.min.js"></script>
+<script src="assets/data.js"></script>
+<style>
+@font-face{font-family:'Rubik';src:url('assets/fonts/Rubik-VF.ttf') format('truetype');font-weight:300 900;font-style:normal}
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#03060c;font-family:'Rubik',sans-serif;color:#eaf6ff}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#03060c}
+.layer{position:absolute;inset:0;width:1080px;height:1920px;pointer-events:none}
+/* ---------- background ---------- */
+#bg-rad{background:radial-gradient(ellipse 70% 45% at 50% 40%,#0d2440 0%,#071427 45%,#03060c 100%)}
+#bg-grid{opacity:.35}
+#bg-dots .d{position:absolute;width:6px;height:6px;border-radius:50%;background:#5fd0ff;box-shadow:0 0 14px #5fd0ff;opacity:.35}
+#vig{background:radial-gradient(ellipse 80% 60% at 50% 42%,transparent 55%,rgba(0,0,0,.75) 100%)}
+#grain{opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>");mix-blend-mode:screen}
+/* ---------- 3D ---------- */
+#knee-glow{position:absolute;left:0;top:0;width:1080px;height:1920px;filter:blur(16px) brightness(1.7) saturate(1.4);mix-blend-mode:screen;opacity:.85}
+#knee-gl{position:absolute;left:0;top:0;width:1080px;height:1920px}
+/* ---------- anchored 3D labels ---------- */
+.lab{position:absolute;width:0;height:0;opacity:0}
+.lab .dot{position:absolute;left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 0 18px 4px rgba(127,227,255,.9)}
+.lab .ln{position:absolute;top:-1.5px;height:3px;background:linear-gradient(90deg,rgba(255,255,255,.9),rgba(127,227,255,.4));transform-origin:left center}
+.lab .bx{position:absolute;top:-34px;white-space:nowrap;padding:12px 22px;border-radius:14px;background:rgba(6,16,30,.82);border:2px solid rgba(127,227,255,.75);font-weight:700;font-size:34px;letter-spacing:1px;box-shadow:0 0 30px rgba(63,200,255,.25)}
+.lab .bx small{display:block;font-size:22px;font-weight:500;color:#9fd8f2;letter-spacing:2px;margin-top:2px}
+.lab.r .ln{left:0;width:110px}.lab.r .bx{left:110px}
+.lab.l .ln{right:0;width:110px;transform-origin:right center;left:auto}.lab.l .bx{right:110px}
+.lab.up .bx{top:-150px}.lab.up .ln{transform:rotate(-50deg)}
+.lab.hot .dot{background:#ffd6c8;box-shadow:0 0 22px 6px rgba(255,90,60,.9)}
+.lab.hot .bx{border-color:#ff6a3d;box-shadow:0 0 34px rgba(255,90,60,.35)}
+.lab.gold .bx{border-color:#ffc24b;box-shadow:0 0 34px rgba(255,194,75,.35)}
+.lab.gold .dot{box-shadow:0 0 22px 6px rgba(255,194,75,.9)}
+/* ---------- generic overlay bits ---------- */
+.ov{position:absolute;inset:0;opacity:0}
+.chip{position:absolute;padding:14px 28px;border-radius:999px;font-weight:800;font-size:38px;letter-spacing:2px;white-space:nowrap;background:rgba(6,16,30,.85);border:2.5px solid #7fe3ff;box-shadow:0 0 34px rgba(63,200,255,.3)}
+.chip.hot{border-color:#ff4d5e;color:#ffd9dc;box-shadow:0 0 40px rgba(255,59,78,.45)}
+.chip.gold{border-color:#ffc24b;color:#fff1cf;box-shadow:0 0 40px rgba(255,194,75,.4)}
+.stamp{position:absolute;left:50%;transform:translateX(-50%);font-weight:900;font-size:96px;letter-spacing:4px;color:#ff4d5e;text-shadow:0 0 40px rgba(255,59,78,.8),0 6px 0 #3a0710;white-space:nowrap}
+.hud-title{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:46px;letter-spacing:6px;color:#9fe9ff}
+/* leg scene */
+#ov-leg svg{position:absolute;left:0;top:0}
+/* build scene */
+.card{position:absolute;top:470px;width:430px;height:600px;border-radius:30px;background:linear-gradient(180deg,rgba(14,34,58,.92),rgba(6,14,26,.92));border:2.5px solid rgba(127,227,255,.55);box-shadow:0 0 40px rgba(63,200,255,.18);overflow:hidden}
+.card .t{position:absolute;left:0;right:0;bottom:34px;text-align:center;font-weight:800;font-size:40px;letter-spacing:2px}
+.card .t small{display:block;font-size:26px;font-weight:500;color:#9fd8f2;letter-spacing:1px;margin-top:6px}
+#card-l{left:90px}#card-r{left:560px}
+/* camera view */
+#scopeview{position:absolute;left:560px;top:250px;width:400px;height:400px;border-radius:50%;overflow:hidden;border:5px solid #cfe9ff;box-shadow:0 0 0 10px rgba(6,16,30,.85),0 0 60px rgba(127,227,255,.5)}
+#scopeview .in{position:absolute;inset:0;background:radial-gradient(circle at 46% 44%,#ffd2b8 0%,#e98a73 30%,#9b3b3b 62%,#2a0b10 100%)}
+#scopelabel{position:absolute;left:600px;top:670px;font-weight:700;font-size:30px;letter-spacing:3px;color:#cfe9ff}
+#scopelabel b{display:inline-block;width:16px;height:16px;border-radius:50%;background:#ff3b4e;margin-right:10px;box-shadow:0 0 12px #ff3b4e}
+/* timeline */
+#tl-panel{position:absolute;left:90px;top:240px;width:900px;height:250px;border-radius:30px;background:rgba(6,16,30,.85);border:2.5px solid rgba(127,227,255,.5)}
+#tl-panel .ttl{position:absolute;left:40px;top:28px;font-weight:800;font-size:36px;letter-spacing:2px}
+#tl-bar{position:absolute;left:40px;top:110px;width:820px;height:22px;border-radius:11px;background:#122437;overflow:hidden}
+#tl-fill{width:100%;height:100%;background:linear-gradient(90deg,#fff0e0,#ffb28a 45%,#ff6a3d);transform-origin:left center;transform:scaleX(0)}
+.tl-tick{position:absolute;top:146px;font-size:22px;color:#8fb6cc;transform:translateX(-50%);font-weight:500}
+.tl-stage{position:absolute;top:192px;font-size:26px;font-weight:700;white-space:nowrap;opacity:0}
+/* months */
+#mo-num{position:absolute;left:0;right:0;top:470px;text-align:center;font-weight:900;font-size:290px;line-height:1;background:linear-gradient(180deg,#ffe08a,#ff9a3d 60%,#ff5a3d);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 40px rgba(255,150,60,.45))}
+#mo-unit{position:absolute;left:0;right:0;top:780px;text-align:center;font-weight:900;font-size:110px;letter-spacing:14px;color:#fff}
+#mo-sub{position:absolute;left:0;right:0;top:920px;text-align:center;font-weight:500;font-size:40px;color:#bfe6f7}
+.cal{position:absolute;top:300px;width:58px;height:64px;border-radius:10px;border:3px solid #7fe3ff;background:rgba(6,16,30,.8)}
+.cal:before{content:'';position:absolute;left:0;right:0;top:0;height:16px;background:#ff4d5e;border-radius:6px 6px 0 0}
+/* follow */
+#fo-btn{position:absolute;left:50%;top:640px;transform:translateX(-50%);padding:30px 70px;border-radius:999px;background:#ff2e44;font-weight:900;font-size:76px;letter-spacing:4px;color:#fff;box-shadow:0 0 70px rgba(255,46,68,.6);white-space:nowrap}
+#fo-sub{position:absolute;left:0;right:0;top:820px;text-align:center;font-weight:800;font-size:54px;letter-spacing:3px}
+#fo-logo{position:absolute;left:0;right:0;top:940px;text-align:center;font-weight:800;font-size:40px;letter-spacing:12px;color:#7fe3ff}
+/* flash */
+#flash{position:absolute;inset:0;background:#fff;opacity:0;mix-blend-mode:screen}
+#redflash{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(255,59,78,.55),rgba(255,59,78,0) 60%);opacity:0}
+/* captions */
+#caps{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.cg{position:absolute;left:90px;right:90px;top:1155px;text-align:center;font-weight:700;font-size:58px;line-height:1.15;opacity:0;color:#fff;
+  text-shadow:0 0 2px #000,0 3px 0 #000,0 -2px 0 #000,3px 0 0 #000,-3px 0 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000,-2px -2px 0 #000,0 8px 18px rgba(0,0,0,.7)}
+.cg.p{color:#ffb3d9}
+.cg span{display:inline-block;margin:0 .12em}
+#you{position:absolute;left:50%;top:1068px;transform:translateX(-50%);padding:8px 24px 8px 10px;border-radius:999px;background:rgba(255,120,190,.18);border:2.5px solid #ff8fc7;font-weight:800;font-size:30px;letter-spacing:3px;color:#ffd6ec;opacity:0;white-space:nowrap}
+#you i{display:inline-block;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#ffd6ec 0 28%,transparent 29%),radial-gradient(circle at 50% 100%,#ffd6ec 0 45%,transparent 46%);background-color:#ff6fb3;vertical-align:middle;margin-right:12px}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="46.53" data-width="1080" data-height="1920">
+
+  <div id="bg" class="layer clip" data-start="0" data-duration="46.53" data-track-index="0">
+    <div id="bg-rad" class="layer"></div>
+    <svg id="bg-grid" class="layer" viewBox="0 0 1080 1920"><g id="gridlines" stroke="#2b6f99" stroke-width="1.5" fill="none"></g></svg>
+    <div id="bg-dots" class="layer"></div>
+  </div>
+
+  <div id="gl3d" class="layer clip" data-start="0" data-duration="46.53" data-track-index="1">
+    <canvas id="knee-glow" width="270" height="480"></canvas>
+    <canvas id="knee-gl" width="1080" height="1920"></canvas>
+  </div>
+
+  <div id="ovs" class="layer clip" data-start="0" data-duration="46.53" data-track-index="2">
+    <!-- anchored labels -->
+    <div class="lab r" id="lab-femur" data-anchor="femur"><div class="dot"></div><div class="ln"></div><div class="bx">THIGH BONE<small>FEMUR</small></div></div>
+    <div class="lab r" id="lab-tibia" data-anchor="tibia"><div class="dot"></div><div class="ln"></div><div class="bx">SHIN BONE<small>TIBIA</small></div></div>
+    <div class="lab r hot" id="lab-acl" data-anchor="acl"><div class="dot"></div><div class="ln"></div><div class="bx">ACL<small>THE ROPE</small></div></div>
+    <div class="lab r hot" id="lab-torn" data-anchor="acl"><div class="dot"></div><div class="ln"></div><div class="bx">TORN ENDS<small>PULLING BACK</small></div></div>
+    <div class="lab l gold up" id="lab-tunT" data-anchor="tunT"><div class="dot"></div><div class="ln"></div><div class="bx">TUNNEL 1<small>SHIN BONE</small></div></div>
+    <div class="lab r gold up" id="lab-tunF" data-anchor="tunF"><div class="dot"></div><div class="ln"></div><div class="bx">TUNNEL 2<small>THIGH BONE</small></div></div>
+    <div class="lab r" id="lab-graft" data-anchor="graft"><div class="dot"></div><div class="ln"></div><div class="bx">NEW TENDON<small>THE GRAFT</small></div></div>
+    <div class="lab l" id="lab-scope" data-anchor="scope"><div class="dot"></div><div class="ln"></div><div class="bx">CAMERA<small>ARTHROSCOPE</small></div></div>
+
+    <!-- hook -->
+    <div class="ov" id="ov-snap"><div class="stamp" style="top:300px">SNAP.</div></div>
+
+    <!-- leg: steal a tendon -->
+    <div class="ov" id="ov-leg">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920">
+        <defs>
+          <linearGradient id="legfill" x1="0" x2="1"><stop offset="0" stop-color="#0c2238"/><stop offset="1" stop-color="#123456"/></linearGradient>
+          <filter id="gl"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <g id="leg" transform="translate(40,40)">
+          <path id="legpath" d="M560 250 C600 330 610 520 592 700 C586 790 612 840 612 885 C612 930 598 960 592 1000 C578 1120 566 1300 560 1455 C600 1480 690 1505 760 1530 C770 1550 765 1572 752 1578 L505 1578 C485 1560 482 1520 492 1455 C470 1330 440 1220 432 1090 C428 1010 462 960 470 920 C452 820 430 700 424 560 C418 430 410 330 440 250 Z"
+            fill="url(#legfill)" stroke="#7fe3ff" stroke-width="5" filter="url(#gl)" opacity=".95"/>
+          <path d="M520 300 C540 520 540 700 548 860" stroke="#3fa9d8" stroke-width="22" stroke-linecap="round" fill="none" opacity=".35"/>
+          <path d="M540 960 C532 1150 524 1300 520 1440" stroke="#3fa9d8" stroke-width="20" stroke-linecap="round" fill="none" opacity=".35"/>
+          <ellipse cx="606" cy="885" rx="22" ry="34" fill="#3fa9d8" opacity=".45"/>
+          <path id="hamstring" d="M444 640 C452 760 470 850 480 905 C486 940 500 968 512 990" stroke="#ff6a3d" stroke-width="16" stroke-linecap="round" fill="none" filter="url(#gl)"/>
+          <path id="strip" style="opacity:0" d="M444 640 C452 760 470 850 480 905 C486 940 500 968 512 990" stroke="#ffe3d0" stroke-width="10" stroke-linecap="round" fill="none" filter="url(#gl)"/>
+        </g>
+      </svg>
+      <div class="chip hot" id="leg-chip" style="left:620px;top:690px">TENDON</div>
+      <div class="hud-title" style="top:250px">FROM YOUR OWN LEG</div>
+      <div id="qmark" style="position:absolute;left:250px;top:560px;font-weight:900;font-size:220px;color:#ff8fc7;text-shadow:0 0 40px rgba(255,111,179,.8);opacity:0">?!</div>
+    </div>
+
+    <!-- tear: HUD -->
+    <div class="ov" id="ov-tear">
+      <div class="chip" id="ch-fluid" style="left:90px;top:300px">JOINT FLUID</div>
+      <div class="chip hot" id="ch-clot" style="left:90px;top:400px">NO CLOT = NO HEALING</div>
+    </div>
+
+    <!-- build: graft options -->
+    <div class="ov" id="ov-build">
+      <div class="hud-title" style="top:270px">BUILD A NEW ACL</div>
+      <div class="hud-title" style="top:340px;font-size:30px;color:#bfe6f7;letter-spacing:3px">THE GRAFT COMES FROM...</div>
+      <div class="card" id="card-l">
+        <svg width="430" height="470" viewBox="300 230 440 860" preserveAspectRatio="xMidYMid meet">
+          <g>
+            <path d="M560 250 C600 330 610 520 592 700 C586 790 612 840 612 885 C612 930 598 960 592 1000 C578 1120 566 1300 560 1455 L495 1455 C470 1330 440 1220 432 1090 C428 1010 462 960 470 920 C452 820 430 700 424 560 C418 430 410 330 440 250 Z" fill="#0c2238" stroke="#7fe3ff" stroke-width="7"/>
+            <path class="hl" d="M444 640 C452 760 470 850 480 905 C486 940 500 968 512 990" stroke="#ff6a3d" stroke-width="22" stroke-linecap="round" fill="none"/>
+          </g>
+        </svg>
+        <div class="t">HAMSTRING<small>back of the thigh</small></div>
+      </div>
+      <div class="card" id="card-r">
+        <svg width="430" height="470" viewBox="380 700 330 420" preserveAspectRatio="xMidYMid meet">
+          <g>
+            <path d="M560 500 C600 600 600 720 592 790 C586 830 612 850 612 885 C612 930 598 960 592 1000 C582 1080 574 1160 568 1240 L470 1240 C462 1160 446 1100 440 1040 C436 1000 462 960 470 920 C452 820 430 700 430 500 Z" fill="#0c2238" stroke="#7fe3ff" stroke-width="7"/>
+            <ellipse cx="606" cy="880" rx="26" ry="40" fill="#3fa9d8" opacity=".7"/>
+            <path class="hl" d="M604 922 C602 950 600 975 596 1000" stroke="#ff6a3d" stroke-width="22" stroke-linecap="round" fill="none"/>
+          </g>
+        </svg>
+        <div class="t">PATELLAR TENDON<small>just below the kneecap</small></div>
+      </div>
+    </div>
+
+    <!-- camera -->
+    <div class="ov" id="ov-cam">
+      <div id="scopeview"><div class="in"></div>
+        <svg width="400" height="400" viewBox="0 0 400 400" style="position:absolute;left:0;top:0">
+          <g id="stumps" stroke="#ffe2d4" stroke-width="7" stroke-linecap="round" fill="none" opacity=".85">
+            <path d="M150 400 C160 330 140 290 170 240"/><path d="M175 400 C182 330 170 300 196 252"/><path d="M200 400 C206 340 214 300 205 250"/>
+            <path d="M228 400 C224 330 240 300 232 262"/><path d="M250 400 C252 345 268 310 262 270"/>
+          </g>
+          <circle cx="200" cy="200" r="196" fill="none" stroke="rgba(0,0,0,.6)" stroke-width="40"/>
+        </svg>
+      </div>
+      <div id="scopelabel"><b></b>CAMERA VIEW</div>
+      <div id="cuts" style="position:absolute;left:0;top:0;width:1080px;height:1920px"></div>
+    </div>
+
+    <!-- fix -->
+    <div class="ov" id="ov-fix"><div class="chip gold" id="ch-screws" style="left:600px;top:300px">+ 2 SCREWS</div></div>
+
+    <!-- recovery timeline -->
+    <div class="ov" id="ov-time">
+      <div id="tl-panel">
+        <div class="ttl">TENDON <span style="color:#ff8a5c">→</span> LIGAMENT</div>
+        <div id="tl-bar"><div id="tl-fill"></div></div>
+        <div id="tl-ticks"></div>
+        <div class="tl-stage" id="st1" style="left:40px;color:#fff0e0">CELLS DIE BACK</div>
+        <div class="tl-stage" id="st2" style="left:330px;color:#ffb28a">NEW BLOOD VESSELS</div>
+        <div class="tl-stage" id="st3" style="left:660px;color:#ff7a50">REMODELS</div>
+      </div>
+    </div>
+
+    <!-- months -->
+    <div class="ov" id="ov-months">
+      <div id="cals"></div>
+      <div id="mo-num">9–12</div>
+      <div id="mo-unit">MONTHS</div>
+      <div id="mo-sub">before most athletes play again</div>
+    </div>
+
+    <!-- follow -->
+    <div class="ov" id="ov-follow">
+      <div id="fo-btn">FOLLOW</div>
+      <div id="fo-sub">for more body science</div>
+      <div id="fo-logo">MIND SCOPE</div>
+    </div>
+
+    <div id="redflash"></div>
+    <div id="flash"></div>
+  </div>
+
+  <div id="caps" class="layer clip" data-start="0" data-duration="46.53" data-track-index="3">
+    <div id="you"><i></i>YOU</div>
+  </div>
+
+  <div class="layer clip" id="grainwrap" data-start="0" data-duration="46.53" data-track-index="4">
+    <div id="grain" class="layer"></div>
+    <div id="vig" class="layer"></div>
+  </div>
+
+  <audio id="mix" data-start="0" data-duration="46.53" data-track-index="5" src="assets/mix.wav" data-volume="1"></audio>
+</div>
+
+<script>
+// ---------- 3D keyframes from the narration cues ----------
+(function () {
+  const c = T.cue, END = T.dur, TAU = Math.PI * 2;
+  const H = [0.55, 0.06, 14.2, 0.0, -0.6, 0];
+  const K = {};
+  const add = (p, ...ks) => { (K[p] = K[p] || []).push(...ks); };
+  const step = (p, t, from, to) => add(p, [t - 0.002, from, 'l'], [t, to, 'l']);
+  // camera
+  add('cam', [0, H], [c.snap, [0.5, 0.06, 12.8, 0, -0.5, 0], 'o'], [c.legIn + 0.3, [0.25, 0.1, 11.8, 0, -0.45, 0], 's']);
+  step('cam', c.legOut, [0.25, 0.1, 11.8, 0, -0.45, 0], [1.45, 0.05, 13.0, 0, -0.65, 0]);
+  add('cam', [c.tears - 0.45, [1.25, 0.08, 12.2, 0, -0.6, 0], 's'], [c.tears + 0.15, [0.4, 0.12, 7.4, 0.08, -0.15, 0], 'o'],
+      [c.buildIn, [0.0, 0.14, 7.0, 0.08, -0.15, 0], 's']);
+  step('cam', c.buildOut, [0.0, 0.14, 7.0, 0.08, -0.15, 0], [0.2, 0.08, 12.0, 0, -0.55, 0]);
+  add('cam', [c.drill0 - 0.05, [0.08, 0.06, 11.2, 0, -0.55, 0], 's'], [c.drill0 + 0.7, [-0.7, 0.1, 11.6, 0, -0.6, 0], 's'],
+      [c.pull, [-0.95, 0.1, 11.0, 0, -0.55, 0], 's'], [c.lock, [-0.6, 0.12, 10.0, 0, -0.4, 0], 's'], [c.thatsit, [-0.85, 0.1, 10.8, 0, -0.5, 0], 's'],
+      [c.next, [-0.4, 0.08, 13.6, 0, -0.75, 0], 'o'], [c.months, [0.3, 0.08, 13.0, 0, -0.75, 0], 's']);
+  step('cam', c.loopQ - 0.4, [0.3, 0.08, 13.0, 0, -0.75, 0], [0.62, 0.06, 15.2, 0, -0.62, 0]);
+  add('cam', [END, H, 'l']);
+  add('spin', [c.next, 0], [c.months + 0.5, TAU, 's']);
+  // ACL states
+  add('tear', [c.snap - 0.01, 0], [c.snap + 0.22, 1, 'o']); step('tear', c.legOut - 0.05, 1, 0);
+  add('tear', [c.tears - 0.01, 0], [c.tears + 0.3, 1, 'o']); step('tear', c.follow + 0.4, 1, 0);
+  add('shrink', [c.shrink - 0.05, 0], [c.shrink + 1.3, 1, 's']); step('shrink', c.follow + 0.4, 1, 0);
+  add('acl', [0, 1]); step('acl', c.buildIn + 0.6, 1, 0); step('acl', c.follow + 0.4, 0, 1);
+  add('slide', [c.slide - 0.1, 0], [c.slide + 0.3, 0.45, 'o'], [c.slide + 0.65, 0.06, 's'], [c.slide + 1.0, 0.45, 'o'], [c.slide + 1.4, 0.04, 's']);
+  add('aclGlow', [c.snap - 0.05, 0], [c.snap + 0.08, 1, 'l'], [c.snap + 0.9, 0, 'o'], [c.rope - 0.1, 0], [c.rope + 0.3, 0.7], [c.rope + 1.4, 0.2],
+      [c.slide + 0.2, 0.2], [c.slide + 0.4, 1], [c.slide + 0.8, 0.3], [c.slide + 1.1, 1], [c.slide + 1.6, 0.2], [c.tears, 0.2], [c.tears + 0.1, 1, 'l'], [c.tears + 1.2, 0.1, 'o']);
+  add('shake', [c.snap - 0.01, 0], [c.snap + 0.04, 1, 'l'], [c.snap + 0.7, 0, 'o'], [c.tears - 0.01, 0], [c.tears + 0.04, 0.8, 'l'], [c.tears + 0.6, 0, 'o'],
+      [c.screws - 0.01, 0], [c.screws + 0.04, 0.35, 'l'], [c.screws + 0.45, 0, 'o'], [c.wait - 0.01, 0], [c.wait + 0.03, 0.4, 'l'], [c.wait + 0.35, 0, 'o']);
+  K.shake.sort((a, b) => a[0] - b[0]);
+  add('fluid', [c.fluid - 0.1, 0], [c.fluid + 0.6, 1], [c.buildIn, 1], [c.buildIn + 0.4, 0]);
+  add('clot', [c.clot - 0.2, 0], [c.clot + 0.3, 1], [c.forming + 0.15, 1], [c.forming + 0.9, 0]);
+  add('clotGather', [c.clot - 0.2, 0], [c.forming, 0.78, 's'], [c.forming + 0.8, 0, 'o']);
+  add('bones', [c.tears - 0.2, 1], [c.tears + 0.4, 0.62], [c.buildIn, 0.62], [c.buildIn + 0.5, 1]);
+  add('pcl', [c.tears - 0.2, 1], [c.tears + 0.4, 0.4], [c.follow, 0.4], [c.follow + 0.5, 1]);
+  // surgery
+  add('scope', [c.camera - 0.15, 0], [c.camera + 0.8, 1, 'o'], [c.shin, 1], [c.shin + 0.7, 0, 'i']);
+  add('drillShow', [c.drill0 - 0.1, 0], [c.drill0 + 0.25, 1, 'o'], [c.pull, 1], [c.pull + 0.4, 0, 'i']);
+  add('drill', [c.drill0, 0], [c.shin + 0.25, 0.42, 's'], [c.thigh, 0.44], [c.thigh + 0.65, 1.0, 's'], [c.pull, 1.0], [c.pull + 0.4, 0.55, 'i']);
+  add('tunnel', [c.drill0, 0], [c.shin + 0.25, 0.42, 's'], [c.thigh, 0.44], [c.thigh + 0.65, 1.0, 's']); step('tunnel', c.follow + 0.4, 1, 0);
+  add('tunOp', [c.year - 0.2, 1], [c.ligament + 0.4, 0.18, 's']); step('tunOp', c.follow + 0.4, 0.18, 1);
+  add('debris', [c.drill0 + 0.2, 0], [c.drill0 + 0.45, 1], [c.shin + 0.25, 1], [c.shin + 0.5, 0.2], [c.thigh, 0.2], [c.thigh + 0.15, 1], [c.thigh + 0.65, 1], [c.thigh + 0.95, 0]);
+  add('graft', [c.pull + 0.15, 0], [c.through + 0.35, 1, 's']); step('graft', c.follow + 0.4, 1, 0);
+  add('graftGlow', [c.screws - 0.1, 0], [c.screws + 0.1, 1, 'l'], [c.screws + 1.0, 0.2, 'o'], [c.ligament - 0.3, 0.2], [c.ligament + 0.2, 1], [c.months + 0.4, 0.2]);
+  add('screws', [c.lock - 0.05, 0], [c.screws + 0.55, 1, 's']); step('screws', c.follow + 0.4, 1, 0);
+  add('graftLig', [c.year - 0.4, 0], [c.ligament + 0.4, 1, 's']); step('graftLig', c.follow + 0.4, 1, 0);
+  // visibility of the whole 3D layer
+  add('glOp', [0, 1], [c.legIn, 1], [c.legIn + 0.35, 0, 'i'], [c.legOut - 0.05, 0], [c.legOut + 0.4, 1, 'o'], [c.buildIn, 1], [c.buildIn + 0.4, 0.06, 'i'],
+      [c.buildOut, 0.06], [c.buildOut + 0.45, 1, 'o'], [c.months - 0.1, 1], [c.months + 0.35, 0.28], [c.follow - 0.1, 0.28], [c.follow + 0.25, 0, 'i'],
+      [c.loopQ - 0.45, 0], [c.loopQ + 0.1, 1, 'o']);
+  Object.values(K).forEach(k => k.sort((a, b) => a[0] - b[0]));
+  window.KNEE = { keys: K };
+})();
+</script>
+<script src="assets/knee3d.js"></script>
+<script>
+(function () {
+  const c = T.cue, END = T.dur;
+  const tl = gsap.timeline({ paused: true });
+  const R = (i) => { const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
+
+  // ---------- background ----------
+  const g = document.getElementById('gridlines'); let gl = '';
+  for (let i = -8; i <= 8; i++) gl += `<line x1="${540 + i * 70}" y1="1100" x2="${540 + i * 260}" y2="1920"/>`;
+  for (let j = 0; j < 9; j++) { const y = 1100 + Math.pow(j / 8, 1.8) * 820; gl += `<line x1="0" y1="${y}" x2="1080" y2="${y}" opacity="${0.3 + j * 0.08}"/>`; }
+  g.innerHTML = gl;
+  const dots = document.getElementById('bg-dots');
+  for (let i = 0; i < 28; i++) { const d = document.createElement('div'); d.className = 'd'; d.style.left = (R(i) * 1080) + 'px'; d.style.top = (R(i + 40) * 1920) + 'px';
+    d.style.transform = `scale(${0.5 + R(i + 80)})`; dots.appendChild(d); }
+  tl.fromTo('#bg-dots .d', { y: 0 }, { y: -260, duration: END, ease: 'none', stagger: { each: 0, from: 'random' } }, 0);
+  tl.fromTo('#bg-grid', { y: 0 }, { y: 70, duration: END, ease: 'none' }, 0);
+  tl.fromTo('#grain', { backgroundPosition: '0px 0px' }, { backgroundPosition: '480px 960px', duration: END, ease: 'steps(400)' }, 0);
+
+  // ---------- labels (anchored to the 3D model) ----------
+  function lab(id, t0, t1, ease) {
+    tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: 'power2.out' }, t0);
+    tl.fromTo(id + ' .ln', { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: ease || 'expo.out' }, t0 + 0.05);
+    tl.fromTo(id + ' .bx', { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2)' }, t0 + 0.18);
+    tl.to(id, { opacity: 0, duration: 0.2, ease: 'power1.in' }, t1);
+  }
+  lab('#lab-acl', c.snap + 0.25, c.legIn - 0.05);
+  lab('#lab-femur', c.legOut + 0.45, c.tears - 0.45, 'power3.out');
+  lab('#lab-tibia', c.legOut + 0.75, c.tears - 0.45, 'circ.out');
+  lab('#lab-acl', c.rope - 0.05, c.tears - 0.45);
+  lab('#lab-torn', c.shrink + 0.2, c.buildIn - 0.05);
+  lab('#lab-scope', c.camera + 0.6, c.drill0 + 0.6);
+  lab('#lab-tunT', c.shin, c.pull + 0.3, 'power4.out');
+  lab('#lab-tunF', c.thigh + 0.1, c.pull + 0.3);
+  lab('#lab-graft', c.through + 0.2, c.thatsit - 0.1);
+
+  // ---------- hook: SNAP ----------
+  tl.fromTo('#ov-snap', { opacity: 0 }, { opacity: 1, duration: 0.05 }, c.snap + 0.02);
+  tl.fromTo('#ov-snap .stamp', { scale: 2.4, rotation: -8 }, { scale: 1, rotation: -4, duration: 0.28, ease: 'back.out(3)' }, c.snap + 0.02);
+  tl.to('#ov-snap', { opacity: 0, duration: 0.25, ease: 'power1.in' }, c.snap + 1.3);
+  tl.fromTo('#redflash', { opacity: 0 }, { opacity: 1, duration: 0.06, ease: 'none' }, c.snap);
+  tl.to('#redflash', { opacity: 0, duration: 0.6, ease: 'power2.out' }, c.snap + 0.08);
+
+  // ---------- leg: steal a tendon ----------
+  tl.fromTo('#ov-leg', { opacity: 0, scale: 1.12, filter: 'blur(14px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.45, ease: 'expo.out' }, c.legIn);
+  tl.from('#ov-leg .hud-title', { y: -30, opacity: 0, duration: 0.4, ease: 'power3.out' }, c.legIn + 0.2);
+  tl.fromTo('#hamstring', { strokeDasharray: 420, strokeDashoffset: 420 }, { strokeDashoffset: 0, duration: 0.7, ease: 'power2.inOut' }, c.legIn + 0.35);
+  tl.set('#strip', { opacity: 1 }, c.steal);
+  tl.fromTo('#strip', { x: 0, y: 0, rotation: 0 }, { x: 190, y: -150, rotation: 18, transformOrigin: '50% 50%', duration: 0.9, ease: 'power3.inOut' }, c.steal + 0.1);
+  tl.fromTo('#leg-chip', { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.35, ease: 'back.out(2)' }, c.steal + 0.55);
+  tl.fromTo('#qmark', { opacity: 0, scale: 0.3, rotation: -20 }, { opacity: 1, scale: 1, rotation: -6, duration: 0.35, ease: 'elastic.out(1,0.5)' }, c.wait + 0.05);
+  tl.to('#ov-leg', { x: 0, duration: 0.01 }, c.wait);
+  tl.to('#ov-leg', { opacity: 0, x: -220, filter: 'blur(10px)', duration: 0.4, ease: 'power3.in' }, c.legOut - 0.1);
+
+  // ---------- tear HUD ----------
+  tl.fromTo('#ov-tear', { opacity: 0 }, { opacity: 1, duration: 0.01 }, c.fluid);
+  tl.fromTo('#ch-fluid', { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.4, ease: 'power3.out' }, c.fluid + 0.1);
+  tl.fromTo('#ch-clot', { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2.2)' }, c.forming + 0.05);
+  tl.to('#ov-tear', { opacity: 0, duration: 0.3 }, c.buildIn - 0.1);
+
+  // ---------- build: graft options ----------
+  tl.fromTo('#ov-build', { opacity: 0, clipPath: 'circle(0% at 50% 45%)' }, { opacity: 1, clipPath: 'circle(80% at 50% 45%)', duration: 0.6, ease: 'power2.inOut' }, c.buildIn);
+  tl.from('#card-l', { y: 120, opacity: 0, duration: 0.5, ease: 'expo.out' }, c.buildIn + 0.35);
+  tl.from('#card-r', { y: 120, opacity: 0, duration: 0.5, ease: 'power4.out' }, c.buildIn + 0.5);
+  [['#card-l', c.ham], ['#card-r', c.kneecap]].forEach(([id, t]) => {
+    tl.to(id, { borderColor: '#ff6a3d', boxShadow: '0 0 60px rgba(255,90,60,.55)', scale: 1.05, duration: 0.3, ease: 'back.out(2)' }, t - 0.05);
+    tl.fromTo(id + ' .hl', { strokeDasharray: 520, strokeDashoffset: 520 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, t);
+  });
+  tl.to('#card-l', { borderColor: 'rgba(127,227,255,.55)', boxShadow: '0 0 40px rgba(63,200,255,.18)', scale: 1, duration: 0.3 }, c.kneecap - 0.1);
+  tl.to('#ov-build', { opacity: 0, scale: 0.9, filter: 'blur(12px)', duration: 0.35, ease: 'power2.in' }, c.buildOut);
+
+  // ---------- camera ----------
+  const cuts = document.getElementById('cuts');
+  [[430, 1015, -28], [575, 1035, 22]].forEach(([x, y, r], i) => {
+    const d = document.createElement('div'); d.className = 'cut'; d.id = 'cut' + i;
+    d.style.cssText = `position:absolute;left:${x}px;top:${y}px;width:70px;height:9px;border-radius:5px;background:#ff3b4e;box-shadow:0 0 18px #ff3b4e;transform:rotate(${r}deg);transform-origin:left center`;
+    cuts.appendChild(d);
+  });
+  tl.fromTo('#ov-cam', { opacity: 0 }, { opacity: 1, duration: 0.01 }, c.cuts - 0.3);
+  tl.fromTo('#cut0', { scaleX: 0 }, { scaleX: 1, duration: 0.18, ease: 'power4.out' }, c.cuts - 0.25);
+  tl.fromTo('#cut1', { scaleX: 0 }, { scaleX: 1, duration: 0.18, ease: 'power4.out' }, c.cuts + 0.05);
+  tl.fromTo('#scopeview', { clipPath: 'circle(0% at 50% 50%)', scale: 0.8 }, { clipPath: 'circle(50% at 50% 50%)', scale: 1, duration: 0.55, ease: 'expo.out' }, c.camera + 0.3);
+  tl.fromTo('#scopelabel', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: 'power2.out' }, c.camera + 0.6);
+  tl.fromTo('#stumps path', { rotation: -4, transformOrigin: '50% 100%' }, { rotation: 4, duration: 0.9, ease: 'sine.inOut', yoyo: true, repeat: 5, stagger: 0.12 }, c.camera + 0.3);
+  tl.fromTo('#scopeview .in', { scale: 1.0 }, { scale: 1.25, duration: 4.5, ease: 'none' }, c.camera + 0.3);
+  tl.to(['#scopeview', '#scopelabel'], { opacity: 0, duration: 0.3 }, c.thigh + 0.6);
+  tl.to('#cuts', { opacity: 0, duration: 0.3 }, c.drill0 + 0.4);
+
+  // ---------- fix ----------
+  tl.fromTo('#ov-fix', { opacity: 0 }, { opacity: 1, duration: 0.01 }, c.screws - 0.2);
+  tl.fromTo('#ch-screws', { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'back.out(2.5)' }, c.screws - 0.1);
+  tl.to('#ov-fix', { opacity: 0, duration: 0.25 }, c.thatsit - 0.1);
+  tl.fromTo('#flash', { opacity: 0 }, { opacity: 0.55, duration: 0.05, ease: 'none' }, c.screws + 0.4);
+  tl.to('#flash', { opacity: 0, duration: 0.35, ease: 'power2.out' }, c.screws + 0.45);
+
+  // ---------- recovery timeline ----------
+  const ticks = document.getElementById('tl-ticks'); let th = '';
+  for (let m = 0; m <= 12; m += 3) th += `<div class="tl-tick" style="left:${40 + m / 12 * 820}px;${m === 0 ? 'transform:none' : m === 12 ? 'transform:translateX(-100%)' : ''}">${m === 0 ? '0' : m === 12 ? '12 MONTHS' : m}</div>`;
+  ticks.innerHTML = th;
+  tl.fromTo('#ov-time', { opacity: 0, y: -40 }, { opacity: 1, y: 0, duration: 0.45, ease: 'expo.out' }, c.next + 0.1);
+  tl.fromTo('#tl-fill', { scaleX: 0 }, { scaleX: 1, duration: c.ligament + 0.4 - c.next - 0.6, ease: 'none' }, c.next + 0.6);
+  const span = c.ligament + 0.4 - c.next - 0.6;
+  ['#st1', '#st2', '#st3'].forEach((id, i) => tl.fromTo(id, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: ['power2.out', 'back.out(2)', 'circ.out'][i] }, c.next + 0.7 + i * span / 3));
+  tl.to('#ov-time', { opacity: 0, y: -30, duration: 0.3, ease: 'power2.in' }, c.months - 0.2);
+
+  // ---------- months ----------
+  const cals = document.getElementById('cals'); let ch = '';
+  for (let i = 0; i < 12; i++) ch += `<div class="cal" id="cal${i}" style="left:${126 + i * 70}px"></div>`;
+  cals.innerHTML = ch;
+  tl.fromTo('#ov-months', { opacity: 0 }, { opacity: 1, duration: 0.3, ease: 'power1.out' }, c.months);
+  tl.fromTo('#ov-months .cal', { opacity: 0, y: -40, rotationX: 90 }, { opacity: 1, y: 0, rotationX: 0, duration: 0.25, ease: 'back.out(2)', stagger: (c.nine - c.months) / 12 }, c.months + 0.1);
+  const num = { v: 0 }; const el = document.getElementById('mo-num');
+  tl.fromTo(num, { v: 0 }, { v: 9, duration: c.nine - c.months - 0.2, ease: 'power2.in', onUpdate: () => { el.textContent = Math.round(num.v) < 9 ? String(Math.round(num.v)) : '9–12'; } }, c.months + 0.2);
+  tl.fromTo('#mo-num', { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: 'expo.out' }, c.months + 0.1);
+  tl.fromTo('#mo-num', { scale: 1.25 }, { scale: 1, duration: 0.45, ease: 'elastic.out(1,0.45)' }, c.nine);
+  tl.fromTo('#mo-unit', { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'power3.out' }, c.nine + 0.1);
+  tl.fromTo('#mo-sub', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: 'power2.out' }, c.nine + 0.5);
+  tl.to('#ov-months', { opacity: 0, scale: 1.1, filter: 'blur(10px)', duration: 0.3, ease: 'power2.in' }, c.follow - 0.15);
+
+  // ---------- follow ----------
+  tl.fromTo('#ov-follow', { opacity: 0 }, { opacity: 1, duration: 0.2 }, c.follow - 0.1);
+  tl.fromTo('#fo-btn', { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: 'back.out(2.6)' }, c.follow - 0.05);
+  tl.fromTo('#fo-sub', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power3.out' }, c.follow + 0.2);
+  tl.fromTo('#fo-logo', { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'expo.out' }, c.follow + 0.35);
+  tl.to('#ov-follow', { opacity: 0, y: -60, filter: 'blur(12px)', duration: 0.4, ease: 'power3.in' }, c.loopQ - 0.45);
+
+  // ---------- captions ----------
+  const caps = document.getElementById('caps');
+  const groups = [];
+  T.lines.forEach(L => {
+    const ws = T.words.filter(w => w.line === L.i); let cur = [];
+    ws.forEach((w, j) => {
+      cur.push(w);
+      const len = cur.map(x => x.w).join(' ').length, punct = /[.,?!]$/.test(w.w), last = j === ws.length - 1;
+      if (last || cur.length >= 3 || len >= 15 || (punct && cur.length >= 1)) { groups.push({ who: L.who, ws: cur, lineEnd: L.end }); cur = []; }
+    });
+  });
+  groups.forEach((G, gi) => {
+    const d = document.createElement('div'); d.className = 'cg' + (G.who === 'P' ? ' p' : '');
+    d.innerHTML = G.ws.map(w => `<span>${w.w}</span>`).join(''); caps.appendChild(d);
+    const t0 = G.ws[0].start, nxt = groups[gi + 1], t1 = Math.min(nxt ? nxt.ws[0].start - 0.05 : END, G.lineEnd + 0.35);
+    tl.fromTo(d, { opacity: 0, scale: 0.86, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: 'back.out(2)' }, Math.max(0, t0 - 0.04));
+    tl.set(d, { opacity: 0 }, t1);
+    const spans = d.querySelectorAll('span');
+    G.ws.forEach((w, k) => {
+      tl.set(spans[k], { color: G.who === 'P' ? '#ffffff' : '#ffc24b' }, w.start);
+      if (k + 1 < G.ws.length) tl.set(spans[k], { color: G.who === 'P' ? '#ffb3d9' : '#ffffff' }, G.ws[k + 1].start);
+    });
+  });
+  T.lines.filter(L => L.who === 'P').forEach(L => {
+    tl.fromTo('#you', { opacity: 0, y: 12, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: 'back.out(2.5)' }, L.start - 0.08);
+    tl.to('#you', { opacity: 0, duration: 0.15 }, Math.min(END - 0.05, L.end + 0.3));
+  });
+  window.__timelines = window.__timelines || {};
+  window.__timelines['main'] = tl;
+})();
+</script>
+</body></html>

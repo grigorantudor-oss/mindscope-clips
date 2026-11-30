@@ -1,0 +1,16 @@
+{"voices": {"N": {"mix": {"am_michael": 0.55, "am_fenrir": 0.45}, "speed": 1.1},
+            "P": {"mix": {"af_heart": 1.0}, "speed": 1.06, "gain": 0.95}},
+ "lines": [
+  {"who": "N", "text": "Doctors can destroy a kidney stone inside you, without a single cut. Using sound.", "pause": 0.22},
+  {"who": "P", "text": "Wait. Sound?", "pause": 0.22},
+  {"who": "N", "text": "You lie on a soft water cushion, and an X-ray finds exactly where the stone is.", "pause": 0.18},
+  {"who": "N", "text": "Then a machine fires shock waves, all aimed at one tiny point. The stone.", "pause": 0.18},
+  {"who": "N", "text": "They pass through your skin and muscle, and slam into it.", "pause": 0.18},
+  {"who": "N", "text": "Not once. Usually one to two thousand times.", "pause": 0.2},
+  {"who": "N", "text": "Each hit cracks it a little more, until it breaks into tiny pieces, almost like sand.", "pause": 0.22},
+  {"who": "P", "text": "And then what?", "pause": 0.2},
+  {"who": "N", "text": "Then you pee them out. Most pieces pass within a few days.", "pause": 0.2},
+  {"who": "N", "text": "And if you're awake, it just feels like tapping on your back.", "pause": 0.25},
+  {"who": "N", "text": "Follow for more.", "pause": 0.3},
+  {"who": "P", "text": "Wait. How do they break a stone with sound?", "pause": 0.1}
+ ]}

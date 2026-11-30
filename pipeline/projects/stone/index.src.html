@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>How doctors destroy a kidney stone with sound</title>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/three.min.js"></script>
+<script src="assets/data.js"></script>
+<style>
+@font-face{font-family:'Rubik';src:url('assets/fonts/Rubik-VF.ttf') format('truetype');font-weight:300 900;font-style:normal}
+/*BASE_CSS*/
+#bg-rad{background:radial-gradient(ellipse 70% 45% at 50% 42%,#0d2440 0%,#071427 45%,#03060c 100%)}
+#bg-dots .d{background:#5fd0ff;box-shadow:0 0 14px #5fd0ff}
+
+#xr-tint{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(170,220,255,.10),rgba(0,0,0,0) 60%);mix-blend-mode:screen;opacity:0}
+.ret{position:absolute;width:0;height:0;opacity:0}
+.ret .c{position:absolute;left:-110px;top:-110px;width:220px;height:220px;border:4px solid #7dffb8;border-radius:50%;box-shadow:0 0 30px rgba(60,255,150,.6)}
+.ret .h{position:absolute;left:-160px;top:-2px;width:320px;height:4px;background:#7dffb8}
+.ret .v{position:absolute;left:-2px;top:-160px;width:4px;height:320px;background:#7dffb8}
+.ret .t{position:absolute;left:130px;top:-90px;white-space:nowrap;font-weight:800;font-size:32px;letter-spacing:3px;color:#7dffb8}
+#cnt{position:absolute;left:0;right:0;top:250px;text-align:center;opacity:0}
+#cnt .n{font-weight:900;font-size:150px;line-height:1;color:#bff4ff;text-shadow:0 0 40px rgba(127,227,255,.6)}
+#cnt .u{font-weight:800;font-size:44px;letter-spacing:8px;color:#9fd8f2}
+#back{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0}
+#body{position:absolute;inset:0;opacity:0}
+#xr{opacity:0}
+#xr-hud{position:absolute;left:90px;top:230px;font-weight:800;font-size:34px;letter-spacing:4px;color:#e8f6ff;opacity:0}
+#xr-hud b{display:inline-block;width:20px;height:20px;border-radius:50%;background:#ff3b4e;margin-right:14px;box-shadow:0 0 14px #ff3b4e;vertical-align:middle}
+#xr-scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px);opacity:0}
+.card2{position:absolute;left:110px;width:860px;border-radius:30px;background:rgba(10,8,16,.9);border:2.5px solid rgba(127,227,255,.55);padding:34px 44px;opacity:0}
+.card2 .k{font-weight:600;font-size:30px;letter-spacing:3px;color:#9fd8f2}
+.card2 .v{font-weight:900;font-size:72px;margin-top:6px}
+#fo-btn{position:absolute;left:50%;top:640px;transform:translateX(-50%);padding:30px 70px;border-radius:999px;background:#ff2e44;font-weight:900;font-size:76px;letter-spacing:4px;color:#fff;box-shadow:0 0 70px rgba(255,46,68,.6);white-space:nowrap}
+#fo-sub{position:absolute;left:0;right:0;top:820px;text-align:center;font-weight:800;font-size:54px;letter-spacing:3px}
+#fo-logo{position:absolute;left:0;right:0;top:940px;text-align:center;font-weight:800;font-size:40px;letter-spacing:12px;color:#7fe3ff}
+/*BASE_TAIL*/
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="37.65" data-width="1080" data-height="1920">
+  <div id="bg" class="layer clip" data-start="0" data-duration="37.65" data-track-index="0">
+    <div id="bg-rad" class="layer"></div>
+    <svg id="bg-grid" class="layer" viewBox="0 0 1080 1920"><g id="gridlines" stroke="#2b5f8a" stroke-width="1.5" fill="none"></g></svg>
+    <div id="bg-dots" class="layer"></div>
+  </div>
+  <div id="gl3d" class="layer clip" data-start="0" data-duration="37.65" data-track-index="1">
+    <canvas id="org-glow" width="270" height="480"></canvas>
+    <canvas id="org-gl" width="810" height="1440"></canvas>
+  </div>
+  <div id="ovs" class="layer clip" data-start="0" data-duration="37.65" data-track-index="2">
+    <div id="xr-tint"></div>
+    <div class="lab r gold" id="lab-stone" data-anchor="stone"><div class="dot"></div><div class="ln"></div><div class="bx">KIDNEY STONE</div></div>
+    <div class="lab l" id="lab-src" data-anchor="src"><div class="dot"></div><div class="ln"></div><div class="bx">SHOCK WAVES<small>WATER CUSHION</small></div></div>
+    <div class="lab r" id="lab-skin" data-anchor="skin"><div class="dot"></div><div class="ln"></div><div class="bx">SKIN</div></div>
+    <div class="lab r hot" id="lab-muscle" data-anchor="muscle"><div class="dot"></div><div class="ln"></div><div class="bx">MUSCLE</div></div>
+    <div class="lab l gold" id="lab-ureter" data-anchor="ureter"><div class="dot"></div><div class="ln"></div><div class="bx">URETER<small>OUT IT GOES</small></div></div>
+    <div class="ret" id="ret" data-anchor="stone"><div class="c"></div><div class="h"></div><div class="v"></div><div class="t">STONE LOCATED</div></div>
+    <div class="ov" id="ov-hook"><div class="stamp" style="top:260px">NO CUTS.</div></div>
+    <div class="ov" id="ov-q"><div style="position:absolute;left:0;right:0;top:860px;text-align:center;font-weight:900;font-size:220px;color:#ff8fc7;text-shadow:0 0 40px rgba(255,111,179,.8)">?!</div></div>
+    <div id="cnt"><div class="n" id="cnt-n">0</div><div class="u">SHOCK WAVES</div></div>
+    <div class="ov" id="ov-sand"><div class="chip gold" style="left:90px;top:300px">CRUSHED TO SAND</div></div>
+    <div class="ov" id="ov-days"><div class="chip green" style="left:90px;top:300px">OUT IN A FEW DAYS</div></div>
+    <svg id="back" viewBox="0 0 1080 1920">
+      <path d="M540 360 C470 360 450 420 455 470 C400 500 330 520 320 600 L300 1180 L780 1180 L760 600 C750 520 680 500 625 470 C630 420 610 360 540 360 Z" fill="#0e2036" stroke="#7fe3ff" stroke-width="6"/>
+      <path d="M540 520 L540 1150" stroke="#7fe3ff" stroke-width="4" stroke-dasharray="18 12" opacity=".5"/>
+      <g id="taps" fill="none" stroke="#ffd36a" stroke-width="6"><circle cx="650" cy="900" r="40"/><circle cx="650" cy="900" r="80"/><circle cx="650" cy="900" r="120"/></g>
+    </svg>
+    <div class="ov" id="ov-tap"><div class="chip gold" style="left:90px;top:1240px">FEELS LIKE TAPPING</div></div>
+    <div class="ov" id="ov-follow"><div id="fo-btn">FOLLOW</div><div id="fo-sub">for more body science</div><div id="fo-logo">MIND SCOPE</div></div>
+    <div id="redflash"></div><div id="flash"></div>
+  </div>
+  <div id="caps" class="layer clip" data-start="0" data-duration="37.65" data-track-index="3"><div id="you"><i></i>YOU</div></div>
+  <div class="layer clip" id="grainwrap" data-start="0" data-duration="37.65" data-track-index="4"><div id="grain" class="layer"></div><div id="vig" class="layer"></div></div>
+  <audio id="mix" data-start="0" data-duration="37.65" data-track-index="5" src="assets/mix.wav" data-volume="1"></audio>
+</div>
+<script>
+(function () {
+  const c = T.cue, END = T.dur, K = {};
+  const add = (p, ...ks) => { (K[p] = K[p] || []).push(...ks); };
+  const step = (p, t, a, b) => add(p, [t - 0.002, a, 'l'], [t, b, 'l']);
+  const HOOK = [0.45, 0.08, 9.0, -0.2, 0.0, 0];
+  add('cam', [0, HOOK], [c.wait, [0.3, 0.1, 8.2, -0.3, 0, 0], 'l'], [c.cushion + 0.4, [0.95, 0.12, 14.5, 0.5, -1.2, 1.2], 's'], [c.stone3, [0.85, 0.1, 12.5, 0.2, -0.8, 0.8]],
+      [c.point, [0.7, 0.16, 10.5, 0, -0.6, 0.6]], [c.skin - 0.2, [1.25, 0.1, 12.5, 0.6, -1.2, 1.4], 's'], [c.once, [0.6, 0.05, 6.5, -0.5, -0.1, 0.05], 's'],
+      [c.sand, [0.45, 0.05, 4.8, -0.5, -0.12, 0.05], 's'], [c.pee, [0.3, 0.05, 11.5, -0.8, -2.4, 0], 's'], [c.days + 0.4, [0.2, 0.05, 12.5, -0.9, -3.0, 0]]);
+  step('cam', c.loopQ - 0.4, [0.2, 0.05, 12.5, -0.9, -3.0, 0], [0.58, 0.06, 10.2, -0.2, 0.0, 0]);
+  add('cam', [END, HOOK, 'l']);
+  add('stoneHi', [0.4, 0], [c.destroy, 1], [c.cut, 0.2], [c.stone3 - 0.1, 0.2], [c.stone3 + 0.2, 1.2], [c.fires, 0.2]);
+  add('src', [c.cushion - 0.3, 0], [c.cushion + 0.3, 1, 'o']); step('src', c.follow + 0.4, 1, 0);
+  add('aim', [c.aimed - 0.2, 0], [c.point, 1], [c.sand + 0.3, 1], [c.sand + 0.8, 0]);
+  add('layers', [c.skin - 0.25, 0], [c.skin, 1], [c.once, 1], [c.once + 0.5, 0]);
+  add('crack', [c.once, 0], [c.thousand, 0.25], [c.cracks, 0.45], [c.pieces, 1, 's']); step('crack', c.follow + 0.4, 1, 0);
+  add('explode', [c.pieces - 0.2, 0], [c.sand, 0.6, 'o']); step('explode', c.follow + 0.4, 0.6, 0);
+  add('sand', [c.pieces + 0.3, 0], [c.sand + 0.3, 1, 's']); step('sand', c.follow + 0.4, 1, 0);
+  add('pass', [c.pee - 0.1, 0], [c.days + 0.6, 1.7, 'l']); step('pass', c.follow + 0.4, 1.7, 0);
+  add('hitShake', [c.fires, 1]);
+  add('glOp', [0, 1], [c.awake - 0.2, 1], [c.awake + 0.2, 0.15], [c.follow - 0.1, 0.15], [c.follow + 0.25, 0, 'i'], [c.loopQ - 0.45, 0], [c.loopQ + 0.1, 1, 'o']);
+  Object.values(K).forEach(k => k.sort((a, b) => a[0] - b[0]));
+  window.KID = { keys: K, fire: T.fire };
+})();
+</script>
+<script src="assets/kidney3d.js"></script>
+<script>
+(function () {
+  const c = T.cue, END = T.dur, tl = gsap.timeline({ paused: true });
+  // merge split tokens like "X-" + "ray"
+  for (let i = T.words.length - 2; i >= 0; i--) if (/-$/.test(T.words[i].w) && T.words[i + 1].line === T.words[i].line) { T.words[i].w += T.words[i + 1].w; T.words.splice(i + 1, 1); }
+  const R = i => { const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
+  const g = document.getElementById('gridlines'); let gl = '';
+  for (let i = -8; i <= 8; i++) gl += `<line x1="${540 + i * 70}" y1="1100" x2="${540 + i * 260}" y2="1920"/>`;
+  for (let j = 0; j < 9; j++) { const y = 1100 + Math.pow(j / 8, 1.8) * 820; gl += `<line x1="0" y1="${y}" x2="1080" y2="${y}" opacity="${0.3 + j * 0.08}"/>`; }
+  g.innerHTML = gl;
+  const dots = document.getElementById('bg-dots');
+  for (let i = 0; i < 28; i++) { const d = document.createElement('div'); d.className = 'd'; d.style.left = (R(i) * 1080) + 'px'; d.style.top = (R(i + 40) * 1920) + 'px'; d.style.transform = `scale(${0.5 + R(i + 80)})`; dots.appendChild(d); }
+  tl.fromTo('#bg-dots .d', { y: 0 }, { y: -260, duration: END, ease: 'none' }, 0);
+  tl.fromTo('#bg-grid', { y: 0 }, { y: 70, duration: END, ease: 'none' }, 0);
+  tl.fromTo('#grain', { backgroundPosition: '0px 0px' }, { backgroundPosition: '480px 960px', duration: END, ease: 'steps(400)' }, 0);
+  function lab(id, t0, t1) {
+    tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: 0.25 }, t0);
+    tl.fromTo(id + ' .ln', { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: 'expo.out' }, t0 + 0.05);
+    tl.fromTo(id + ' .bx', { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2)' }, t0 + 0.18);
+    tl.to(id, { opacity: 0, duration: 0.2 }, t1);
+  }
+  lab('#lab-stone', 0.5, c.cut - 0.1); lab('#lab-src', c.cushion + 0.3, c.xray - 0.1); lab('#lab-skin', c.skin, c.once); lab('#lab-muscle', c.muscle, c.once);
+  lab('#lab-ureter', c.pee + 0.3, c.awake - 0.2);
+  tl.fromTo('#ov-hook', { opacity: 0 }, { opacity: 1, duration: 0.05 }, c.cut - 0.05);
+  tl.fromTo('#ov-hook .stamp', { scale: 2.2, rotation: -8 }, { scale: 1, rotation: -3, duration: 0.3, ease: 'back.out(3)' }, c.cut - 0.05);
+  tl.to('#ov-hook', { opacity: 0, duration: 0.2 }, c.sound);
+  tl.fromTo('#ov-q', { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'elastic.out(1,0.5)' }, c.wait + 0.05);
+  tl.to('#ov-q', { opacity: 0, duration: 0.2 }, c.cushion - 0.3);
+  tl.fromTo('#xr-tint', { opacity: 0 }, { opacity: 1, duration: 0.3 }, c.xray - 0.1); tl.to('#xr-tint', { opacity: 0, duration: 0.3 }, c.fires);
+  tl.fromTo('#ret', { opacity: 0, scale: 2 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'expo.out' }, c.stone3 - 0.3);
+  tl.fromTo('#ret .c', { rotation: 0 }, { rotation: 180, duration: 1.6, ease: 'power2.out' }, c.stone3 - 0.3);
+  tl.to('#ret', { opacity: 0, duration: 0.25 }, c.fires + 0.3);
+  // hit counter
+  const cnt = { v: 0 }, el = document.getElementById('cnt-n');
+  tl.fromTo('#cnt', { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.3 }, c.once - 0.1);
+  tl.fromTo(cnt, { v: 0 }, { v: 2000, duration: c.times - c.once + 0.2, ease: 'power2.in', onUpdate: () => { el.textContent = Math.round(cnt.v).toLocaleString('en-US'); } }, c.once);
+  tl.to('#cnt', { opacity: 0, duration: 0.25 }, c.cracks + 0.4);
+  tl.fromTo('#ov-sand', { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.35, ease: 'back.out(2)' }, c.sand - 0.1); tl.to('#ov-sand', { opacity: 0, duration: 0.2 }, c.whatnow);
+  tl.fromTo('#ov-days', { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.35, ease: 'back.out(2)' }, c.days - 0.2); tl.to('#ov-days', { opacity: 0, duration: 0.2 }, c.awake - 0.2);
+  tl.fromTo('#back', { opacity: 0, scale: 1.1 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'expo.out' }, c.awake - 0.2);
+  tl.fromTo('#taps circle', { scale: 0.3, opacity: 1, transformOrigin: '650px 900px' }, { scale: 1.4, opacity: 0, duration: 0.45, ease: 'power2.out', stagger: 0.08, repeat: 4 }, c.tapping);
+  tl.fromTo('#ov-tap', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: 'back.out(2)' }, c.tapping);
+  tl.to(['#back', '#ov-tap'], { opacity: 0, duration: 0.3 }, c.follow - 0.2);
+  tl.fromTo('#flash', { opacity: 0 }, { opacity: 0.5, duration: 0.05 }, c.pieces); tl.to('#flash', { opacity: 0, duration: 0.4 }, c.pieces + 0.06);
+  tl.fromTo('#ov-follow', { opacity: 0 }, { opacity: 1, duration: 0.2 }, c.follow - 0.1);
+  tl.fromTo('#fo-btn', { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: 'back.out(2.6)' }, c.follow - 0.05);
+  tl.fromTo('#fo-sub', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power3.out' }, c.follow + 0.2);
+  tl.fromTo('#fo-logo', { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'expo.out' }, c.follow + 0.35);
+  tl.to('#ov-follow', { opacity: 0, y: -60, filter: 'blur(12px)', duration: 0.4, ease: 'power3.in' }, c.loopQ - 0.45);
+  // captions
+  const caps = document.getElementById('caps'), groups = [];
+  T.lines.forEach(L => {
+    const ws = T.words.filter(w => w.line === L.i); let cur = [];
+    ws.forEach((w, j) => { cur.push(w); const len = cur.map(x => x.w).join(' ').length;
+      if (j === ws.length - 1 || cur.length >= 3 || len >= 15 || /[.,?!:]$/.test(w.w)) { groups.push({ who: L.who, ws: cur, lineEnd: L.end }); cur = []; } });
+  });
+  groups.forEach((G2, gi) => {
+    const d2 = document.createElement('div'); d2.className = 'cg' + (G2.who === 'P' ? ' p' : '');
+    d2.innerHTML = G2.ws.map(w => `<span>${w.w}</span>`).join(''); caps.appendChild(d2);
+    const t0 = G2.ws[0].start, nxt = groups[gi + 1], t1 = Math.min(nxt ? nxt.ws[0].start - 0.05 : END, G2.lineEnd + 0.35);
+    tl.fromTo(d2, { opacity: 0, scale: 0.86, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: 'back.out(2)' }, Math.max(0, t0 - 0.04));
+    tl.set(d2, { opacity: 0 }, t1);
+    const sp = d2.querySelectorAll('span');
+    G2.ws.forEach((w, k) => { tl.set(sp[k], { color: G2.who === 'P' ? '#ffffff' : '#ffc24b' }, w.start);
+      if (k + 1 < G2.ws.length) tl.set(sp[k], { color: G2.who === 'P' ? '#ffb3d9' : '#ffffff' }, G2.ws[k + 1].start); });
+  });
+  T.lines.filter(L => L.who === 'P').forEach(L => {
+    tl.fromTo('#you', { opacity: 0, y: 12, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: 'back.out(2.5)' }, L.start - 0.08);
+    tl.to('#you', { opacity: 0, duration: 0.15 }, Math.min(END - 0.05, L.end + 0.3));
+  });
+
+  window.__timelines = window.__timelines || {}; window.__timelines['main'] = tl;
+})();
+</script>
+</body></html>

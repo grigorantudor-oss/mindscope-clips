@@ -1,0 +1,80 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.1
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.06,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "In movies, doctors shock a flatline back to life. In real life, that does nothing.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Wait, what? Then what's the shock for?",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Your heartbeat starts with one tiny spark, called the SA node. It runs through your heart in a perfect wave.",
+   "pause": 0.18
+  },
+  {
+   "who": "N",
+   "text": "In many cardiac arrests, that wave breaks, and the heart just quivers.",
+   "pause": 0.18
+  },
+  {
+   "who": "N",
+   "text": "That's ventricular fibrillation. That's what the shock is for.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "It hits every cell at once, and stops them all.",
+   "pause": 0.18
+  },
+  {
+   "who": "N",
+   "text": "Then the heart's own pacemaker can take back control.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "So it doesn't restart the heart?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "It resets it. A flatline has no electrical activity at all, so there's nothing to reset. Doctors use CPR and drugs instead.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "And every minute without a shock cuts the chance of survival by about seven to ten percent.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Follow for more.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "So what happens when they shock a flatline?",
+   "pause": 0.1
+  }
+ ]
+}

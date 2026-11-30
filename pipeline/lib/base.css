@@ -1,0 +1,35 @@
+
+@font-face{font-family:'Rubik';src:url('assets/fonts/Rubik-VF.ttf') format('truetype');font-weight:300 900;font-style:normal}
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#03060c;font-family:'Rubik',sans-serif;color:#eaf6ff}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#03060c}
+.layer{position:absolute;inset:0;width:1080px;height:1920px;pointer-events:none}
+/* ---------- background ---------- */
+#bg-rad{background:radial-gradient(ellipse 70% 45% at 50% 40%,#0d2440 0%,#071427 45%,#03060c 100%)}
+#bg-grid{opacity:.35}
+#bg-dots .d{position:absolute;width:6px;height:6px;border-radius:50%;background:#5fd0ff;box-shadow:0 0 14px #5fd0ff;opacity:.35}
+#vig{background:radial-gradient(ellipse 80% 60% at 50% 42%,transparent 55%,rgba(0,0,0,.75) 100%)}
+#grain{opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>");mix-blend-mode:screen}
+/* ---------- 3D ---------- */
+#knee-glow{position:absolute;left:0;top:0;width:1080px;height:1920px;filter:blur(16px) brightness(1.7) saturate(1.4);mix-blend-mode:screen;opacity:.85}
+#knee-gl{position:absolute;left:0;top:0;width:1080px;height:1920px}
+/* ---------- anchored 3D labels ---------- */
+.lab{position:absolute;width:0;height:0;opacity:0}
+.lab .dot{position:absolute;left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 0 18px 4px rgba(127,227,255,.9)}
+.lab .ln{position:absolute;top:-1.5px;height:3px;background:linear-gradient(90deg,rgba(255,255,255,.9),rgba(127,227,255,.4));transform-origin:left center}
+.lab .bx{position:absolute;top:-34px;white-space:nowrap;padding:12px 22px;border-radius:14px;background:rgba(6,16,30,.82);border:2px solid rgba(127,227,255,.75);font-weight:700;font-size:34px;letter-spacing:1px;box-shadow:0 0 30px rgba(63,200,255,.25)}
+.lab .bx small{display:block;font-size:22px;font-weight:500;color:#9fd8f2;letter-spacing:2px;margin-top:2px}
+.lab.r .ln{left:0;width:110px}.lab.r .bx{left:110px}
+.lab.l .ln{right:0;width:110px;transform-origin:right center;left:auto}.lab.l .bx{right:110px}
+.lab.up .bx{top:-150px}.lab.up .ln{transform:rotate(-50deg)}
+.lab.hot .dot{background:#ffd6c8;box-shadow:0 0 22px 6px rgba(255,90,60,.9)}
+.lab.hot .bx{border-color:#ff6a3d;box-shadow:0 0 34px rgba(255,90,60,.35)}
+.lab.gold .bx{border-color:#ffc24b;box-shadow:0 0 34px rgba(255,194,75,.35)}
+.lab.gold .dot{box-shadow:0 0 22px 6px rgba(255,194,75,.9)}
+/* ---------- generic overlay bits ---------- */
+.ov{position:absolute;inset:0;opacity:0}
+.chip{position:absolute;padding:14px 28px;border-radius:999px;font-weight:800;font-size:38px;letter-spacing:2px;white-space:nowrap;background:rgba(6,16,30,.85);border:2.5px solid #7fe3ff;box-shadow:0 0 34px rgba(63,200,255,.3)}
+.chip.hot{border-color:#ff4d5e;color:#ffd9dc;box-shadow:0 0 40px rgba(255,59,78,.45)}
+.chip.gold{border-color:#ffc24b;color:#fff1cf;box-shadow:0 0 40px rgba(255,194,75,.4)}
+.stamp{position:absolute;left:50%;transform:translateX(-50%);font-weight:900;font-size:96px;letter-spacing:4px;color:#ff4d5e;text-shadow:0 0 40px rgba(255,59,78,.8),0 6px 0 #3a0710;white-space:nowrap}
+.hud-title{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:46px;letter-spacing:6px;color:#9fe9ff}

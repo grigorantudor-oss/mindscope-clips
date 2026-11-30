@@ -1,0 +1,18 @@
+{"voices": {"N": {"mix": {"am_michael": 0.55, "am_fenrir": 0.45}, "speed": 1.1},
+            "P": {"mix": {"af_heart": 1.0}, "speed": 1.06, "gain": 0.95}},
+ "lines": [
+  {"who": "N", "text": "If your ACL snaps, your body usually can't fix it.", "pause": 0.15},
+  {"who": "N", "text": "So surgeons often steal a tendon from your own leg.", "pause": 0.25},
+  {"who": "P", "text": "Wait. From my leg?", "pause": 0.25},
+  {"who": "N", "text": "Your ACL is a rope inside your knee. It stops your shin bone from sliding forward.", "pause": 0.2},
+  {"who": "N", "text": "When it tears, the fluid in your knee keeps a healing clot from forming. So the torn ends just shrink back.", "pause": 0.25},
+  {"who": "N", "text": "So surgeons take a strip of tendon, from your hamstring, or just below your kneecap.", "pause": 0.2},
+  {"who": "N", "text": "Two tiny cuts. A camera goes in.", "pause": 0.18},
+  {"who": "N", "text": "They drill a tunnel through your shin bone, and into your thigh bone.", "pause": 0.15},
+  {"who": "N", "text": "Then they pull the new tendon through, and lock it in with screws.", "pause": 0.25},
+  {"who": "P", "text": "And that's it?", "pause": 0.2},
+  {"who": "N", "text": "Not even close. Over the next year, your body slowly turns that tendon into a ligament.", "pause": 0.15},
+  {"who": "N", "text": "That's why most athletes need nine to twelve months to play again.", "pause": 0.25},
+  {"who": "N", "text": "Follow for more.", "pause": 0.3},
+  {"who": "P", "text": "But what happens if my ACL snaps?", "pause": 0.1}
+ ]}
