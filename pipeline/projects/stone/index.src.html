@@ -57,9 +57,11 @@
     <div class="ov" id="ov-sand"><div class="chip gold" style="left:90px;top:300px">CRUSHED TO SAND</div></div>
     <div class="ov" id="ov-days"><div class="chip green" style="left:90px;top:300px">OUT IN A FEW DAYS</div></div>
     <svg id="back" viewBox="0 0 1080 1920">
-      <path d="M540 360 C470 360 450 420 455 470 C400 500 330 520 320 600 L300 1180 L780 1180 L760 600 C750 520 680 500 625 470 C630 420 610 360 540 360 Z" fill="#0e2036" stroke="#7fe3ff" stroke-width="6"/>
-      <path d="M540 520 L540 1150" stroke="#7fe3ff" stroke-width="4" stroke-dasharray="18 12" opacity=".5"/>
-      <g id="taps" fill="none" stroke="#ffd36a" stroke-width="6"><circle cx="650" cy="900" r="40"/><circle cx="650" cy="900" r="80"/><circle cx="650" cy="900" r="120"/></g>
+      <circle cx="540" cy="430" r="95" fill="#0e2036" stroke="#7fe3ff" stroke-width="6"/>
+      <path d="M470 515 L610 515 L620 560 C720 570 790 600 810 680 L835 1180 L245 1180 L270 680 C290 600 360 570 460 560 Z" fill="#0e2036" stroke="#7fe3ff" stroke-width="6"/>
+      <path d="M540 560 L540 1170" stroke="#7fe3ff" stroke-width="5" stroke-dasharray="20 12" opacity=".5"/>
+      <path d="M560 860 C600 840 690 845 700 900 C690 955 600 960 560 940" fill="none" stroke="#ff7d96" stroke-width="5" opacity=".7"/>
+      <g id="taps" fill="none" stroke="#ffd36a" stroke-width="7" style="opacity:0"><circle cx="650" cy="900" r="45"/><circle cx="650" cy="900" r="90"/><circle cx="650" cy="900" r="135"/></g>
     </svg>
     <div class="ov" id="ov-tap"><div class="chip gold" style="left:90px;top:1240px">FEELS LIKE TAPPING</div></div>
     <div class="ov" id="ov-follow"><div id="fo-btn">FOLLOW</div><div id="fo-sub">for more body science</div><div id="fo-logo">MIND SCOPE</div></div>
@@ -135,7 +137,8 @@
   tl.fromTo('#ov-sand', { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.35, ease: 'back.out(2)' }, c.sand - 0.1); tl.to('#ov-sand', { opacity: 0, duration: 0.2 }, c.whatnow);
   tl.fromTo('#ov-days', { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.35, ease: 'back.out(2)' }, c.days - 0.2); tl.to('#ov-days', { opacity: 0, duration: 0.2 }, c.awake - 0.2);
   tl.fromTo('#back', { opacity: 0, scale: 1.1 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'expo.out' }, c.awake - 0.2);
-  tl.fromTo('#taps circle', { scale: 0.3, opacity: 1, transformOrigin: '650px 900px' }, { scale: 1.4, opacity: 0, duration: 0.45, ease: 'power2.out', stagger: 0.08, repeat: 4 }, c.tapping);
+  tl.set('#taps', { opacity: 1 }, c.tapping);
+  tl.fromTo('#taps circle', { scale: 0.3, opacity: 1, svgOrigin: '650 900' }, { scale: 1.4, opacity: 0, duration: 0.45, ease: 'power2.out', stagger: 0.08, repeat: 4 }, c.tapping);
   tl.fromTo('#ov-tap', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: 'back.out(2)' }, c.tapping);
   tl.to(['#back', '#ov-tap'], { opacity: 0, duration: 0.3 }, c.follow - 0.2);
   tl.fromTo('#flash', { opacity: 0 }, { opacity: 0.5, duration: 0.05 }, c.pieces); tl.to('#flash', { opacity: 0, duration: 0.4 }, c.pieces + 0.06);
