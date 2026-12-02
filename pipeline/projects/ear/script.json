@@ -1,0 +1,16 @@
+{"voices": {"N": {"mix": {"am_michael": 0.55, "am_fenrir": 0.45}, "speed": 1.1},
+            "P": {"mix": {"af_heart": 1.0}, "speed": 1.06, "gain": 0.95}},
+ "lines": [
+  {"who": "N", "text": "Behind each eardrum, there's a tiny pocket of air. And every time your plane lands, it gets squeezed.", "pause": 0.22},
+  {"who": "P", "text": "Is that why my ears hurt?", "pause": 0.2},
+  {"who": "N", "text": "Yep. As the plane comes down, the air pressure in the cabin rises.", "pause": 0.18},
+  {"who": "N", "text": "It pushes your eardrum inward. Sounds get muffled, and it can hurt.", "pause": 0.2},
+  {"who": "N", "text": "But your ear has a fix: a narrow tube, linking that air pocket to the back of your throat.", "pause": 0.18},
+  {"who": "N", "text": "It's usually closed. But when you swallow or yawn, muscles pull it open.", "pause": 0.18},
+  {"who": "N", "text": "Air rushes in, the pressure evens out, and your eardrum moves back. That's the pop.", "pause": 0.22},
+  {"who": "P", "text": "So what should I do when we land?", "pause": 0.2},
+  {"who": "N", "text": "Yawn, swallow, chew gum, or suck on a candy.", "pause": 0.18},
+  {"who": "N", "text": "And try not to sleep through landing. You swallow less, so it can hurt more.", "pause": 0.22},
+  {"who": "N", "text": "Follow for more.", "pause": 0.3},
+  {"who": "P", "text": "Wait, there's air behind my eardrum?", "pause": 0.1}
+ ]}

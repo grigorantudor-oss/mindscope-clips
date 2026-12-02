@@ -1,0 +1,15 @@
+{"voices": {"N": {"mix": {"am_michael": 0.55, "am_fenrir": 0.45}, "speed": 1.1},
+            "P": {"mix": {"af_heart": 1.0}, "speed": 1.06, "gain": 0.95}},
+ "lines": [
+  {"who": "N", "text": "One doctor cracked the knuckles on only his left hand, every day, for over sixty years.", "pause": 0.22},
+  {"who": "P", "text": "Only one hand?", "pause": 0.2},
+  {"who": "N", "text": "His mom said cracking your knuckles causes arthritis. So he tested it on himself.", "pause": 0.2},
+  {"who": "N", "text": "But first, what is that pop? Each knuckle is a joint, wrapped in a capsule of fluid.", "pause": 0.18},
+  {"who": "N", "text": "When you pull your finger, the bones separate, and the pressure inside drops.", "pause": 0.18},
+  {"who": "N", "text": "Scientists filmed it in an MRI. In a split second, a gas bubble forms in the fluid. That's the crack.", "pause": 0.22},
+  {"who": "P", "text": "Then why can't I crack it again right away?", "pause": 0.2},
+  {"who": "N", "text": "The gas takes about twenty minutes to dissolve back.", "pause": 0.22},
+  {"who": "N", "text": "And the doctor? After sixty years, neither hand had arthritis. It even won him an Ig Nobel Prize.", "pause": 0.22},
+  {"who": "N", "text": "Follow for more.", "pause": 0.3},
+  {"who": "P", "text": "Wait, who tested this?", "pause": 0.1}
+ ]}
