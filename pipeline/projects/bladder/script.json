@@ -1,0 +1,16 @@
+{"voices": {"N": {"mix": {"am_michael": 0.55, "am_fenrir": 0.45}, "speed": 1.1},
+            "P": {"mix": {"af_heart": 1.0}, "speed": 1.06, "gain": 0.95}},
+ "lines": [
+  {"who": "N", "text": "When you hold your pee, your bladder stretches. From about two inches, to six.", "pause": 0.22},
+  {"who": "P", "text": "Is that bad?", "pause": 0.2},
+  {"who": "N", "text": "Once in a while, no. But watch what's happening inside.", "pause": 0.2},
+  {"who": "N", "text": "Your kidneys send urine down into your bladder, all day long.", "pause": 0.18},
+  {"who": "N", "text": "As it fills, stretch sensors in the wall send signals up your spinal cord, to your brain.", "pause": 0.2},
+  {"who": "N", "text": "At about one cup, you feel the first urge. At two cups, it's hard to ignore.", "pause": 0.2},
+  {"who": "N", "text": "So you squeeze a ring of muscle at the bottom, and keep the door shut.", "pause": 0.22},
+  {"who": "P", "text": "And if I do that all the time?", "pause": 0.2},
+  {"who": "N", "text": "Your brain can learn to ignore the signal. And the bladder keeps stretching.", "pause": 0.18},
+  {"who": "N", "text": "Over time, it may get harder to empty all the way. And leftover urine gives bacteria a place to grow.", "pause": 0.22},
+  {"who": "N", "text": "So when you need to go, go. Follow for more.", "pause": 0.3},
+  {"who": "P", "text": "Wait. Is my bladder stretching right now?", "pause": 0.1}
+ ]}

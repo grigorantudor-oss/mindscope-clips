@@ -1,0 +1,15 @@
+{"voices": {"N": {"mix": {"am_michael": 0.55, "am_fenrir": 0.45}, "speed": 1.1},
+            "P": {"mix": {"af_heart": 1.0}, "speed": 1.06, "gain": 0.95}},
+ "lines": [
+  {"who": "N", "text": "A camera can travel through five feet of your gut, and remove something before it ever turns into cancer.", "pause": 0.22},
+  {"who": "P", "text": "Hold on. How does it get in?", "pause": 0.2},
+  {"who": "N", "text": "From the other end. Usually, while you're sedated.", "pause": 0.2},
+  {"who": "N", "text": "First, it pumps in air, so the colon opens up like a tunnel.", "pause": 0.18},
+  {"who": "N", "text": "The camera slides all the way in. Then, on the way back out, it checks every fold for growths called polyps.", "pause": 0.22},
+  {"who": "P", "text": "And if it finds one?", "pause": 0.2},
+  {"who": "N", "text": "A thin wire loop comes out of the tip, slips over it, and pulls tight.", "pause": 0.18},
+  {"who": "N", "text": "For bigger ones, a tiny electric current seals the cut.", "pause": 0.22},
+  {"who": "N", "text": "Most colon cancers start as polyps like this. Removing them early can stop cancer before it starts.", "pause": 0.22},
+  {"who": "N", "text": "Follow for more.", "pause": 0.3},
+  {"who": "P", "text": "So how far does that camera go?", "pause": 0.1}
+ ]}

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>What happens when you hold your pee</title>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/three.min.js"></script>
+<script src="assets/data.js"></script>
+<style>
+@font-face{font-family:'Rubik';src:url('assets/fonts/Rubik-VF.ttf') format('truetype');font-weight:300 900;font-style:normal}
+/*BASE_CSS*/
+#bg-rad{background:radial-gradient(ellipse 70% 45% at 50% 42%,#1c1a0c 0%,#0d0c10 45%,#03060c 100%)}
+.chip.green{border-color:#5dffa8;color:#d9ffe9;box-shadow:0 0 40px rgba(60,255,150,.35)}
+.chip.c{left:50%;transform:translateX(-50%)}
+#ruler{position:absolute;width:30px;border:5px solid #ffc24b;border-left:none;border-radius:0 10px 10px 0;opacity:0;box-shadow:0 0 24px rgba(255,194,75,.45)}
+#ruler .t{position:absolute;left:36px;top:50%;transform:translateY(-50%);font-weight:900;font-size:64px;color:#ffe3a8;white-space:nowrap;text-shadow:0 0 24px rgba(255,194,75,.7),0 4px 0 #000}
+#gauge{position:absolute;left:120px;top:250px;width:840px;opacity:0}
+#gauge .bar{position:relative;height:38px;border-radius:19px;border:3px solid rgba(255,211,106,.75);background:rgba(20,14,4,.75);overflow:hidden}
+#gfill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#b08a2a,#ffd36a);box-shadow:0 0 20px #ffd36a}
+#gauge .mk{position:absolute;top:-8px;width:5px;height:54px;background:#fff;border-radius:3px}
+#gauge .mkl{position:absolute;top:56px;transform:translateX(-50%);font-weight:800;font-size:30px;letter-spacing:2px;white-space:nowrap;color:#fff1cf}
+#gvol{position:absolute;left:0;top:-58px;font-weight:900;font-size:42px;color:#ffe3a8}
+#gauge .tt{position:absolute;right:0;top:-52px;font-weight:700;font-size:30px;letter-spacing:3px;color:#9fd8f2}
+#fo-btn{position:absolute;left:50%;top:640px;transform:translateX(-50%);padding:30px 70px;border-radius:999px;background:#ff2e44;font-weight:900;font-size:76px;letter-spacing:4px;color:#fff;box-shadow:0 0 70px rgba(255,46,68,.6);white-space:nowrap}
+#fo-sub{position:absolute;left:0;right:0;top:820px;text-align:center;font-weight:800;font-size:54px;letter-spacing:3px}
+#fo-logo{position:absolute;left:0;right:0;top:940px;text-align:center;font-weight:800;font-size:40px;letter-spacing:12px;color:#7fe3ff}
+/*BASE_TAIL*/
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="42.75" data-width="1080" data-height="1920">
+  <div id="bg" class="layer clip" data-start="0" data-duration="42.75" data-track-index="0">
+    <div id="bg-rad" class="layer"></div>
+    <svg id="bg-grid" class="layer" viewBox="0 0 1080 1920"><g id="gridlines" stroke="#6a5a2a" stroke-width="1.5" fill="none"></g></svg>
+    <div id="bg-dots" class="layer"></div>
+  </div>
+  <div id="gl3d" class="layer clip" data-start="0" data-duration="42.75" data-track-index="1">
+    <canvas id="org-glow" width="270" height="480"></canvas>
+    <canvas id="org-gl" width="810" height="1440"></canvas>
+  </div>
+  <div id="ovs" class="layer clip" data-start="0" data-duration="42.75" data-track-index="2">
+    <div id="ruler"><div class="t" id="rul-t">2 IN</div></div>
+    <div class="lab r" id="lab-kidney" data-anchor="kidney"><div class="dot"></div><div class="ln"></div><div class="bx">KIDNEYS</div></div>
+    <div class="lab r gold" id="lab-bladder" data-anchor="bladder"><div class="dot"></div><div class="ln"></div><div class="bx">BLADDER</div></div>
+    <div class="lab l" id="lab-sensor" data-anchor="sensor"><div class="dot"></div><div class="ln"></div><div class="bx">STRETCH SENSORS</div></div>
+    <div class="lab r" id="lab-cord" data-anchor="cord"><div class="dot"></div><div class="ln"></div><div class="bx">SPINAL CORD</div></div>
+    <div class="lab r" id="lab-brain" data-anchor="brain"><div class="dot"></div><div class="ln"></div><div class="bx">BRAIN</div></div>
+    <div class="lab r" id="lab-sph" data-anchor="sph"><div class="dot"></div><div class="ln"></div><div class="bx">SPHINCTER<small>YOU CONTROL THIS</small></div></div>
+    <div class="lab r hot" id="lab-over" data-anchor="bladder"><div class="dot"></div><div class="ln"></div><div class="bx">OVERSTRETCHED</div></div>
+    <div class="lab r gold" id="lab-pool" data-anchor="pool"><div class="dot"></div><div class="ln"></div><div class="bx">LEFTOVER URINE</div></div>
+    <div class="lab l hot" id="lab-bact" data-anchor="bact"><div class="dot"></div><div class="ln"></div><div class="bx">BACTERIA</div></div>
+    <div id="gauge"><div id="gvol">0 ML</div><div class="tt">IN YOUR BLADDER</div><div class="bar"><div id="gfill"></div></div>
+      <div class="mk" style="left:41.7%"></div><div class="mkl" style="left:41.7%">1 CUP</div><div class="mk" style="left:83.3%"></div><div class="mkl" style="left:83.3%">2 CUPS</div></div>
+    <div class="ov" id="ov-q"><div style="position:absolute;left:0;right:0;top:680px;text-align:center;font-weight:900;font-size:220px;color:#ff8fc7;text-shadow:0 0 40px rgba(255,111,179,.8)">?!</div></div>
+    <div class="ov" id="ov-q2"><div style="position:absolute;left:0;right:0;top:680px;text-align:center;font-weight:900;font-size:220px;color:#ff8fc7;text-shadow:0 0 40px rgba(255,111,179,.8)">?!</div></div>
+    <div class="ov" id="ov-ok"><div class="chip green c" style="top:300px">ONCE IN A WHILE: FINE</div></div>
+    <div class="ov" id="ov-day"><div class="chip gold c" style="top:300px">ABOUT 1.7 LITERS A DAY</div></div>
+    <div class="ov" id="ov-urge"><div class="chip gold c" style="top:420px">FIRST URGE</div></div>
+    <div class="ov" id="ov-hard"><div class="chip hot c" style="top:420px">HARD TO IGNORE</div></div>
+    <div class="ov" id="ov-ign"><div class="chip hot c" style="top:300px">SIGNAL IGNORED</div></div>
+    <div class="ov" id="ov-empty"><div class="chip gold c" style="top:300px">MAY NOT EMPTY FULLY</div></div>
+    <div class="ov" id="ov-go"><div class="chip green c" style="top:300px">NEED TO GO? GO.</div></div>
+    <div class="ov" id="ov-follow"><div id="fo-btn">FOLLOW</div><div id="fo-sub">for more body science</div><div id="fo-logo">MIND SCOPE</div></div>
+    <div id="redflash"></div><div id="flash"></div>
+  </div>
+  <div id="caps" class="layer clip" data-start="0" data-duration="42.75" data-track-index="3"><div id="you"><i></i>YOU</div></div>
+  <div class="layer clip" id="grainwrap" data-start="0" data-duration="42.75" data-track-index="4"><div id="grain" class="layer"></div><div id="vig" class="layer"></div></div>
+  <audio id="mix" data-start="0" data-duration="42.75" data-track-index="5" src="assets/mix.wav" data-volume="1"></audio>
+</div>
+<script>
+(function () {
+  const c = T.cue, END = T.dur, K = {};
+  const add = (p, ...ks) => { (K[p] = K[p] || []).push(...ks); };
+  const step = (p, t, a, b) => add(p, [t - 0.002, a, 'l'], [t, b, 'l']);
+  const HOOK = [0.3, 0.08, 14.5, 0, -1.15, 0], PRE = [0.33, 0.08, 15.0, 0, -1.17, 0];
+  const BLAD = [0.15, 0.08, 12.5, 0, -0.9, 0], INS = [0.45, 0.12, 9.5, 0, -1.3, 0], KID = [0.25, 0.12, 14, 0, -0.3, 0], SENS = [0.55, 0.1, 9.5, 0, -0.95, 0];
+  const SIG = [0.95, 0.1, 19, 0, 1.3, -0.9], SPH = [0.35, 0.6, 5.2, 0, -2.3, 0], LEFT = [0.4, 0.15, 8.5, 0, -1.0, 0];
+  add('cam', [0, HOOK], [c.six + 0.5, [0.18, 0.08, 15.5, 0, -1.0, 0]], [c.no, [0.1, 0.06, 15.2, 0, -1.0, 0]], [c.inside + 0.3, INS, 's'], [c.kidneys + 0.2, KID, 's'],
+      [c.fills, [0.3, 0.12, 13.6, 0, -0.35, 0]], [c.sensors, SENS, 's'], [c.signals + 0.2, [0.65, 0.1, 10.5, 0, -0.7, -0.2]], [c.spinal + 0.4, SIG, 's'], [c.brain5 + 0.5, [0.9, 0.12, 18.5, 0, 1.4, -0.9]],
+      [c.one + 0.1, BLAD, 's'], [c.ignore6 + 0.3, [0.05, 0.08, 12.2, 0, -0.85, 0]], [c.squeeze + 0.3, SPH, 's'], [c.shut + 0.3, [0.45, 0.6, 5.0, 0, -2.3, 0]],
+      [c.time8 + 0.7, [0.25, 0.08, 13, 0, -0.6, -0.3], 's'], [c.brain9 + 0.3, SIG, 's'], [c.keeps, [0.85, 0.1, 18.5, 0, 1.2, -0.9]], [c.stretching9 + 0.5, BLAD, 's'],
+      [c.harder, [0.2, 0.08, 12.2, 0, -0.9, 0]], [c.leftover + 0.3, LEFT, 's'], [c.grow + 0.3, [0.5, 0.15, 8.0, 0, -1.1, 0]], [c.go1 + 0.3, [0.3, 0.08, 12.5, 0, -1.0, 0]],
+      [c.loopQ - 0.45, [0.2, 0.08, 12.5, 0, -1.0, 0]]);
+  step('cam', c.loopQ - 0.4, [0.2, 0.08, 12.5, 0, -1.0, 0], PRE);
+  add('cam', [END, HOOK, 'l']);
+  add('fill', [0, 0.05], [c.pee, 0.05], [c.stretches + 0.4, 0.6, 'o'], [c.two - 0.25, 0.0, 's'], [c.to, 0.0], [c.six + 0.35, 1.0, 'o'], [c.no - 0.2, 1.0], [c.inside, 0.02, 's'],
+      [c.kidneys, 0.02], [c.day + 0.4, 0.22, 'l'], [c.fills + 0.6, 0.3], [c.brain5, 0.38, 'l'], [c.one + 0.25, 0.5, 's'], [c.two6 + 0.3, 0.92, 's'], [c.ignore6 + 0.3, 0.95],
+      [c.time8, 0.97, 'l'], [c.keeps, 1.0], [c.stretching9 + 0.6, 1.28, 's'], [c.harder, 1.28], [c.way + 0.4, 0.38, 's'], [c.go1, 0.38], [c.go2 + 0.4, 0.03, 's'], [END, 0.05, 'l']);
+  add('flow', [c.no - 0.1, 0], [c.no + 0.1, 1], [c.inside - 0.1, 1], [c.inside + 0.2, 0], [c.empty - 0.3, 0], [c.empty, 1], [c.way + 0.3, 1], [c.way + 0.6, 0],
+      [c.go1 - 0.1, 0], [c.go1 + 0.1, 1], [c.go2 + 0.4, 1], [c.go2 + 0.8, 0]);
+  add('sense', [c.stretch - 0.1, 0], [c.sensors + 0.2, 1], [c.ignore6 + 0.5, 1], [c.squeeze + 0.3, 0.3], [c.brain9 - 0.3, 0.3], [c.brain9, 1], [c.harder, 1], [c.leftover, 0]);
+  add('signal', [c.signals - 0.1, 0], [c.signals + 0.3, 1], [c.ignore6 + 0.5, 1], [c.squeeze, 0], [c.brain9 - 0.2, 0], [c.brain9 + 0.1, 1], [c.stretching9 + 0.5, 1], [c.harder, 0]);
+  add('ignore', [c.ignore9 - 0.2, 0], [c.signal + 0.3, 1], [c.harder, 1], [c.harder + 0.3, 0]);
+  add('cordOn', [c.signals - 0.3, 0], [c.spinal, 1], [c.one, 1], [c.one + 0.4, 0], [c.time8 + 0.5, 0], [c.brain9, 1], [c.stretching9, 1], [c.stretching9 + 0.5, 0]);
+  add('brainOn', [c.spinal, 0], [c.brain5, 1], [c.one, 1], [c.one + 0.4, 0], [c.time8 + 0.5, 0], [c.brain9 - 0.1, 1], [c.stretching9, 1], [c.stretching9 + 0.5, 0]);
+  add('brainHi', [c.brain5 - 0.1, 0], [c.brain5 + 0.2, 1], [c.one, 1], [c.one + 0.3, 0]);
+  add('squeeze', [c.squeeze - 0.1, 0], [c.squeeze + 0.2, 1, 'o'], [c.shut + 0.4, 1], [c.time8 + 0.3, 0.4], [c.keeps, 0.4], [c.harder, 0]);
+  add('thin', [c.keeps - 0.1, 0], [c.stretching9 + 0.6, 1], [c.way + 0.4, 0.6], [c.go2 + 0.4, 0]);
+  add('bact', [c.bacteria - 0.1, 0], [c.grow + 0.3, 1, 'l'], [c.go1, 1], [c.go2 + 0.3, 0]);
+  add('vol', [c.one - 0.6, 0.85], [c.one + 0.25, 1.0], [c.urge, 1.05], [c.two6 + 0.3, 2.0], [c.ignore6 + 0.3, 2.05]);
+  add('glOp', [0, 1], [c.follow - 0.1, 1], [c.follow + 0.25, 0, 'i'], [c.loopQ - 0.45, 0], [c.loopQ + 0.1, 1, 'o']);
+  Object.values(K).forEach(k => k.sort((a, b) => a[0] - b[0]));
+  window.BLD = { keys: K };
+})();
+</script>
+<script src="assets/bladder3d.js"></script>
+<script>
+(function () {
+  const c = T.cue, END = T.dur, tl = gsap.timeline({ paused: true });
+  const R = i => { const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
+  const g = document.getElementById('gridlines'); let gl = '';
+  for (let i = -8; i <= 8; i++) gl += `<line x1="${540 + i * 70}" y1="1100" x2="${540 + i * 260}" y2="1920"/>`;
+  for (let j = 0; j < 9; j++) { const y = 1100 + Math.pow(j / 8, 1.8) * 820; gl += `<line x1="0" y1="${y}" x2="1080" y2="${y}" opacity="${0.3 + j * 0.08}"/>`; }
+  g.innerHTML = gl;
+  const dots = document.getElementById('bg-dots');
+  for (let i = 0; i < 28; i++) { const d = document.createElement('div'); d.className = 'd'; d.style.left = (R(i) * 1080) + 'px'; d.style.top = (R(i + 40) * 1920) + 'px'; d.style.transform = `scale(${0.5 + R(i + 80)})`; d.style.background = '#ffd36a'; d.style.boxShadow = '0 0 14px #ffd36a'; dots.appendChild(d); }
+  tl.fromTo('#bg-dots .d', { y: 0 }, { y: -260, duration: END, ease: 'none' }, 0);
+  tl.fromTo('#bg-grid', { y: 0 }, { y: 70, duration: END, ease: 'none' }, 0);
+  tl.fromTo('#grain', { backgroundPosition: '0px 0px' }, { backgroundPosition: '480px 960px', duration: END, ease: 'steps(400)' }, 0);
+  function lab(id, t0, t1) {
+    tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: 0.25 }, t0);
+    tl.fromTo(id + ' .ln', { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: 'expo.out' }, t0 + 0.05);
+    tl.fromTo(id + ' .bx', { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2)' }, t0 + 0.18);
+    tl.to(id, { opacity: 0, duration: 0.2 }, t1);
+  }
+  function chip(id, t0, t1) { tl.fromTo(id, { opacity: 0, y: -24 }, { opacity: 1, y: 0, duration: 0.35, ease: 'back.out(2)' }, t0); tl.to(id, { opacity: 0, duration: 0.2 }, t1); }
+  // ruler 2 in -> 6 in
+  const rv = { v: 2 }, rt = document.getElementById('rul-t');
+  tl.fromTo('#ruler', { opacity: 0 }, { opacity: 1, duration: 0.2 }, c.two - 0.25);
+  tl.fromTo(rv, { v: 2 }, { v: 6, duration: c.six + 0.35 - c.to, ease: 'power2.out', onUpdate: () => { rt.textContent = Math.round(rv.v) + ' IN'; } }, c.to);
+  tl.fromTo('#ruler .t', { scale: 1 }, { scale: 1.25, duration: 0.14, yoyo: true, repeat: 1 }, c.six + 0.05);
+  tl.to('#ruler', { opacity: 0, duration: 0.2 }, c.bad + 0.3);
+  tl.fromTo('#ov-q', { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'elastic.out(1,0.5)' }, c.bad + 0.05);
+  tl.to('#ov-q', { opacity: 0, duration: 0.2 }, c.once);
+  chip('#ov-ok', c.no - 0.1, c.inside);
+  lab('#lab-kidney', c.kidneys, c.fills - 0.1);
+  lab('#lab-bladder', c.bladder4 - 0.1, c.fills - 0.1);
+  chip('#ov-day', c.day - 0.2, c.fills - 0.1);
+  lab('#lab-sensor', c.sensors, c.spinal - 0.2);
+  lab('#lab-cord', c.spinal + 0.3, c.one - 0.1);
+  lab('#lab-brain', c.brain5, c.one - 0.1);
+  tl.fromTo('#flash', { opacity: 0 }, { opacity: 0.3, duration: 0.05 }, c.brain5 + 0.05); tl.to('#flash', { opacity: 0, duration: 0.35 }, c.brain5 + 0.12);
+  tl.fromTo('#gauge', { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.3 }, c.one - 0.4); tl.to('#gauge', { opacity: 0, duration: 0.25 }, c.squeeze - 0.1);
+  chip('#ov-urge', c.urge - 0.1, c.two6 - 0.1);
+  chip('#ov-hard', c.ignore6 - 0.15, c.squeeze - 0.1);
+  tl.fromTo('#redflash', { opacity: 0 }, { opacity: 0.7, duration: 0.08 }, c.ignore6); tl.to('#redflash', { opacity: 0, duration: 0.5 }, c.ignore6 + 0.1);
+  tl.fromTo('#redflash', { opacity: 0 }, { opacity: 0.45, duration: 0.08 }, c.ignore6 + 0.55); tl.to('#redflash', { opacity: 0, duration: 0.5 }, c.ignore6 + 0.65);
+  lab('#lab-sph', c.squeeze + 0.3, c.time8 - 0.1);
+  tl.fromTo('#ov-q2', { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'elastic.out(1,0.5)' }, c.time8 + 0.05);
+  tl.to('#ov-q2', { opacity: 0, duration: 0.2 }, c.brain9 - 0.2);
+  chip('#ov-ign', c.ignore9 - 0.1, c.keeps - 0.1);
+  lab('#lab-over', c.stretching9 + 0.2, c.harder + 0.6);
+  chip('#ov-empty', c.empty - 0.1, c.leftover - 0.2);
+  lab('#lab-pool', c.leftover, c.go1 - 0.1);
+  lab('#lab-bact', c.bacteria, c.go1 - 0.1);
+  chip('#ov-go', c.go1 - 0.1, c.follow - 0.15);
+  tl.fromTo('#ov-follow', { opacity: 0 }, { opacity: 1, duration: 0.2 }, c.follow - 0.1);
+  tl.fromTo('#fo-btn', { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: 'back.out(2.6)' }, c.follow - 0.05);
+  tl.fromTo('#fo-sub', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power3.out' }, c.follow + 0.2);
+  tl.fromTo('#fo-logo', { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'expo.out' }, c.follow + 0.35);
+  tl.to('#ov-follow', { opacity: 0, y: -60, filter: 'blur(12px)', duration: 0.4, ease: 'power3.in' }, c.loopQ - 0.45);
+  // captions
+  const caps = document.getElementById('caps'), groups = [];
+  T.lines.forEach(L => {
+    const ws = T.words.filter(w => w.line === L.i); let cur = [];
+    ws.forEach((w, j) => { cur.push(w); const len = cur.map(x => x.w).join(' ').length;
+      if (j === ws.length - 1 || cur.length >= 3 || len >= 15 || /[.,?!:]$/.test(w.w)) { groups.push({ who: L.who, ws: cur, lineEnd: L.end }); cur = []; } });
+  });
+  groups.forEach((G2, gi) => {
+    const d2 = document.createElement('div'); d2.className = 'cg' + (G2.who === 'P' ? ' p' : '');
+    d2.innerHTML = G2.ws.map(w => `<span>${w.w}</span>`).join(''); caps.appendChild(d2);
+    const t0 = G2.ws[0].start, nxt = groups[gi + 1], t1 = Math.min(nxt ? nxt.ws[0].start - 0.05 : END, G2.lineEnd + 0.35);
+    tl.fromTo(d2, { opacity: 0, scale: 0.86, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: 'back.out(2)' }, Math.max(0, t0 - 0.04));
+    tl.set(d2, { opacity: 0 }, t1);
+    const sp = d2.querySelectorAll('span');
+    G2.ws.forEach((w, k) => { tl.set(sp[k], { color: G2.who === 'P' ? '#ffffff' : '#ffc24b' }, w.start);
+      if (k + 1 < G2.ws.length) tl.set(sp[k], { color: G2.who === 'P' ? '#ffb3d9' : '#ffffff' }, G2.ws[k + 1].start); });
+  });
+  T.lines.filter(L => L.who === 'P').forEach(L => {
+    tl.fromTo('#you', { opacity: 0, y: 12, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: 'back.out(2.5)' }, L.start - 0.08);
+    tl.to('#you', { opacity: 0, duration: 0.15 }, Math.min(END - 0.05, L.end + 0.3));
+  });
+  window.__timelines = window.__timelines || {}; window.__timelines['main'] = tl;
+})();
+</script>
+</body></html>
