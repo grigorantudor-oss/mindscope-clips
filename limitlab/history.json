@@ -1,5 +1,66 @@
 [
- {"date": "2026-12-06", "slot": "A", "publish_at": "2026-12-06T15:00:00+02:00", "format": "hearing", "theme": "space", "spec": "specs/hearing_ears.json", "file": "clips/2026-12-06_A_hearing.mp4", "title": "How Old Are Your Ears? 🎧 Hearing Age Test #shorts", "video_id": null, "status": "pending"},
- {"date": "2026-12-06", "slot": "B", "publish_at": "2026-12-06T19:00:00+02:00", "format": "oddcolor", "theme": "ocean", "spec": "specs/oddcolor_eyes.json", "file": "clips/2026-12-06_B_oddcolor.mp4", "title": "Find The Different Color 👀 How Far Can You Get? #shorts", "video_id": null, "status": "pending"},
- {"date": "2026-12-06", "slot": "C", "publish_at": "2026-12-06T23:00:00+02:00", "format": "breath", "layout": "ring", "theme": "forest", "spec": "specs/breath_ring_lungs.json", "file": "clips/2026-12-06_C_breath-ring.mp4", "title": "How Old Are Your Lungs? 🫁 Hold Your Breath #shorts", "video_id": null, "status": "pending"}
+ {
+  "date": "2026-12-06",
+  "slot": "A",
+  "publish_at": "2026-12-06T15:00:00+02:00",
+  "format": "hearing",
+  "theme": "space",
+  "spec": "specs/hearing_ears.json",
+  "file": "clips/2026-12-06_A_hearing.mp4",
+  "title": "How Old Are Your Ears? 🎧 Hearing Age Test #shorts",
+  "video_id": "xkwoxEVivSU",
+  "status": "scheduled",
+  "description": "Put your headphones on and keep the volume low. When the sound disappears, that's your hearing age.\n8,000 Hz: all ages · 12,000 Hz: under 50 · 15,000 Hz: under 40 · 16,000 Hz: under 30 · 17,000 Hz: under 24.\nWhere did it disappear for you? Tell me in the comments!\nFor fun only, not a medical test.\n\n#hearingtest #howoldareyourears #challenge #shorts",
+  "tags": [
+   "hearing test",
+   "how old are your ears",
+   "hearing age test",
+   "frequency test",
+   "interactive challenge",
+   "limit lab"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "B",
+  "publish_at": "2026-12-06T19:00:00+02:00",
+  "format": "oddcolor",
+  "theme": "ocean",
+  "spec": "specs/oddcolor_eyes.json",
+  "file": "clips/2026-12-06_B_oddcolor.mp4",
+  "title": "Find The Different Color 👀 How Far Can You Get? #shorts",
+  "video_id": null,
+  "status": "pending",
+  "description": "6 levels, each one harder. Find the tile with a different shade before the time runs out.\nWhich level did you reach? Comment below!\n\n#colortest #eyetest #findthedifference #challenge #shorts",
+  "tags": [
+   "color test",
+   "eye test",
+   "find the different color",
+   "find the odd one out",
+   "interactive challenge",
+   "limit lab"
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "C",
+  "publish_at": "2026-12-06T23:00:00+02:00",
+  "format": "breath",
+  "layout": "ring",
+  "theme": "forest",
+  "spec": "specs/breath_ring_lungs.json",
+  "file": "clips/2026-12-06_C_breath-ring.mp4",
+  "title": "How Old Are Your Lungs? 🫁 Hold Your Breath #shorts",
+  "video_id": null,
+  "status": "pending",
+  "description": "Take a deep breath and hold it while the ball goes around the circle: 80, 60, 40, 20 years.\nHow many seconds did you last? Comment your time!\nFor fun only. Stop if you feel dizzy, and never practice breath holding in water.\n\n#holdyourbreath #lungtest #breathchallenge #challenge #shorts",
+  "tags": [
+   "hold your breath challenge",
+   "how old are your lungs",
+   "lung test",
+   "breath holding test",
+   "interactive challenge",
+   "limit lab"
+  ]
+ }
 ]
