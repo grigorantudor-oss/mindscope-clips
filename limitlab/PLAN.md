@@ -47,7 +47,13 @@ Pe săptămână: 7 plămâni, 5 culori, 5 cronometru, 4 auz = 21 de clipuri.
 - Descriere: 2–3 rânduri + o întrebare pentru comentarii + 3–5 hashtag-uri.
 - Categorie: Entertainment (24). „Made for kids”: nu.
 
-## Cum crește planul
-- Raportul săptămânal citește ce a mers; formatul cu cele mai multe vizualizări primește un slot în plus în săptămâna următoare, cel mai slab pierde unul.
-- Formate noi de adăugat: test de memorie (ține minte secvența), „don't blink”, „oprește bila exact în mijloc”, iluzii optice.
-- Când un format are 3 clipuri sub media canalului la rând, îi schimbăm hook-ul sau titlul.
+## Cum crește planul (în fiecare zi)
+Rularea de dimineață face și research, nu doar clipuri:
+1. **Ce a mers pe canal.** Când sunt cel puțin 6 Shorts publice, citește din YouTube (prin Windsor) vizualizările, procentul vizionat, like-urile și abonații câștigați pentru fiecare clip mai vechi de 48 de ore. Calculează un scor pe format (mediana vizualizărilor × procentul mediu vizionat) și pe variantă (fundal, cerc/bară, stil de titlu).
+2. **Ce merge acum în nișă.** 2–3 căutări rapide pe web despre teste și provocări interactive virale (auz, ochi, respirație, reflexe) ca să aleagă titluri, hook-uri și variante.
+3. **Alegerea zilei.** Formatul cu cel mai bun scor ia 2 sloturi, celelalte se rotesc, dar mereu cel puțin 2 formate diferite pe zi și niciun format lăsat pe dinafară mai mult de 3 zile (ca să-l testăm în continuare). Până la primele 6 clipuri publice (sau dacă YouTube nu răspunde), urmează calendarul de mai sus.
+4. **Formate noi.** Dacă research-ul găsește un test care merge bine și nu se poate face cu cele 4 formate, rularea îl propune în mesajul de dimineață; îl construim împreună (ex.: test de memorie, „don't blink”, „oprește bila exact în mijloc”, iluzii optice).
+5. Când un format are 3 clipuri la rând sub media canalului, îi schimbăm hook-ul sau titlul.
+
+## Clipuri deja programate
+Rularea zilnică face doar sloturile care lipsesc din `history.json`. Ce e deja făcut (status „pending” sau „scheduled”) nu se refăcut.

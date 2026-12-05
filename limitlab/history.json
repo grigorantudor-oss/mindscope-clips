@@ -62,5 +62,51 @@
    "interactive challenge",
    "limit lab"
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "C",
+  "publish_at": "2026-12-07T23:00:00+02:00",
+  "format": "stop",
+  "theme": "lab",
+  "target": 10.0,
+  "seed": 3,
+  "spec": "specs/2026-12-07_C_stop.json",
+  "file": "clips/2026-12-07_C_stop.mp4",
+  "title": "Stop The Timer At Exactly 10.00 ⏱️ #shorts",
+  "description": "Pause the video at exactly 10.00 seconds. No cheating!\nWhat time did you get? Comment it below!\n\n#stopthetimer #reactiontest #challenge #shorts",
+  "tags": [
+   "stop the timer challenge",
+   "pause at 10 seconds",
+   "reaction test",
+   "stopwatch challenge",
+   "interactive challenge",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "C",
+  "publish_at": "2026-12-08T23:00:00+02:00",
+  "format": "breath",
+  "layout": "line",
+  "theme": "sunset",
+  "seed": 7,
+  "spec": "specs/2026-12-08_C_breath-line.json",
+  "file": "clips/2026-12-08_C_breath-line.mp4",
+  "title": "Can You Hold Your Breath Like A Pro? 🫁 #shorts",
+  "description": "Beginner, average, athlete or freediver? Hold your breath and see how far the ball goes.\nWhich level did you reach? Comment below!\nFor fun only, not a medical test. Stop if you feel dizzy, and never practice breath holding in water.\n\n#holdyourbreath #breathchallenge #freediver #challenge #shorts",
+  "tags": [
+   "hold your breath challenge",
+   "breath holding test",
+   "freediver",
+   "lung capacity test",
+   "interactive challenge",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending"
  }
 ]
