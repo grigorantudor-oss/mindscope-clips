@@ -1,0 +1,85 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.08
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.05,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "To fix a bulge in an artery in your brain, doctors can go in through your leg.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Through my leg?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "An aneurysm is a weak spot in an artery wall. Blood pushes on it, and it bulges out like a tiny balloon.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "If it bursts, it can cause life-threatening bleeding.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "So a thin tube goes into an artery in your groin.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Guided by live X-ray, it's threaded all the way up, into the arteries of the brain.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Then the doctor pushes out a coil. Soft platinum, shaped like a spring.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "It curls up inside the balloon. Then another. And another.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Blood hits the tangle of metal, slows down, and clots. The balloon is sealed from the inside.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "And no cut in my skull?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "None. Many patients go home after about a day.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The full surgery, in 3D, is linked right below.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait, how do they reach my brain from my leg?",
+   "pause": 0.1
+  }
+ ]
+}

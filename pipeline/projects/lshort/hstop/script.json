@@ -1,0 +1,80 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.08
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.05,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "To fix your heart, surgeons sometimes stop it completely.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "On purpose?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "In bypass surgery, they build detours around blocked heart arteries.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "First, they cut down the middle of your breastbone, and spread it open.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Since before you were born, your heart has never stopped. Now, they stop it.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "A special solution, often cooled, flows into the heart, and it goes still.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Then what keeps me alive?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "A machine. It adds oxygen to your blood, and pumps it through your body.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The surgeon sews a vein from your leg past the blockage. Blood now flows around it.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "When the detours are done, the heart is restarted.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "All four heart procedures, in 3D, are linked right below.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait, they really stop my heart?",
+   "pause": 0.1
+  }
+ ]
+}

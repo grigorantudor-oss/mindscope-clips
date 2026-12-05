@@ -1,0 +1,85 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.08
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.05,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "This brain tumor is glowing pink. And it's not a filter.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Then what is it?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Some brain tumors, called gliomas, grow finger-like edges into healthy brain.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Under normal light, those edges look almost the same as healthy tissue.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "So how does the surgeon know where to stop?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "A few hours before surgery, the patient drinks a pink liquid. Its name is five A L A.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "It travels through the blood, and builds up inside the tumor cells. Healthy brain barely takes it up.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "In the operating room, the microscope switches to blue light.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "And the tumor glows bright pink. Even the hidden fingers.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "In the main trial, more tumors were removed completely with the glow than with normal light.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The catch? Under blue light, normal brain anatomy is harder to see.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The full surgery, in 3D, is linked right below.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait, why is that tumor pink?",
+   "pause": 0.1
+  }
+ ]
+}

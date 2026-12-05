@@ -1,0 +1,80 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.08
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.05,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "During a heart attack, doctors can open the blocked artery through a tiny hole in your wrist.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Through my wrist?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "A fatty plaque cracks, a clot forms, and a heart artery closes. Every minute, more muscle is at risk.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "So a thin tube slides up your arm, past your shoulder, and into your heart's arteries.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "A wire, about as thin as a guitar string, slips through the blockage.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "A tiny balloon inflates, and squeezes the plaque against the wall. Blood rushes back in.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Then a stent. A tiny tube of metal mesh that stays behind, holding the artery open.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "But why the wrist?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "The wrist artery sits close to the skin, so bleeding is easy to control.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Today, guidelines recommend it as the default route.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "All four heart procedures, in 3D, are linked right below.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait, they reach my heart through my wrist?",
+   "pause": 0.1
+  }
+ ]
+}

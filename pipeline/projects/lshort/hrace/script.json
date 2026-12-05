@@ -1,0 +1,85 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.08
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.05,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "To give you a new heart valve, doctors can make your heart race at two hundred beats a minute.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Why would they do that?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "In some older people, the aortic valve gets stiff with calcium. It barely opens.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "A new valve, made of animal tissue on a metal frame, is crimped tight onto a balloon.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "It travels up an artery from your groin, all the way to your heart.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Then comes the strange part.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "At two hundred beats a minute, the heart barely pumps. Blood flow almost stops, for a few seconds.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "That's when the balloon inflates. The new valve opens inside the old one.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The pacing stops, and the new valve starts working immediately.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "And I'm awake for this?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Often, only sedated. In one study, eighty percent of patients went home the next day.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "All four heart procedures, in 3D, are linked right below.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait, they make my heart race on purpose?",
+   "pause": 0.1
+  }
+ ]
+}

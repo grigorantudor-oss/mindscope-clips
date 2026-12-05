@@ -1,0 +1,80 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.08
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.05,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "To fix a chaotic heartbeat, doctors put scars inside your heart. On purpose.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Scars? Why?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "In atrial fibrillation, the upper chambers stop beating properly. They quiver.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "In one landmark study, ninety-four percent of the triggers came from the same place.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The veins that bring blood back from your lungs.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "So a catheter goes up a vein in your leg, all the way into your heart.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Around each of those veins, doctors create a ring of scar tissue. Point by point.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Scar doesn't carry electricity. So the bad signals get trapped inside the ring.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "And they burn it?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "For years, with heat or extreme cold. The newest method uses short bursts of electricity instead.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "All four heart procedures, in 3D, are linked right below.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait, they put scars in my heart?",
+   "pause": 0.1
+  }
+ ]
+}

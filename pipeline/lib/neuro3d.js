@@ -3,7 +3,7 @@
 // Time-driven via hf-seek. window.NEU = { keys: {...}, dots: [...] } must be set before this script.
 (function () {
 function init() {
-  const W = 1920, H = 1080, GW = 1440, GH = 810;
+  const PORT = !!window.NEU.portrait, W = PORT ? 1080 : 1920, H = PORT ? 1920 : 1080, GW = PORT ? 810 : 1440, GH = PORT ? 1440 : 810;
   const cv = document.getElementById('org-gl'), glow = document.getElementById('org-glow'), gctx = glow.getContext('2d');
   const R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: true });
   R.setPixelRatio(1); R.setSize(GW, GH, false); R.setClearColor(0x000000, 0);

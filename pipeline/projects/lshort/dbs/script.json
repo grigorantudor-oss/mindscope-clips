@@ -1,0 +1,80 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.08
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.05,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "Some people have a battery under their skin, wired deep into their brain.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Why would anyone need that?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Parkinson's disease can cause shaking, stiffness, and slow movement.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Deep in the brain, the movement circuits fire in a disorganized way.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "So surgeons place thin wires, called electrodes, into small targets deep inside.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The wires run under the scalp, down the neck, to a battery near the collarbone.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "It works a lot like a pacemaker. Steady pulses override the faulty signals.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "So it cures it?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "No. But it can ease tremor and stiffness.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "In one large trial, people gained almost five extra hours a day of good symptom control.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The full surgery, in 3D, is linked right below.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait, why is there a battery wired to my brain?",
+   "pause": 0.1
+  }
+ ]
+}

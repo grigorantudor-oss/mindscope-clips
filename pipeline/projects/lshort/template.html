@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>__TITLE__</title>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/three.min.js"></script>
+<script src="assets/data.js"></script>
+<style>
+@font-face{font-family:'Rubik';src:url('assets/fonts/Rubik-VF.ttf') format('truetype');font-weight:300 900;font-style:normal}
+/*BASE_CSS*/
+#bg-rad{background:radial-gradient(ellipse 70% 45% at 50% 42%,__BG__)}
+.chip.green{border-color:#5dffa8;color:#d9ffe9;box-shadow:0 0 40px rgba(60,255,150,.35)}
+.chip.c{left:50%;transform:translateX(-50%)}
+#cta{position:absolute;left:0;right:0;top:560px;text-align:center;opacity:0}
+#cta .b{display:inline-block;padding:26px 54px;border-radius:999px;background:rgba(10,20,34,.9);border:3px solid #7fe3ff;font-weight:900;font-size:56px;letter-spacing:3px;color:#e9fbff;box-shadow:0 0 60px rgba(127,227,255,.45)}
+#cta .s{margin-top:22px;font-weight:800;font-size:40px;letter-spacing:4px;color:#ffd9a0}
+#cta .l{margin-top:18px;font-weight:800;font-size:36px;letter-spacing:12px;color:#7fe3ff}
+__CSS__
+/*BASE_TAIL*/
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1080" data-height="1920">
+  <div id="bg" class="layer clip" data-start="0" data-duration="__DUR__" data-track-index="0">
+    <div id="bg-rad" class="layer"></div>
+    <svg id="bg-grid" class="layer" viewBox="0 0 1080 1920"><g id="gridlines" stroke="#2a4a6a" stroke-width="1.5" fill="none"></g></svg>
+    <div id="bg-dots" class="layer"></div>
+  </div>
+  <div id="gl3d" class="layer clip" data-start="0" data-duration="__DUR__" data-track-index="1">
+    <canvas id="org-glow" width="270" height="480"></canvas>
+    <canvas id="org-gl" width="810" height="1440"></canvas>
+  </div>
+  <div id="ovs" class="layer clip" data-start="0" data-duration="__DUR__" data-track-index="2">
+__HTML__
+    <div id="cta"><div class="b">__CTA1__</div><div class="s">__CTA2__</div><div class="l">MIND SCOPE</div></div>
+    <div id="redflash"></div><div id="flash"></div>
+  </div>
+  <div id="caps" class="layer clip" data-start="0" data-duration="__DUR__" data-track-index="3"><div id="you"><i></i>YOU</div></div>
+  <div class="layer clip" id="grainwrap" data-start="0" data-duration="__DUR__" data-track-index="4"><div id="grain" class="layer"></div><div id="vig" class="layer"></div></div>
+  <audio id="mix" data-start="0" data-duration="__DUR__" data-track-index="5" src="assets/mix.wav" data-volume="1"></audio>
+</div>
+<script>
+(function () {
+  const c = T.cue, END = T.dur, K = {};
+  const add = (p, ...ks) => { (K[p] = K[p] || []).push(...ks); };
+  const step = (p, t, a, b) => add(p, [t - 0.002, a, 'l'], [t, b, 'l']);
+  const hold = (p, v) => add(p, [0, v], [END, v]);
+__KEYS__
+  Object.values(K).forEach(k => k.sort((a, b) => a[0] - b[0]));
+  window.NEU = { keys: K, dots: window.SEG_DOTS || [], portrait: true };
+})();
+</script>
+<script src="assets/__ENGINE__"></script>
+<script>
+(function () {
+  const c = T.cue, END = T.dur, tl = gsap.timeline({ paused: true });
+  const R = i => { const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
+  const g = document.getElementById('gridlines'); let gl = '';
+  for (let i = -8; i <= 8; i++) gl += `<line x1="${540 + i * 70}" y1="1100" x2="${540 + i * 260}" y2="1920"/>`;
+  for (let j = 0; j < 9; j++) { const y = 1100 + Math.pow(j / 8, 1.8) * 820; gl += `<line x1="0" y1="${y}" x2="1080" y2="${y}" opacity="${0.3 + j * 0.08}"/>`; }
+  g.innerHTML = gl;
+  const dots = document.getElementById('bg-dots');
+  for (let i = 0; i < 28; i++) { const d = document.createElement('div'); d.className = 'd'; d.style.left = (R(i) * 1080) + 'px'; d.style.top = (R(i + 40) * 1920) + 'px'; d.style.transform = `scale(${0.5 + R(i + 80)})`; d.style.background = '#7fe3ff'; d.style.boxShadow = '0 0 14px #7fe3ff'; dots.appendChild(d); }
+  tl.fromTo('#bg-dots .d', { y: 0 }, { y: -260, duration: END, ease: 'none' }, 0);
+  tl.fromTo('#bg-grid', { y: 0 }, { y: 70, duration: END, ease: 'none' }, 0);
+  tl.fromTo('#grain', { backgroundPosition: '0px 0px' }, { backgroundPosition: '480px 960px', duration: END, ease: 'steps(400)' }, 0);
+  function lab(id, t0, t1) {
+    tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: 0.25 }, t0);
+    tl.fromTo(id + ' .ln', { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: 'expo.out' }, t0 + 0.05);
+    tl.fromTo(id + ' .bx', { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2)' }, t0 + 0.18);
+    tl.to(id, { opacity: 0, duration: 0.2 }, t1);
+  }
+  function chip(id, t0, t1) { tl.fromTo(id, { opacity: 0, y: -24 }, { opacity: 1, y: 0, duration: 0.35, ease: 'back.out(2)' }, t0); tl.to(id, { opacity: 0, duration: 0.2 }, t1); }
+  function tag(id, t0, t1) { tl.fromTo(id, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2.5)' }, t0); tl.to(id, { opacity: 0, duration: 0.2 }, t1); }
+  function flash(t, o) { tl.fromTo('#flash', { opacity: 0 }, { opacity: o, duration: 0.05 }, t); tl.to('#flash', { opacity: 0, duration: 0.4 }, t + 0.06); }
+  function red(t, o) { tl.fromTo('#redflash', { opacity: 0 }, { opacity: o, duration: 0.08 }, t); tl.to('#redflash', { opacity: 0, duration: 0.5 }, t + 0.1); }
+  function qmark(id, t0, t1) { tl.fromTo(id, { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'elastic.out(1,0.5)' }, t0); tl.to(id, { opacity: 0, duration: 0.2 }, t1); }
+  function card(id, t0, t1) { tl.fromTo(id, { opacity: 0, y: -24, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: 'back.out(2)' }, t0); tl.to(id, { opacity: 0, duration: 0.25 }, t1); }
+  function count(id, a, b, t0, d, fmt) { const o = { v: a }, el = document.getElementById(id);
+    tl.fromTo(o, { v: a }, { v: b, duration: d, ease: 'power2.out', onUpdate: () => { el.textContent = fmt(o.v); } }, t0); }
+  function cta(t0, t1) { tl.fromTo('#cta', { opacity: 0 }, { opacity: 1, duration: 0.2 }, t0); tl.fromTo('#cta .b', { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: 'back.out(2.6)' }, t0 + 0.05);
+    tl.fromTo('#cta .s', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power3.out' }, t0 + 0.25); tl.fromTo('#cta .l', { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'expo.out' }, t0 + 0.4);
+    tl.to('#cta', { opacity: 0, y: -60, filter: 'blur(12px)', duration: 0.4, ease: 'power3.in' }, t1); }
+__TL__
+  // captions
+  const caps = document.getElementById('caps'), groups = [];
+  T.lines.forEach(L => {
+    const ws = T.words.filter(w => w.line === L.i); let cur = [];
+    ws.forEach((w, j) => { cur.push(w); const len = cur.map(x => x.w).join(' ').length;
+      if (j === ws.length - 1 || cur.length >= 3 || len >= 15 || /[.,?!:]$/.test(w.w)) { groups.push({ who: L.who, ws: cur, lineEnd: L.end }); cur = []; } });
+  });
+  groups.forEach((G2, gi) => {
+    const d2 = document.createElement('div'); d2.className = 'cg' + (G2.who === 'P' ? ' p' : '');
+    d2.innerHTML = G2.ws.map(w => `<span>${w.w}</span>`).join(''); caps.appendChild(d2);
+    const t0 = G2.ws[0].start, nxt = groups[gi + 1], t1 = Math.min(nxt ? nxt.ws[0].start - 0.05 : END, G2.lineEnd + 0.35);
+    tl.fromTo(d2, { opacity: 0, scale: 0.86, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.12, ease: 'back.out(2)' }, Math.max(0, t0 - 0.04));
+    tl.set(d2, { opacity: 0 }, t1);
+    const sp = d2.querySelectorAll('span');
+    G2.ws.forEach((w, k) => { tl.set(sp[k], { color: G2.who === 'P' ? '#ffffff' : '#ffc24b' }, w.start);
+      if (k + 1 < G2.ws.length) tl.set(sp[k], { color: G2.who === 'P' ? '#ffb3d9' : '#ffffff' }, G2.ws[k + 1].start); });
+  });
+  T.lines.filter(L => L.who === 'P').forEach(L => {
+    tl.fromTo('#you', { opacity: 0, y: 12, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: 'back.out(2.5)' }, L.start - 0.08);
+    tl.to('#you', { opacity: 0, duration: 0.15 }, Math.min(END - 0.05, L.end + 0.3));
+  });
+  window.__timelines = window.__timelines || {}; window.__timelines['main'] = tl;
+})();
+</script>
+</body></html>
