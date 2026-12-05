@@ -11,7 +11,7 @@ SPEC = dict(slug='ls-hstop', title='Why surgeons stop your heart on purpose', en
   html=Q.format(id='q1') + Q.format(id='q2') + CHIP('c-stop', 'HEART STOPPED · ON PURPOSE', 'hot') + LAB('l-blk', 'block', 'BLOCKED ARTERIES', 'hot') +
     CARD('k-bp', 'BYPASS SURGERY', 'DETOURS AROUND THE BLOCKAGES') + LAB('l-st', 'sternum', 'BREASTBONE', 'gold', 'CUT AND SPREAD OPEN') +
     CHIP('c-cold', 'COLD SOLUTION · THE HEART GOES STILL', 'hot') + LAB('l-hlm', 'hlm', 'HEART-LUNG MACHINE', 'green', 'ADDS OXYGEN · PUMPS BLOOD').replace('lab r ', 'lab l ') +
-    LAB('l-gr', 'graft', 'VEIN FROM YOUR LEG', 'gold', 'PAST THE BLOCKAGE') + CHIP('c-re', 'HEART RESTARTED', 'green'),
+    LAB('l-gr', 'graft', 'VEIN FROM YOUR LEG', 'gold', 'PAST THE BLOCKAGE').replace('lab r ', 'lab l ') + CHIP('c-re', 'HEART RESTARTED', 'green'),
   keys='''
   const HOV = [0.3, 0.06, 14.85, 0.1, 0.5, 0], HF = [0.35, 0.1, 10.53, 0.2, -0.2, 0.6], CH = [0.05, 0.04, 6.4, 60, 2.2, 0], HG = [0.35, 0.1, 13.23, 0.3, 0.6, 0.5];
   add('cam', [0, HOV], [c.completely + 0.5, [0.35, 0.06, 12.69, 0.1, 0.45, 0], 's'], [c.bypass - 0.12, [0.38, 0.06, 12.42, 0.1, 0.45, 0]]);
