@@ -56,4 +56,4 @@ Rularea de dimineață face și research, nu doar clipuri:
 5. Când un format are 3 clipuri la rând sub media canalului, îi schimbăm hook-ul sau titlul.
 
 ## Clipuri deja programate
-Rularea zilnică face doar sloturile care lipsesc din `history.json`. Ce e deja făcut (status „pending” sau „scheduled”) nu se refăcut.
+Rularea zilnică face doar sloturile care lipsesc din `history.json`. Ce e deja făcut (status „pending” sau „scheduled”) nu se reface.
