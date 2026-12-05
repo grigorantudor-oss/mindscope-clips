@@ -1,0 +1,62 @@
+
+@font-face{font-family:'Rubik';src:url('assets/fonts/Rubik-VF.ttf') format('truetype');font-weight:300 900;font-style:normal}
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#03060c;font-family:'Rubik',sans-serif;color:#eaf6ff}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;background:#03060c}
+.layer{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none}
+/* ---------- background ---------- */
+#bg-rad{background:radial-gradient(ellipse 70% 45% at 50% 40%,#0d2440 0%,#071427 45%,#03060c 100%)}
+#bg-grid{opacity:.35}
+#bg-dots .d{position:absolute;width:6px;height:6px;border-radius:50%;background:#5fd0ff;box-shadow:0 0 14px #5fd0ff;opacity:.35}
+#vig{background:radial-gradient(ellipse 80% 60% at 50% 42%,transparent 55%,rgba(0,0,0,.75) 100%)}
+#grain{opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>");mix-blend-mode:screen}
+/* ---------- 3D ---------- */
+#org-glow{position:absolute;left:0;top:0;width:1920px;height:1080px;filter:blur(16px) brightness(1.7) saturate(1.4);mix-blend-mode:screen;opacity:.85}
+#org-gl{position:absolute;left:0;top:0;width:1920px;height:1080px}
+/* ---------- anchored 3D labels ---------- */
+.lab{position:absolute;width:0;height:0;opacity:0}
+.lab .dot{position:absolute;left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 0 18px 4px rgba(127,227,255,.9)}
+.lab .ln{position:absolute;top:-1.5px;height:3px;background:linear-gradient(90deg,rgba(255,255,255,.9),rgba(127,227,255,.4));transform-origin:left center}
+.lab .bx{position:absolute;top:-34px;white-space:nowrap;padding:12px 22px;border-radius:14px;background:rgba(6,16,30,.82);border:2px solid rgba(127,227,255,.75);font-weight:700;font-size:30px;letter-spacing:1px;box-shadow:0 0 30px rgba(63,200,255,.25)}
+.lab .bx small{display:block;font-size:22px;font-weight:500;color:#9fd8f2;letter-spacing:2px;margin-top:2px}
+.lab.r .ln{left:0;width:110px}.lab.r .bx{left:110px}
+.lab.l .ln{right:0;width:110px;transform-origin:right center;left:auto}.lab.l .bx{right:110px}
+.lab.up .bx{top:-150px}.lab.up .ln{transform:rotate(-50deg)}
+.lab.hot .dot{background:#ffd6c8;box-shadow:0 0 22px 6px rgba(255,90,60,.9)}
+.lab.hot .bx{border-color:#ff6a3d;box-shadow:0 0 34px rgba(255,90,60,.35)}
+.lab.gold .bx{border-color:#ffc24b;box-shadow:0 0 34px rgba(255,194,75,.35)}
+.lab.gold .dot{box-shadow:0 0 22px 6px rgba(255,194,75,.9)}
+/* ---------- generic overlay bits ---------- */
+.ov{position:absolute;inset:0;opacity:0}
+.chip{position:absolute;padding:12px 26px;border-radius:999px;font-weight:800;font-size:32px;letter-spacing:2px;white-space:nowrap;background:rgba(6,16,30,.85);border:2.5px solid #7fe3ff;box-shadow:0 0 34px rgba(63,200,255,.3)}
+.chip.hot{border-color:#ff4d5e;color:#ffd9dc;box-shadow:0 0 40px rgba(255,59,78,.45)}
+.chip.gold{border-color:#ffc24b;color:#fff1cf;box-shadow:0 0 40px rgba(255,194,75,.4)}
+.stamp{position:absolute;left:50%;transform:translateX(-50%);font-weight:900;font-size:96px;letter-spacing:4px;color:#ff4d5e;text-shadow:0 0 40px rgba(255,59,78,.8),0 6px 0 #3a0710;white-space:nowrap}
+.hud-title{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:46px;letter-spacing:6px;color:#9fe9ff}
+/* flash */
+#flash{position:absolute;inset:0;background:#fff;opacity:0;mix-blend-mode:screen}
+#redflash{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(255,59,78,.55),rgba(255,59,78,0) 60%);opacity:0}
+/* captions */
+#caps{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.cg{position:absolute;left:200px;right:200px;top:930px;text-align:center;font-weight:700;font-size:46px;line-height:1.15;opacity:0;color:#fff;
+  text-shadow:0 0 2px #000,0 3px 0 #000,0 -2px 0 #000,3px 0 0 #000,-3px 0 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000,-2px -2px 0 #000,0 8px 18px rgba(0,0,0,.7)}
+.cg.p{color:#ffb3d9}
+.cg span{display:inline-block;margin:0 .12em}
+#you{position:absolute;left:50%;top:868px;transform:translateX(-50%);padding:8px 24px 8px 10px;border-radius:999px;background:rgba(255,120,190,.18);border:2.5px solid #ff8fc7;font-weight:800;font-size:30px;letter-spacing:3px;color:#ffd6ec;opacity:0;white-space:nowrap}
+#you i{display:inline-block;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#ffd6ec 0 28%,transparent 29%),radial-gradient(circle at 50% 100%,#ffd6ec 0 45%,transparent 46%);background-color:#ff6fb3;vertical-align:middle;margin-right:12px}
+
+/* long-form extras */
+#chap{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 60% 50% at 50% 50%,rgba(3,8,16,.25),rgba(3,6,12,.92))}
+#chap .n{position:absolute;left:0;right:0;top:380px;text-align:center;font-weight:800;font-size:34px;letter-spacing:14px;color:#7fe3ff}
+#chap .t{position:absolute;left:0;right:0;top:440px;text-align:center;font-weight:900;font-size:110px;letter-spacing:3px;color:#fff;text-shadow:0 0 50px rgba(127,227,255,.5)}
+#chap .bar{position:absolute;left:50%;top:600px;width:520px;height:4px;margin-left:-260px;background:linear-gradient(90deg,transparent,#7fe3ff,transparent);transform-origin:center}
+#bug{position:absolute;right:48px;top:40px;font-weight:800;font-size:22px;letter-spacing:8px;color:rgba(159,233,255,.55)}
+#prog{position:absolute;left:0;top:0;height:5px;width:0;background:linear-gradient(90deg,#7fe3ff,#ff6fb3);box-shadow:0 0 14px #7fe3ff}
+.card2{position:absolute;border-radius:26px;background:rgba(8,10,20,.88);border:2.5px solid rgba(255,194,75,.6);padding:24px 40px;opacity:0;text-align:center}
+.card2 .k{font-weight:700;font-size:30px;letter-spacing:3px;color:#ffe3a8}
+.card2 .v{font-weight:900;font-size:56px;margin-top:4px;color:#fff}
+.chip.green{border-color:#5dffa8;color:#d9ffe9;box-shadow:0 0 40px rgba(60,255,150,.35)}
+#xray{position:absolute;inset:0;opacity:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 6px)}
+#bluewash{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 70% 60% at 50% 45%,rgba(40,80,255,.28),rgba(10,20,90,.55));mix-blend-mode:screen}
+.lab.green .dot{background:#d8ffe9;box-shadow:0 0 22px 6px rgba(125,255,184,.9)}
+.lab.green .bx{border-color:#7dffb8;box-shadow:0 0 34px rgba(125,255,184,.35)}

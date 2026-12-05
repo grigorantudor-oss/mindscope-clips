@@ -1,0 +1,536 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.02,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "Somewhere in the world right now, a surgeon is holding a piece of someone's skull. And the patient is awake. Talking.",
+   "pause": 0.42,
+   "seg": "S0"
+  },
+  {
+   "who": "P",
+   "text": "Wait. Awake? During brain surgery?",
+   "pause": 0.32,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "Yes. And that's not even the strangest thing that happens in a modern operating room.",
+   "pause": 0.42,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "In this video, you'll see five real brain surgeries, from the inside.",
+   "pause": 0.42,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "A tumor that glows pink. A piece of skull that gets stored in someone's belly. A metal coil that travels from your leg into your brain. And wires deep in the brain, run by a battery in the chest.",
+   "pause": 0.42,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "Let's start with the one that sounds impossible.",
+   "pause": 2.6,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "Imagine a tumor growing right next to the part of your brain that lets you speak.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Take out too little, and it can grow back. Take out a few millimeters too much, and you could lose words, or the ability to speak.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "On a scan, brains look roughly the same. But the exact spots that control your words and movement can sit a little differently in each person.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Before surgery, a navigation system turns your MRI scans into a 3D map, so the surgeon knows exactly where the tumor sits.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Many patients even meet a neuropsychologist first, to practice the tasks they'll do on the operating table.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "So surgeons do something that sounds wild. They ask you.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "First, you're put to sleep. The surgeon opens the scalp, and temporarily removes a window of bone.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Then, they wake you up.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "P",
+   "text": "But doesn't that hurt?",
+   "pause": 0.32,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Your scalp is numbed. And here's the surprising part. The brain itself has no pain receptors. It can't feel the touch.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Now the mapping begins. The surgeon gently stimulates tiny spots on the surface of the brain.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Meanwhile, you're asked to talk. Count. Name pictures on a screen. Move your hand.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "If you suddenly can't find a word when one spot is stimulated, that spot gets marked. Don't cut here.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Spot by spot, they build a map of your brain, while you're talking to them.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Then they remove the tumor, working around the marks. In a way, you're the alarm system.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "When it's done, you're put back to sleep, the bone goes back, and the scalp is closed.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "The same idea is used in some epilepsy surgeries, to find what's safe to remove.",
+   "pause": 2.4,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "And it's not only for speech. It's also used near the areas that control movement and vision.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "One cancer center alone performs more than a hundred of these awake surgeries every year.",
+   "pause": 2.6,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Some brain tumors have a nasty trick. They don't have clean edges.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "A glioma sends tiny, finger-like projections into the healthy brain around it. Under normal light, tumor and brain can look almost the same.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "P",
+   "text": "So how do they know where to stop?",
+   "pause": 0.32,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "A few hours before surgery, the patient drinks a liquid. Some surgeons call it the pink drink.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "It's called five A L A. It travels through the blood, into the brain, and builds up inside the tumor cells.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "Healthy brain tissue doesn't light up the same way.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "In the operating room, the surgeon switches the microscope to blue light.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "And the tumor glows. Bright pink. The healthy brain around it stays dark.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "Now the surgeon can see those hidden fingers, and follow them.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "In a large trial, surgeons using the glow were able to remove tumors more completely than with normal white light.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "That main trial included three hundred and twenty-two patients.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "There is a catch, though. Under blue light, normal brain anatomy is harder to see.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "Europe approved it in two thousand seven. The US followed ten years later.",
+   "pause": 2.4,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "It became the first optical imaging agent approved in the US for brain tumor surgery, almost two decades after it was first used in a patient.",
+   "pause": 2.6,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "Your skull is perfect armor. Until the thing inside it starts to swell.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "After a severe head injury, or a large stroke, the brain can swell. But the skull doesn't stretch.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "So the pressure rises, and the swelling brain gets squeezed against the bone.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "The fix sounds brutal. Surgeons remove a large piece of the skull, and leave it off.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "It's called a decompressive craniectomy. Now the brain has room to swell outward, instead of crushing itself.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "P",
+   "text": "Wait. What happens to the piece of skull?",
+   "pause": 0.32,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "It has to be kept safe until the swelling goes down.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "Some hospitals freeze it, at around minus thirty degrees Celsius. Others do something even stranger.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "They tuck it under the skin of the patient's belly.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "The bone waits there, in a pocket of fat, for weeks or months.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "Some surgeons use the thigh instead. And here's the surprising part: the body can keep parts of that bone alive while it waits.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "When the brain has calmed down, surgeons take the bone back out of the abdomen, and put it back on the skull. That's called a cranioplasty.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "In one group of patients, the bone stayed in the belly anywhere from two weeks to more than seven months.",
+   "pause": 2.4,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "In one randomized trial, patients got their own bone back after about three months.",
+   "pause": 2.6,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "An aneurysm is a weak spot in an artery wall. Blood pushes on it, and it bulges out like a tiny balloon.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "If it bursts, it can cause life-threatening bleeding in the brain.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "One way to fix it is to open the skull, and place a tiny metal clip across the neck of the balloon.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "But there's another way. One that doesn't cut the skull at all.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "P",
+   "text": "Then how do they reach it?",
+   "pause": 0.32,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "Through your leg. A thin tube, called a catheter, goes into an artery in your groin.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "Guided by live X-ray, it's threaded all the way up, through the body, into the arteries of the brain.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "When the tip reaches the aneurysm, the doctor pushes out a coil.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "It's made of soft platinum, shaped like a spring. Some coils are thinner than a human hair.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "Coils show up clearly on X-ray, so the doctor can watch every loop being placed.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "Inside the balloon, the coil curls up on itself. Then another. And another. Until the aneurysm is packed.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "Blood that flows in now hits a tangle of metal, slows down, and clots. The balloon is sealed off from the inside.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "If the opening of the aneurysm is wide, a tiny stent or balloon can hold the coils in place.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "And because there's no cut in the skull, recovery is usually much faster.",
+   "pause": 2.4,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "Many patients leave the hospital after about a day.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "The first versions of this idea used tiny balloons, back in the nineteen seventies. Detachable platinum coils were invented in nineteen eighty-nine.",
+   "pause": 2.6,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "Parkinson's disease can cause shaking, stiffness, and slow movement.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "In the US alone, it affects an estimated one million people.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "Medication helps. But in later stages, it can wear off, leaving long stretches where the body won't cooperate.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "Deep in the brain, the movement circuits are firing in a disorganized way.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "So surgeons place thin wires, called electrodes, into small targets deep in the brain.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "The wires run under the scalp, down the neck, to a small battery pack under the skin near the collarbone.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "Placing the battery is often a separate operation, done while the patient is asleep.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "It works a lot like a pacemaker for the heart. It sends steady electrical pulses that override the faulty signals.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "P",
+   "text": "So it cures Parkinson's?",
+   "pause": 0.32,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "No. It doesn't stop the disease. But it can ease tremor and stiffness, and many people can take less medication.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "In one large trial, people with the device gained almost five extra hours a day when their symptoms were under control.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "And doctors can fine-tune the pulses after surgery, to get the settings just right.",
+   "pause": 2.4,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "For Parkinson's, the FDA approved these brain targets back in two thousand two. Today, it's a standard treatment for advanced Parkinson's.",
+   "pause": 2.6,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "A brain that can't feel pain. A tumor that glows. A skull stored in a belly. A coil that travels from your leg to your brain. And a battery that talks to your neurons.",
+   "pause": 0.42,
+   "seg": "S6"
+  },
+  {
+   "who": "N",
+   "text": "Every one of these happens in hospitals, every single day.",
+   "pause": 0.42,
+   "seg": "S6"
+  },
+  {
+   "who": "N",
+   "text": "If you want to see what happens inside the rest of your body, watch this one next.",
+   "pause": 0.42,
+   "seg": "S6"
+  },
+  {
+   "who": "N",
+   "text": "Thanks for watching Mind Scope.",
+   "pause": 1.2,
+   "seg": "S6"
+  }
+ ]
+}
