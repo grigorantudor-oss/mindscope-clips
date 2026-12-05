@@ -1,0 +1,53 @@
+# Limit Lab — planul de postare
+
+Canal: **Limit Lab** (YouTube, contul tudorgrigoran123@gmail.com, conectat prin Windsor.ai, account id `157962`).
+Nișă: teste interactive pe care privitorul le face odată cu clipul (respirație, auz, ochi, reflexe).
+Totul e făcut din cod, cu voce gratuită (Kokoro `af_heart`), fără credite Higgsfield.
+
+## Ritm: 3 Shorts pe zi
+O singură rulare dimineața (10:37, ora României) face cele 3 clipuri, le urcă **private** și le programează să devină publice la:
+
+| Slot | Ora României | Pentru cine |
+|---|---|---|
+| A | 15:00 | dimineața în SUA (ET), după-amiaza în Europa |
+| B | 19:00 | prânzul în SUA, seara în Europa |
+| C | 23:00 | după-amiaza în SUA (ET/PT) |
+
+Ai cel puțin 4 ore să vezi clipurile (ți le trimit în chat după fiecare rulare). Dacă unul nu-ți place, îl ștergi din YouTube Studio înainte să devină public.
+
+## Calendarul săptămânii
+
+| Zi | 15:00 | 19:00 | 23:00 |
+|---|---|---|---|
+| Luni | Plămâni (cerc) | Culori | Cronometru |
+| Marți | Auz | Cronometru | Plămâni (bară) |
+| Miercuri | Culori | Plămâni (cerc) | Auz |
+| Joi | Cronometru | Culori | Plămâni (bară) |
+| Vineri | Plămâni (cerc) | Auz | Cronometru |
+| Sâmbătă | Culori | Cronometru | Plămâni (bară) |
+| Duminică | Auz | Culori | Plămâni (cerc) |
+
+Pe săptămână: 7 plămâni, 5 culori, 5 cronometru, 4 auz = 21 de clipuri.
+
+## Formatele
+- **Plămâni** (`breath`): ține-ți respirația, bila trece pe la 4 etape (vârste, sau nivele ca BEGINNER → FREEDIVER). Variante: cerc cu cronometru în mijloc, sau bară verticală.
+- **Auz** (`hearing`): un sunet urcă de la 8.000 la 17.000 Hz; „când nu-l mai auzi, aia e vârsta urechilor tale”. Pragurile sunt cele din testul AsapSCIENCE (8 kHz toată lumea, 12 kHz sub 50, 15 kHz sub 40, 16 kHz sub 30, 17 kHz sub 24). Ne oprim la 17 kHz pentru că YouTube taie frecvențele mai înalte la compresie.
+- **Cronometru** (`stop`): „pune pauză exact la 10.00”. Ținta se schimbă (10.00, 7.77, 5.00, 3.33, 12.34, 6.66…). Bun pentru comentarii.
+- **Culori** (`oddcolor`): găsește pătratul cu altă nuanță, 6 nivele tot mai grele.
+
+## Reguli ca să nu pară „template” (YouTube nu monetizează conținut repetitiv)
+1. În aceeași zi, cele 3 clipuri au formate și fundaluri diferite (forest, space, ocean, sunset, lab).
+2. Titlul, replicile și varianta se schimbă de fiecare dată; nicio replică nu se repetă la aceeași formulă două zile la rând.
+3. Fără statistici inventate („doar 1% reușesc”) și fără promisiuni medicale. Auzul și respirația au mențiunea „for fun, not a medical test”.
+4. La respirație, în descriere: „Stop if you feel dizzy. Never practice breath holding in water.”
+5. Fiecare clip se termină cum a început (buclă), are subtitrări mici, fontul Rubik.
+
+## Titluri și descrieri
+- Titlu scurt (sub 60 de caractere), cu `#shorts` la final. Ex.: „How Old Are Your Ears? 🎧 #shorts”.
+- Descriere: 2–3 rânduri + o întrebare pentru comentarii + 3–5 hashtag-uri.
+- Categorie: Entertainment (24). „Made for kids”: nu.
+
+## Cum crește planul
+- Raportul săptămânal citește ce a mers; formatul cu cele mai multe vizualizări primește un slot în plus în săptămâna următoare, cel mai slab pierde unul.
+- Formate noi de adăugat: test de memorie (ține minte secvența), „don't blink”, „oprește bila exact în mijloc”, iluzii optice.
+- Când un format are 3 clipuri sub media canalului la rând, îi schimbăm hook-ul sau titlul.

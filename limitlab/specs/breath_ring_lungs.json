@@ -1,0 +1,7 @@
+{"format": "breath", "layout": "ring", "theme": "forest", "seed": 11,
+ "title": [[["HOW OLD ARE", false]], [["YOUR ", false], ["LUNGS", true], ["?", false]]],
+ "labels": ["80 YEARS", "60 YEARS", "40 YEARS", "20 YEARS"],
+ "lines": {"intro": "Let's see how long you can hold your breath!", "deep": "Take a deep breath...",
+           "countdown": ["Three.", "Two.", "One."], "hold": "Hold it!",
+           "stages": ["Okay, you made it to eighty. Nice!", "Sixty! Keep going, great job. Just a little more!",
+                      "Forty?! Wow, I did not expect you to do that!", "And twenty! Well done, you've got excellent lungs!"]}}

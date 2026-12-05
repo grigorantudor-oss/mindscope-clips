@@ -1,0 +1,5 @@
+{"format": "oddcolor", "theme": "ocean", "seed": 21,
+ "title": [[["FIND THE", false]], [["DIFFERENT ", false], ["COLOR", true]]],
+ "lines": {"intro": "Find the different color before the time runs out.",
+           "levels": ["Level one. Easy.", "Level two.", "Level three.", "Level four. Getting harder.", "Level five.", "Last level!"],
+           "outro": "How many did you find? Comment your level!"}}

@@ -1,0 +1,8 @@
+{"format": "breath", "layout": "line", "theme": "sunset", "seed": 7,
+ "title": [[["CAN YOU HOLD YOUR", false]], [["BREATH", true], [" LIKE A PRO?", false]]],
+ "labels": ["BEGINNER", "AVERAGE", "ATHLETE", "FREEDIVER"], "top_label": "HOLD YOUR BREATH",
+ "gaps": [10.0, 10.0, 10.0, 10.0],
+ "lines": {"intro": "How long can you hold your breath? Let's find out.", "deep": "Big breath in...",
+           "countdown": ["Three.", "Two.", "One."], "hold": "Hold!",
+           "stages": ["Beginner level. Keep holding.", "Average! Most people stop around here.",
+                      "Athlete level! Your lungs are strong.", "Freediver! That's seriously impressive."]}}

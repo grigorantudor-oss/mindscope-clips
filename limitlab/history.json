@@ -1,0 +1,5 @@
+[
+ {"date": "2026-12-06", "slot": "A", "publish_at": "2026-12-06T15:00:00+02:00", "format": "hearing", "theme": "space", "spec": "specs/hearing_ears.json", "file": "clips/2026-12-06_A_hearing.mp4", "title": "How Old Are Your Ears? 🎧 Hearing Age Test #shorts", "video_id": null, "status": "pending"},
+ {"date": "2026-12-06", "slot": "B", "publish_at": "2026-12-06T19:00:00+02:00", "format": "oddcolor", "theme": "ocean", "spec": "specs/oddcolor_eyes.json", "file": "clips/2026-12-06_B_oddcolor.mp4", "title": "Find The Different Color 👀 How Far Can You Get? #shorts", "video_id": null, "status": "pending"},
+ {"date": "2026-12-06", "slot": "C", "publish_at": "2026-12-06T23:00:00+02:00", "format": "breath", "layout": "ring", "theme": "forest", "spec": "specs/breath_ring_lungs.json", "file": "clips/2026-12-06_C_breath-ring.mp4", "title": "How Old Are Your Lungs? 🫁 Hold Your Breath #shorts", "video_id": null, "status": "pending"}
+]

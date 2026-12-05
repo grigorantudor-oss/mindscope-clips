@@ -1,0 +1,4 @@
+{"format": "stop", "theme": "lab", "seed": 3, "target": 10.0,
+ "title": [[["STOP THE TIMER AT", false]], [["EXACTLY ", false], ["10.00", true]]],
+ "lines": {"intro": "Pause the video at exactly ten seconds.", "ready": "Ready?", "go": "Go!",
+           "outro": "Did you hit ten? Comment your time!"}}

@@ -1,0 +1,6 @@
+{"format": "hearing", "theme": "space", "seed": 5,
+ "title": [[["HOW OLD ARE", false]], [["YOUR ", false], ["EARS", true], ["?", false]]],
+ "lines": {"intro": "Put your headphones on, and keep the volume low.",
+           "rule": "When the sound disappears, that's your hearing age.",
+           "go": "Starting now.",
+           "outro": "Where did the sound disappear for you? Tell me in the comments!"}}
