@@ -18,7 +18,8 @@
    "frequency test",
    "interactive challenge",
    "limit lab"
-  ]
+  ],
+  "seed": 5
  },
  {
   "date": "2026-12-06",
@@ -29,8 +30,8 @@
   "spec": "specs/oddcolor_eyes.json",
   "file": "clips/2026-12-06_B_oddcolor.mp4",
   "title": "Find The Different Color 👀 How Far Can You Get? #shorts",
-  "video_id": null,
-  "status": "pending",
+  "video_id": "hKO6RB8IcRM",
+  "status": "scheduled",
   "description": "6 levels, each one harder. Find the tile with a different shade before the time runs out.\nWhich level did you reach? Comment below!\n\n#colortest #eyetest #findthedifference #challenge #shorts",
   "tags": [
    "color test",
@@ -39,7 +40,8 @@
    "find the odd one out",
    "interactive challenge",
    "limit lab"
-  ]
+  ],
+  "seed": 21
  },
  {
   "date": "2026-12-06",
@@ -51,9 +53,9 @@
   "spec": "specs/breath_ring_lungs.json",
   "file": "clips/2026-12-06_C_breath-ring.mp4",
   "title": "How Old Are Your Lungs? 🫁 Hold Your Breath #shorts",
-  "video_id": null,
-  "status": "pending",
-  "description": "Take a deep breath and hold it while the ball goes around the circle: 80, 60, 40, 20 years.\nHow many seconds did you last? Comment your time!\nFor fun only. Stop if you feel dizzy, and never practice breath holding in water.\n\n#holdyourbreath #lungtest #breathchallenge #challenge #shorts",
+  "video_id": "W9lEox4RUxc",
+  "status": "scheduled",
+  "description": "Take a deep breath and hold it while the ball goes around the circle: 80, 60, 40, 20 years.\nHow many seconds did you last? Comment your time!\nFor fun only, not a medical test. Stop if you feel dizzy, and never practice breath holding in water.\n\n#holdyourbreath #lungtest #breathchallenge #challenge #shorts",
   "tags": [
    "hold your breath challenge",
    "how old are your lungs",
@@ -61,7 +63,8 @@
    "breath holding test",
    "interactive challenge",
    "limit lab"
-  ]
+  ],
+  "seed": 11
  },
  {
   "date": "2026-12-07",
@@ -83,8 +86,8 @@
    "interactive challenge",
    "limit lab"
   ],
-  "video_id": null,
-  "status": "pending"
+  "video_id": "Mkux1itzm4M",
+  "status": "scheduled"
  },
  {
   "date": "2026-12-08",
@@ -106,7 +109,7 @@
    "interactive challenge",
    "limit lab"
   ],
-  "video_id": null,
-  "status": "pending"
+  "video_id": "3X7uTZCabGA",
+  "status": "scheduled"
  }
 ]
