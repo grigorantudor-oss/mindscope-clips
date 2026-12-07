@@ -1,0 +1,39 @@
+{
+ "format": "oddcolor",
+ "theme": "forest",
+ "seed": 3618,
+ "title": [
+  [
+   [
+    "HOW SHARP ARE",
+    false
+   ]
+  ],
+  [
+   [
+    "YOUR ",
+    false
+   ],
+   [
+    "EYES",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "One tile has a different shade. Can you spot it in time?",
+  "levels": [
+   "Warm up.",
+   "Round two.",
+   "Round three. Look closely.",
+   "Round four.",
+   "Round five. Almost there.",
+   "Final round!"
+  ],
+  "outro": "Which round got you? Tell me below!"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "format": "breath",
+ "layout": "ring",
+ "theme": "space",
+ "seed": 3869,
+ "title": [
+  [
+   [
+    "HOLD YOUR BREATH",
+    false
+   ]
+  ],
+  [
+   [
+    "FOR ONE ",
+    false
+   ],
+   [
+    "ORBIT",
+    true
+   ]
+  ]
+ ],
+ "labels": [
+  "CADET",
+  "PILOT",
+  "ASTRONAUT",
+  "CAPTAIN"
+ ],
+ "top_label": "LIFT OFF",
+ "lines": {
+  "intro": "Hold your breath for one full orbit. Ready for launch?",
+  "deep": "Deep breath in...",
+  "countdown": [
+   "Three.",
+   "Two.",
+   "One."
+  ],
+  "hold": "Liftoff! Hold it!",
+  "stages": [
+   "Cadet rank. Smooth launch, keep holding.",
+   "Pilot! You are climbing fast. Stay with me.",
+   "Astronaut! You made it to space. So good!",
+   "Captain! One full orbit. You did it!"
+  ]
+ }
+}
