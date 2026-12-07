@@ -1,0 +1,75 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.08
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.05,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "After a full day without sleep, your brain can work like it's drunk.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Like, actually drunk?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "In one study, after seventeen to nineteen hours awake, people did as badly on some tests as someone at zero point zero five percent blood alcohol.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "With more time awake, they sank to zero point one. Above the legal driving limit almost everywhere.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Here's why. While you're awake, a molecule called adenosine builds up between your neurons.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The more of it, the stronger the pressure to sleep.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "And after a night without sleep, your brain's emotional alarm reacted about sixty percent more strongly to upsetting images.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Can't I just drink coffee?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Caffeine only blocks the receptors. The adenosine is still there.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "The full video, hour by hour, is linked right below.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait, so no sleep makes me drunk?",
+   "pause": 0.1
+  }
+ ]
+}

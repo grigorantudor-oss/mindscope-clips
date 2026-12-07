@@ -1,0 +1,75 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.08
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.05,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "Coffee doesn't actually give you energy. It hides how tired you are.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "Wait, what?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "While you're awake, a molecule called adenosine builds up between your brain cells.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "It docks onto receptors, and the more it docks, the sleepier you feel.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Caffeine looks enough like adenosine to sit in those same receptors. But it doesn't switch them on.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "So the signal is blocked. But the adenosine doesn't go anywhere.",
+   "pause": 0.22
+  },
+  {
+   "who": "P",
+   "text": "And when the coffee wears off?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "For most people, half the caffeine is still in the body four to six hours later. And when it's gone, all that adenosine is still waiting.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Drink it every day, and your brain can make more adenosine receptors. So you need more coffee for the same effect.",
+   "pause": 0.22
+  },
+  {
+   "who": "N",
+   "text": "Follow Mind Scope for more.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait, so coffee doesn't wake me up?",
+   "pause": 0.1
+  }
+ ]
+}

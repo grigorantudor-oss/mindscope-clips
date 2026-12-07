@@ -1,0 +1,410 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "am_michael": 0.55,
+    "am_fenrir": 0.45
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.02,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "Right now, while you're awake, a chemical is slowly building up in your brain.",
+   "pause": 0.42,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "Every hour you stay awake, there's more of it. And sleep is the only thing that really clears it.",
+   "pause": 0.42,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "Skip one night, and your brain starts to act a little drunk.",
+   "pause": 0.42,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "Skip two, and the world can start to look strange.",
+   "pause": 0.42,
+   "seg": "S0"
+  },
+  {
+   "who": "P",
+   "text": "Strange how?",
+   "pause": 0.32,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "By the third night, many people see things that aren't there.",
+   "pause": 0.42,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "This is what happens to your body when you don't sleep. Hour by hour.",
+   "pause": 2.6,
+   "seg": "S0"
+  },
+  {
+   "who": "N",
+   "text": "Hour zero. You wake up. Your brain is fresh.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "But every thought, every move, burns energy inside your brain cells.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "One by-product of that is a molecule called adenosine. It builds up in the spaces between your neurons.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "The more adenosine, the stronger the pressure to sleep.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "P",
+   "text": "So that's why I get tired at night?",
+   "pause": 0.32,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Partly. A second system pushes back. Your body clock. During the day, it sends an alerting signal that keeps you going.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Hour sixteen. Late evening. The clock signal fades, and the pressure wins. Normally, this is where you'd fall asleep.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "And coffee? Caffeine doesn't remove adenosine. It blocks the receptors, so your brain can't feel it. The adenosine is still there, waiting.",
+   "pause": 0.42,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "And caffeine lingers. For most people, half of it is still in the body four to six hours later.",
+   "pause": 2.6,
+   "seg": "S1"
+  },
+  {
+   "who": "N",
+   "text": "Hour seventeen. You decide to stay up.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "In one study, after seventeen to nineteen hours awake, people did as badly on some tests as someone with a blood alcohol level of zero point zero five percent.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "For the people in that study, that was between ten thirty at night and one in the morning.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "Your reaction time slows. Your attention drifts.",
+   "pause": 0.42,
+   "seg": "S2"
+  },
+  {
+   "who": "P",
+   "text": "I feel fine, though.",
+   "pause": 0.32,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "That's the problem. In crashes caused by tired drivers, more than half of them reported no warning signs before they fell asleep.",
+   "pause": 2.6,
+   "seg": "S2"
+  },
+  {
+   "who": "N",
+   "text": "Hour twenty-four. A full day without sleep.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "The middle of the night was the hardest part. Your body clock hit its lowest point, while the adenosine kept piling up.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "Your brain starts switching off for a few seconds at a time. Microsleeps. Your eyes can even stay open while it happens.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "Drivers who had slept less than four hours in the past twenty-four had about eleven times the crash rate of drivers who slept seven hours or more.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "And with more time awake, performance in that alcohol study sank to the level of zero point one percent. Above the legal driving limit almost everywhere.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "P",
+   "text": "And my brain?",
+   "pause": 0.32,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "In a brain scanner, the amygdala, your emotional alarm, reacted about sixty percent more strongly to upsetting images after a night without sleep.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "The prefrontal cortex, the part that normally calms it down, was less connected to it.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "That's why small things can feel huge when you haven't slept.",
+   "pause": 0.42,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "Memory takes a hit too. People who skipped a night were about forty percent worse at forming new memories. The hippocampus, your brain's memory inbox, was less active.",
+   "pause": 2.6,
+   "seg": "S3"
+  },
+  {
+   "who": "N",
+   "text": "And there's something you can't feel at all.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "During sleep, your brain seems to wash itself. In mice, the space between brain cells grew by about sixty percent during sleep, and fluid flushed out waste, including a protein called beta-amyloid.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "Beta-amyloid is the protein that clumps together in Alzheimer's disease.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "In a small human study, one night without sleep raised beta-amyloid in two brain regions by about five percent.",
+   "pause": 0.42,
+   "seg": "S4"
+  },
+  {
+   "who": "P",
+   "text": "Wait, so one all-nighter gives me Alzheimer's?",
+   "pause": 0.32,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "No. That study didn't show that. But it does suggest that sleep helps your brain take out the trash.",
+   "pause": 2.6,
+   "seg": "S4"
+  },
+  {
+   "who": "N",
+   "text": "Hour twenty-six. Morning comes. And something weird happens. You feel a little better.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "It's called a second wind. Your body clock sends its morning alerting signal right on schedule, even though you never slept.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "But it's a loan, not a refund. The adenosine is still there.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "Your appetite changes too. When young men slept just four hours a night for two nights, instead of ten, the hunger hormone ghrelin rose about twenty-eight percent, and leptin, the fullness hormone, fell about eighteen percent.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "They felt about a quarter hungrier, especially for sweets, salty snacks and starchy food.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "Your immune system takes a hit too. In one study, people who slept four hours a night for six days made less than half the usual antibodies to a flu vaccine.",
+   "pause": 0.42,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "Hour thirty-six. The second wind fades.",
+   "pause": 2.6,
+   "seg": "S5"
+  },
+  {
+   "who": "N",
+   "text": "Hour forty-eight. Two nights without sleep.",
+   "pause": 0.42,
+   "seg": "S6"
+  },
+  {
+   "who": "N",
+   "text": "Microsleeps come more often, and you can't stop them.",
+   "pause": 0.42,
+   "seg": "S6"
+  },
+  {
+   "who": "N",
+   "text": "The world starts to look off. Within twenty-four to forty-eight hours, people in studies reported distorted vision, anxiety, irritability, and losing track of time.",
+   "pause": 0.42,
+   "seg": "S6"
+  },
+  {
+   "who": "N",
+   "text": "Things can seem to change shape, or size.",
+   "pause": 0.42,
+   "seg": "S6"
+  },
+  {
+   "who": "P",
+   "text": "That sounds scary.",
+   "pause": 0.32,
+   "seg": "S6"
+  },
+  {
+   "who": "N",
+   "text": "It gets stranger.",
+   "pause": 2.6,
+   "seg": "S6"
+  },
+  {
+   "who": "N",
+   "text": "Hour seventy-two. Three nights.",
+   "pause": 0.42,
+   "seg": "S7"
+  },
+  {
+   "who": "N",
+   "text": "After about forty-eight hours, some people in these studies had complex hallucinations. After seventy-two hours, some developed delusions.",
+   "pause": 0.42,
+   "seg": "S7"
+  },
+  {
+   "who": "N",
+   "text": "By the third day, hallucinations were reported in sight, sound, and touch. Researchers compared it to acute psychosis.",
+   "pause": 0.42,
+   "seg": "S7"
+  },
+  {
+   "who": "N",
+   "text": "Today, keeping people awake for more than forty-eight hours in a study is considered unethical. So most of what we know comes from older experiments.",
+   "pause": 0.42,
+   "seg": "S7"
+  },
+  {
+   "who": "N",
+   "text": "The most famous one started in December nineteen sixty-three. A seventeen-year-old named Randy Gardner stayed awake for two hundred sixty-four hours. Eleven days.",
+   "pause": 0.42,
+   "seg": "S7"
+  },
+  {
+   "who": "N",
+   "text": "From around the third day, he felt nauseous and had trouble remembering things.",
+   "pause": 0.42,
+   "seg": "S7"
+  },
+  {
+   "who": "N",
+   "text": "When it was over, he slept for almost fifteen hours.",
+   "pause": 0.42,
+   "seg": "S7"
+  },
+  {
+   "who": "N",
+   "text": "In nineteen ninety-seven, Guinness World Records stopped accepting attempts at this record, for safety reasons. Please don't try it.",
+   "pause": 2.6,
+   "seg": "S7"
+  },
+  {
+   "who": "P",
+   "text": "So what happens when I finally sleep?",
+   "pause": 0.32,
+   "seg": "S8"
+  },
+  {
+   "who": "N",
+   "text": "Your brain catches up, with sleep that's longer and deeper than usual. You don't have to pay back every lost hour.",
+   "pause": 0.42,
+   "seg": "S8"
+  },
+  {
+   "who": "N",
+   "text": "In those studies, normal sleep made the hallucinations go away for many people, though not for all.",
+   "pause": 0.42,
+   "seg": "S8"
+  },
+  {
+   "who": "N",
+   "text": "So tonight, when that pressure builds, let it win.",
+   "pause": 0.42,
+   "seg": "S8"
+  },
+  {
+   "who": "N",
+   "text": "If you want to see what surgeons do inside your head, this one's next.",
+   "pause": 0.42,
+   "seg": "S8"
+  },
+  {
+   "who": "N",
+   "text": "Thanks for watching Mind Scope.",
+   "pause": 1.2,
+   "seg": "S8"
+  }
+ ]
+}
