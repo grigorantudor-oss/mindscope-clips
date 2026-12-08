@@ -158,8 +158,8 @@
    "can you hear this",
    "limit lab"
   ],
-  "video_id": null,
-  "status": "pending"
+  "video_id": "J9_dhLvvcuo",
+  "status": "scheduled"
  },
  {
   "date": "2026-12-08",
@@ -183,7 +183,8 @@
    "limit lab"
   ],
   "video_id": null,
-  "status": "pending"
+  "status": "pending",
+  "note": "Windsor: daily YouTube upload limit reached (team plan: 1 upload/day, resets at midnight Pacific)"
  },
  {
   "date": "2026-12-08",
