@@ -1,0 +1,33 @@
+{
+ "format": "hearing",
+ "theme": "lab",
+ "seed": 7319,
+ "title": [
+  [
+   [
+    "DO YOU HAVE",
+    false
+   ]
+  ],
+  [
+   [
+    "SUPER ",
+    false
+   ],
+   [
+    "HEARING",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Grab your headphones and turn the volume down low.",
+  "rule": "The pitch climbs. The moment it vanishes, check your hearing age.",
+  "go": "Here it comes.",
+  "outro": "At what number did it vanish for you? Drop it in the comments!"
+ }
+}

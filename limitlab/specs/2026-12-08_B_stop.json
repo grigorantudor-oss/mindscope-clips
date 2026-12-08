@@ -1,0 +1,30 @@
+{
+ "format": "stop",
+ "theme": "ocean",
+ "seed": 1016,
+ "target": 7.77,
+ "title": [
+  [
+   [
+    "PAUSE IT ON",
+    false
+   ]
+  ],
+  [
+   [
+    "LUCKY ",
+    false
+   ],
+   [
+    "7.77",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Your mission: pause the video at exactly seven point seven seven.",
+  "ready": "Eyes on the clock.",
+  "go": "Now!",
+  "outro": "Did you land on seven point seven seven? Comment your number!"
+ }
+}
