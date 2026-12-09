@@ -1,0 +1,43 @@
+{
+ "format": "oddcolor",
+ "theme": "space",
+ "view_seconds": [
+  4.0,
+  3.4,
+  2.8,
+  2.3,
+  1.9,
+  1.5
+ ],
+ "title": [
+  [
+   [
+    "SPOT IT BEFORE",
+    false
+   ]
+  ],
+  [
+   [
+    "TIME ",
+    false
+   ],
+   [
+    "RUNS OUT",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Each round gives you less time. Find the odd tile!",
+  "levels": [
+   "Four seconds.",
+   "A bit less.",
+   "Less again.",
+   "Hurry up!",
+   "Even faster!",
+   "Last one!"
+  ],
+  "outro": "Which round beat you? Comment below!"
+ },
+ "seed": 6046
+}

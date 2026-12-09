@@ -1,0 +1,36 @@
+{
+ "format": "stroop",
+ "theme": "lab",
+ "title": [
+  [
+   [
+    "SAY THE ",
+    false
+   ],
+   [
+    "COLOR",
+    true
+   ],
+   [
+    ",",
+    false
+   ]
+  ],
+  [
+   [
+    "NOT THE WORD",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Say the color of each word out loud. Not the word, the color!",
+  "rounds": [
+   "Round one. Nice and slow.",
+   "Round two. Faster.",
+   "Round three. Go go go!"
+  ],
+  "outro": "How many did you get right? Be honest in the comments!"
+ },
+ "seed": 9766
+}

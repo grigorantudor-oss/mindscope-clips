@@ -1,0 +1,37 @@
+{
+ "format": "stop",
+ "theme": "lab",
+ "target": 8.0,
+ "hide_after": 3.0,
+ "subtitle": "COUNT IN YOUR HEAD",
+ "title": [
+  [
+   [
+    "CAN YOU FEEL",
+    false
+   ]
+  ],
+  [
+   [
+    "EXACTLY ",
+    false
+   ],
+   [
+    "8 SECONDS",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "The timer vanishes after three seconds. Keep counting in your head, and say stop at exactly eight.",
+  "ready": "Ready?",
+  "go": "Start!",
+  "now": "Now!",
+  "outro": "Were you early or late? Tell me in the comments!"
+ },
+ "seed": 8367
+}

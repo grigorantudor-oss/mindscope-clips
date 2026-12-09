@@ -1,0 +1,47 @@
+{
+ "format": "breath",
+ "layout": "line",
+ "theme": "ocean",
+ "title": [
+  [
+   [
+    "DON'T BREATHE",
+    false
+   ]
+  ],
+  [
+   [
+    "UNTIL ",
+    false
+   ],
+   [
+    "LEGEND",
+    true
+   ]
+  ]
+ ],
+ "labels": [
+  "ROOKIE",
+  "PRO",
+  "CHAMPION",
+  "LEGEND"
+ ],
+ "top_label": "DEEP BREATH",
+ "lines": {
+  "intro": "Challenge: don't breathe until the ball reaches Legend. Deal?",
+  "deep": "Fill your lungs...",
+  "countdown": [
+   "Three...",
+   "Two...",
+   "One..."
+  ],
+  "hold": "Don't breathe!",
+  "stages": [
+   "Rookie. Easy, right?",
+   "Pro! Don't you dare breathe yet.",
+   "Champion! Stay with me!",
+   "Legend! You did it. Now breathe."
+  ]
+ },
+ "seed": 4789
+}

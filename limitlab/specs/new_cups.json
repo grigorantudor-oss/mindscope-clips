@@ -1,0 +1,47 @@
+{
+ "format": "cups",
+ "theme": "forest",
+ "cup": [
+  225,
+  45,
+  60
+ ],
+ "title": [
+  [
+   [
+    "CAN YOU FOLLOW",
+    false
+   ]
+  ],
+  [
+   [
+    "THE ",
+    false
+   ],
+   [
+    "BALL",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Keep your eyes on the ball. Three rounds, each one faster.",
+  "rounds": [
+   "Round one. Here's the ball.",
+   "Round two. A little faster.",
+   "Final round. Full speed!"
+  ],
+  "pick": [
+   "Which cup? One, two or three?",
+   "Pick a cup!",
+   "Where is it? Lock it in!"
+  ],
+  "reveal": "Cup {n}!",
+  "outro": "How many rounds did you get right? Comment below!"
+ },
+ "seed": 5501
+}

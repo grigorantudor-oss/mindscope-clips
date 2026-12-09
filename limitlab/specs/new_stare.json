@@ -1,0 +1,52 @@
+{
+ "format": "stare",
+ "picture": "scene",
+ "theme": "space",
+ "stare_seconds": 20,
+ "blank_seconds": 9,
+ "title": [
+  [
+   [
+    "STARE AT THE DOT",
+    false
+   ]
+  ],
+  [
+   [
+    "FOR ",
+    false
+   ],
+   [
+    "20 SECONDS",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "This picture is hiding its real colors. Let's bring them back.",
+  "start": "Stare at the black dot, and don't move your eyes. Go!",
+  "during": [
+   [
+    5,
+    "Keep staring at the dot."
+   ],
+   [
+    11,
+    "Don't look away. Stay still."
+   ],
+   [
+    16,
+    "Almost there."
+   ]
+  ],
+  "switch": "Now! Keep your eyes on the dot.",
+  "blank_lines": [
+   [
+    3.2,
+    "Do you see the colors?"
+   ]
+  ],
+  "outro": "Did the picture come back in color? Tell me below!"
+ },
+ "seed": 9176
+}

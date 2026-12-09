@@ -6,7 +6,13 @@ Formats (spec["format"]):
   breath   — hold-your-breath challenge, ball travels past 4 stages (layout "line" or "ring")
   hearing  — rising tone 8 kHz -> 17 kHz, "when it disappears, that's your hearing age"
   stop     — stopwatch: pause the video at exactly the target time
-  oddcolor — find the tile with a different shade, 6 levels getting harder
+  oddcolor — find the tile with a different shade, 6 levels getting harder (view_seconds may be a list)
+  stare    — stare at the dot, the screen goes blank, the picture comes back as an afterimage
+  cups     — shell game: follow the ball under 3 cups, 3 rounds getting faster
+  stroop   — say the ink colour, not the word, 3 rounds getting faster
+  whichcolor — 4 objects in black and white, which one is red? colours come back to reveal
+  memory   — digit span: digits flash one by one, say them back, levels of 4..7 digits
+  (stop also has a blind mode: "hide_after" seconds, the timer comes back at the target)
 
 Voice: Kokoro (free, local). Fonts: Rubik. 1080x1920, 30 fps.
 See ../SETUP.md for install and ../specs/*.json for examples.
@@ -701,6 +707,10 @@ class Stop(Clip):
         self.speak(self.go, L["go"])
         self.run = self.target + float(spec.get("overrun", 2.5))
         self.t_end = self.go + self.run
+        self.hide = spec.get("hide_after")          # blind mode: timer vanishes, comes back at the target
+        self.t_target = self.go + self.target
+        if self.hide is not None and L.get("now"):
+            self.speak(self.t_target, L["now"])
         t = self.speak(self.t_end + 0.8, L["outro"])
         self.duration = round(t + 1.5, 2)
         self.CX, self.CY, self.R = 540, 930, 330
@@ -740,19 +750,26 @@ class Stop(Clip):
         tint.putalpha(big.resize((W, H), Image.LANCZOS))
         ov.alpha_composite(tint)
         draw_title(ov, self.spec["title"], A)
-        text_shadow(ov, (CX, CY + 150), "PAUSE THE VIDEO!", font(FONT_BOLD, 36), (255, 255, 255, 220), anchor="mm")
+        text_shadow(ov, (CX, CY + 150), self.spec.get("subtitle", "PAUSE THE VIDEO!"), font(FONT_BOLD, 36), (255, 255, 255, 220), anchor="mm")
         return ov
+
+    def hidden(self, t):
+        return self.hide is not None and self.go + float(self.hide) <= t < self.t_target
 
     def draw(self, fr, t):
         v = self.value(t)
         CX, CY, R = self.CX, self.CY, self.R
+        hidden = self.hidden(t)
         # sweeping hand: one full turn per target seconds
         a = math.radians((v / self.target) * 360 - 90)
         hx, hy = CX + (R - 52) * math.cos(a), CY + (R - 52) * math.sin(a)
-        fr.alpha_composite(self.ball_small, (int(hx - 100), int(hy - 100)))
-        txt = f"{v:05.2f}"
+        if not hidden:
+            fr.alpha_composite(self.ball_small, (int(hx - 100), int(hy - 100)))
+        txt = "??.??" if hidden else f"{v:05.2f}"
         f = font(FONT_BOLD, 200)
         flash = self.t_end <= t <= self.t_end + 0.6 and int((t - self.t_end) * 8) % 2 == 0
+        if self.hide is not None:
+            flash = self.t_target <= t <= self.t_target + 0.8 and int((t - self.t_target) * 8) % 2 == 0
         col = self.ballc + (255,) if flash else (255, 255, 255, 255)
         lay = Image.new("RGBA", (760, 260), (0, 0, 0, 0))
         sh = Image.new("RGBA", lay.size, (0, 0, 0, 0))
@@ -769,10 +786,11 @@ class Stop(Clip):
 
     def sfx(self, mix):
         s = 1
-        while s <= self.run + 1e-6:
+        last = self.run if self.hide is None else float(self.hide)
+        while s <= last + 1e-6:
             mix.add(sfx_tick(), self.go + s)
             s += 1
-        mix.add(sfx_chime(0.14), self.t_end)
+        mix.add(sfx_chime(0.14), self.t_end if self.hide is None else self.t_target)
 
 
 # ------------------------------------------------------------------ format: oddcolor
@@ -784,7 +802,9 @@ class OddColor(Clip):
         super().__init__(spec, voice)
         L = spec["lines"]
         rnd = random.Random(self.seed)
-        self.view = float(spec.get("view_seconds", 3.2))
+        vs = spec.get("view_seconds", 3.2)
+        self.views = [float(x) for x in vs] if isinstance(vs, list) else [float(vs)] * 6
+        self.view = self.views[0]
         self.reveal = 1.0
         t = self.speak(0.25, L["intro"])
         t += 0.4
@@ -799,8 +819,9 @@ class OddColor(Clip):
             oddc = tuple(int(c * 255) for c in colorsys.hsv_to_rgb(hue, sat * (1 - self.DELTAS[i] * .6), min(1, val + self.DELTAS[i])))
             end_line = self.speak(t, line)
             v0 = t
-            self.levels.append(dict(n=n, base=base, odd=odd, oddc=oddc, t0=v0, t1=v0 + self.view, t2=v0 + self.view + self.reveal))
-            t = max(v0 + self.view + self.reveal, end_line + 0.3)
+            view = self.views[min(i, len(self.views) - 1)]
+            self.levels.append(dict(n=n, base=base, odd=odd, oddc=oddc, t0=v0, t1=v0 + view, t2=v0 + view + self.reveal, view=view))
+            t = max(v0 + view + self.reveal, end_line + 0.3)
         t = self.speak(t + 0.2, L["outro"])
         self.duration = round(t + 1.3, 2)
         self.GX, self.GY, self.GS = 110, 560, 860
@@ -856,7 +877,7 @@ class OddColor(Clip):
         fr.alpha_composite(self.badge(cur), (0, 440))
         bx0, bx1, by = self.GX, self.GX + self.GS, self.GY + self.GS + 60
         d.rounded_rectangle((bx0, by - 9, bx1, by + 9), radius=9, fill=(255, 255, 255, 60))
-        k = 1 - min(1, (t - L["t0"]) / self.view) if not reveal else 0
+        k = 1 - min(1, (t - L["t0"]) / L["view"]) if not reveal else 0
         if k > 0:
             d.rounded_rectangle((bx0, by - 9, bx0 + (bx1 - bx0) * k, by + 9), radius=9, fill=self.ballc + (255,))
 
@@ -879,7 +900,682 @@ class OddColor(Clip):
             mix.add(sfx_chime(0.10), L["t1"])
 
 
-FORMATS = {"breath": Breath, "hearing": Hearing, "stop": Stop, "oddcolor": OddColor}
+# ------------------------------------------------------------------ shared helpers for the newer formats
+def ease(k):
+    k = min(1.0, max(0.0, k))
+    return .5 - .5 * math.cos(math.pi * k)
+
+
+def lift_env(t, a, b, ramp=0.3):
+    """0 outside [a, b], eased up/down over `ramp` seconds at the edges."""
+    if t < a or t > b:
+        return 0.0
+    return min(ease((t - a) / ramp), ease((b - t) / ramp))
+
+
+_badge_cache = {}
+
+
+def badge_layer(text, size=44):
+    key = (text, size)
+    if key not in _badge_cache:
+        lay = Image.new("RGBA", (W, 90), (0, 0, 0, 0))
+        text_shadow(lay, (W // 2, 45), text, font(FONT_BOLD, size), (255, 255, 255, 255), anchor="mm", blur=6)
+        _badge_cache[key] = lay
+    return _badge_cache[key]
+
+
+_label_cache = {}
+
+
+def label_layer(text, size, fill, blur=6):
+    """small cached text sprite with a soft shadow, centred on its own canvas."""
+    key = (text, size, tuple(fill), blur)
+    if key not in _label_cache:
+        f = font(FONT_BOLD, size)
+        w_, h_ = int(f.getlength(text)) + 4 * blur + 20, int(size * 1.4) + 4 * blur
+        lay = Image.new("RGBA", (w_, h_), (0, 0, 0, 0))
+        text_shadow(lay, (w_ // 2, h_ // 2), text, f, tuple(fill), anchor="mm", blur=blur)
+        _label_cache[key] = lay
+    return _label_cache[key]
+
+
+def put(fr, lay, cx, cy):
+    fr.alpha_composite(lay, (int(cx - lay.width / 2), int(cy - lay.height / 2)))
+
+
+def bar(fr, x0, x1, y, k, color):
+    d = ImageDraw.Draw(fr, "RGBA")
+    d.rounded_rectangle((x0, y - 9, x1, y + 9), radius=9, fill=(255, 255, 255, 60))
+    if k > 0:
+        d.rounded_rectangle((x0, y - 9, x0 + (x1 - x0) * k, y + 9), radius=9, fill=tuple(color) + (255,))
+
+
+def panel(ov, box, accent, fill=(10, 8, 14, 170)):
+    ImageDraw.Draw(ov).rounded_rectangle(box, radius=36, fill=fill, outline=tuple(accent) + (255,), width=6)
+
+
+NUM_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"]
+
+
+# ------------------------------------------------------------------ format: stare (afterimage)
+class Stare(Clip):
+    """Stare at the dot for N seconds, then the screen goes blank and the picture comes back as an afterimage.
+    picture "scene": a landscape drawn in inverted colours (the afterimage shows it in natural colours).
+    picture "orb": one big saturated disc on grey (the afterimage shows the complementary colour)."""
+    PX, PY, PS = 110, 470, 860
+
+    def __init__(self, spec, voice):
+        super().__init__(spec, voice)
+        L = spec["lines"]
+        self.picture = spec.get("picture", "scene")
+        self.stare_s = float(spec.get("stare_seconds", 20))
+        self.blank_s = float(spec.get("blank_seconds", 9))
+        self.blank_col = tuple(spec.get("blank", (232, 232, 232)))
+        t = self.speak(0.25, L["intro"])
+        t = self.speak(t + 0.3, L["start"])
+        self.s0 = t + 0.2
+        self.s1 = self.s0 + self.stare_s
+        last = t
+        for off, text in L.get("during", []):
+            last = self.speak(max(self.s0 + off, last + 0.4), text)
+        self.speak(self.s1 + 0.15, L["switch"])
+        last = self.lines[-1][0] + self.lines[-1][3]
+        for off, text in L.get("blank_lines", []):
+            last = self.speak(max(self.s1 + off, last + 0.4), text)
+        self.b1 = max(self.s1 + self.blank_s, last + 0.5)
+        t = self.speak(self.b1 + 0.4, L["outro"])
+        self.duration = round(t + 1.3, 2)
+        self.pic = self.make_picture(random.Random(self.seed))
+        self.dot = (self.PX + self.PS // 2, self.PY + self.PS // 2)
+
+    def make_picture(self, rnd):
+        S = self.PS
+        if self.picture == "orb":
+            img = Image.new("RGB", (S, S), self.blank_col)
+            col = tuple(self.spec.get("orb_color", (235, 30, 45)))
+            r = S * 0.36
+            ImageDraw.Draw(img).ellipse((S / 2 - r, S / 2 - r, S / 2 + r, S / 2 + r), fill=col)
+        else:
+            from PIL import ImageOps
+            img = gradient([(0, (20, 90, 215)), (.62, (140, 200, 255)), (1, (170, 215, 255))], S, S)
+            d = ImageDraw.Draw(img)
+            sx, sy, sr = S * rnd.uniform(.62, .78), S * rnd.uniform(.2, .3), S * .1
+            d.ellipse((sx - sr, sy - sr, sx + sr, sy + sr), fill=(255, 214, 30))
+            for base, amp, col in [(.62, .07, (70, 175, 70)), (.76, .05, (25, 120, 40))]:
+                ph = rnd.uniform(0, 6.28)
+                pts = [(0, S)] + [(x, S * base + S * amp * math.sin(x / S * 5 + ph)) for x in range(0, S + 20, 20)] + [(S, S)]
+                d.polygon(pts, fill=col)
+            tx = S * rnd.choice([.2, .26])
+            d.rectangle((tx - S * .025, S * .5, tx + S * .025, S * .74), fill=(110, 65, 25))
+            for ox, oy, r in [(0, .38, .13), (-.08, .46, .1), (.08, .46, .1)]:
+                d.ellipse((tx + S * (ox - r), S * (oy - r), tx + S * (ox + r), S * (oy + r)), fill=(30, 150, 45))
+            for _ in range(5):
+                fx, fy = S * rnd.uniform(.45, .95), S * rnd.uniform(.82, .95)
+                d.ellipse((fx - S * .022, fy - S * .022, fx + S * .022, fy + S * .022), fill=(235, 30, 40))
+            img = ImageOps.invert(img)
+        m = Image.new("L", (S, S), 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, S - 1, S - 1), radius=36, fill=255)
+        lay = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+        lay.paste(img, (0, 0), m)
+        return lay
+
+    def caption_y(self):
+        return 1520
+
+    def static(self):
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ov.alpha_composite(vignette())
+        draw_title(ov, self.spec["title"], self.accent)
+        return ov
+
+    def draw_dot(self, fr):
+        d = ImageDraw.Draw(fr)
+        x, y = self.dot
+        d.ellipse((x - 15, y - 15, x + 15, y + 15), fill=(255, 255, 255, 255))
+        d.ellipse((x - 10, y - 10, x + 10, y + 10), fill=(0, 0, 0, 255))
+
+    def draw(self, fr, t):
+        if self.s1 <= t < self.b1:
+            fr.paste(self.blank_col + (255,), (0, 0, W, H))
+            self.draw_dot(fr)
+            return
+        if t >= self.b1 and t < self.b1 + 0.6:  # fade back in from the blank screen
+            fr.alpha_composite(self.pic, (self.PX, self.PY))
+            self.draw_dot(fr)
+            blank = Image.new("RGBA", (W, H), self.blank_col + (int(255 * (1 - (t - self.b1) / 0.6)),))
+            fr.alpha_composite(blank)
+            return
+        fr.alpha_composite(self.pic, (self.PX, self.PY))
+        self.draw_dot(fr)
+        if self.s0 <= t < self.s1:
+            k = 1 - (t - self.s0) / self.stare_s
+            bar(fr, self.PX, self.PX + self.PS - 110, self.PY + self.PS + 55, k, self.ballc)
+            left = int(math.ceil(self.s1 - t))
+            put(fr, label_layer(str(left), 54, (255, 255, 255, 255)), self.PX + self.PS - 40, self.PY + self.PS + 55)
+
+    def sfx(self, mix):
+        s = self.s0 + 1
+        while s < self.s1 - 0.01:
+            mix.add(sfx_tick(0.07), s)
+            s += 1
+        mix.add(sfx_chime(0.12), self.s1)
+
+
+# ------------------------------------------------------------------ format: cups (shell game)
+def cup_sprite(color, w=260, h=290):
+    S = 3
+    m = Image.new("L", (w * S, h * S), 0)
+    d = ImageDraw.Draw(m)
+    tw, bw = 150, 236
+    d.polygon([((w - tw) / 2 * S, 26 * S), ((w + tw) / 2 * S, 26 * S), ((w + bw) / 2 * S, 272 * S), ((w - bw) / 2 * S, 272 * S)], fill=255)
+    d.ellipse(((w - tw) / 2 * S, 8 * S, (w + tw) / 2 * S, 44 * S), fill=255)
+    d.ellipse(((w - bw) / 2 * S, 256 * S, (w + bw) / 2 * S, 288 * S), fill=255)
+    m = m.resize((w, h), Image.LANCZOS)
+    xs = np.linspace(0, 1, w)
+    f = 0.55 + 0.4 * np.clip(1 - np.abs(xs - 0.5) * 1.7, 0, 1) + 0.45 * np.exp(-((xs - 0.35) / 0.05) ** 2)
+    arr = np.zeros((h, w, 4), np.float32)
+    for c in range(3):
+        arr[..., c] = color[c] * f[None, :]
+    arr[252:, :, :3] *= 0.72
+    arr[:30, :, :3] *= 0.85
+    arr[..., :3] = np.clip(arr[..., :3], 0, 255)
+    arr[..., 3] = np.array(m)
+    return Image.fromarray(arr.astype(np.uint8), "RGBA")
+
+
+class Cups(Clip):
+    SLOTS = [230, 540, 850]
+    BASE = 1160      # y of the cup rims (table)
+    LIFT = 230
+
+    def __init__(self, spec, voice):
+        super().__init__(spec, voice)
+        L = spec["lines"]
+        rnd = random.Random(self.seed)
+        rounds = spec.get("rounds", [[4, .62], [6, .46], [9, .33]])
+        self.pick_s = float(spec.get("pick_seconds", 2.6))
+        t = self.speak(0.25, L["intro"])
+        slots = [0, 1, 2]                  # slots[cup] = slot index
+        self.ball_cup = rnd.randrange(3)
+        self.rounds = []
+        prev = None
+        for i, (n, d) in enumerate(rounds):
+            t0 = t + 0.4
+            end = self.speak(t0, L["rounds"][i])
+            show0, show1 = t0 + 0.2, t0 + 2.0
+            tt = max(show1 + 0.25, end + 0.1)
+            swaps, states = [], [list(slots)]
+            for _ in range(n):
+                while True:
+                    a, b = rnd.sample(range(3), 2)
+                    if tuple(sorted((a, b))) != prev or rnd.random() < .25:
+                        break
+                prev = tuple(sorted((a, b)))
+                swaps.append((tt, tt + d, a, b))
+                slots = [b if s == a else a if s == b else s for s in slots]
+                states.append(list(slots))
+                tt += d + 0.05
+            sw1 = tt
+            pend = self.speak(sw1 + 0.15, L["pick"][i % len(L["pick"])])
+            reveal = max(sw1 + 0.15 + self.pick_s, pend + 0.35)
+            where = slots[self.ball_cup] + 1
+            rline = L.get("reveal", "Cup {n}!").format(n=NUM_WORDS[where])
+            rend = self.speak(reveal + 0.15, rline)
+            r1 = max(reveal + 1.9, rend + 0.3)
+            self.rounds.append(dict(t0=t0, show0=show0, show1=show1, swaps=swaps, states=states, sw1=sw1,
+                                    reveal=reveal, r1=r1, where=where))
+            t = r1
+        t = self.speak(t + 0.3, L["outro"])
+        self.duration = round(t + 1.3, 2)
+        self.cup = cup_sprite(tuple(spec.get("cup", self.accent)))
+        self.ball = ball_sprite(self.ballc, 40)
+        sh = Image.new("L", (300, 80), 0)
+        ImageDraw.Draw(sh).ellipse((20, 15, 280, 65), fill=150)
+        self.shadow = Image.new("RGBA", (300, 80), (0, 0, 0, 0))
+        self.shadow.putalpha(sh.filter(ImageFilter.GaussianBlur(10)))
+
+    def caption_y(self):
+        return 1500
+
+    def static(self):
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ov.alpha_composite(vignette())
+        draw_title(ov, self.spec["title"], self.accent)
+        g = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(g).ellipse((40, self.BASE - 60, W - 40, self.BASE + 110), fill=120)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        lay.putalpha(g.filter(ImageFilter.GaussianBlur(30)))
+        ov.alpha_composite(lay)
+        return ov
+
+    def state(self, t):
+        R = self.rounds[0]
+        for r in self.rounds:
+            if t >= r["t0"] - 0.3:
+                R = r
+        SL = self.SLOTS
+        slots = R["states"][0]
+        pos = [[SL[slots[c]], 0.0] for c in range(3)]
+        front = [False] * 3
+        for k, (a0, a1, sa, sb) in enumerate(R["swaps"]):
+            if t >= a1:
+                slots = R["states"][k + 1]
+                pos = [[SL[slots[c]], 0.0] for c in range(3)]
+            elif t >= a0:
+                u = ease((t - a0) / (a1 - a0))
+                for c in range(3):
+                    if slots[c] == sa:
+                        pos[c] = [SL[sa] + (SL[sb] - SL[sa]) * u, -110 * math.sin(math.pi * u)]
+                    elif slots[c] == sb:
+                        pos[c] = [SL[sb] + (SL[sa] - SL[sb]) * u, 40 * math.sin(math.pi * u)]
+                        front[c] = True
+                break
+            else:
+                break
+        lift = [0.0] * 3
+        lift[self.ball_cup] = lift_env(t, R["show0"], R["show1"])
+        rv = lift_env(t, R["reveal"], R["r1"])
+        lift = [max(l, rv) for l in lift]
+        return R, pos, lift, front
+
+    def draw(self, fr, t):
+        R, pos, lift, front = self.state(t)
+        for c in range(3):
+            x = pos[c][0]
+            fr.alpha_composite(self.shadow, (int(x - 150), self.BASE - 30))
+        bx = pos[self.ball_cup][0]
+        if lift[self.ball_cup] > 0.02:
+            fr.alpha_composite(self.ball, (int(bx - 100), self.BASE - 46 - 100))
+        order = sorted(range(3), key=lambda c: front[c])
+        for c in order:
+            x, dy = pos[c]
+            y = self.BASE + dy - self.LIFT * lift[c]
+            fr.alpha_composite(self.cup, (int(x - self.cup.width / 2), int(y - 280)))
+        picking = R["sw1"] <= t < R["reveal"]
+        for i, x in enumerate(self.SLOTS):
+            hot = picking or (R["reveal"] <= t < R["r1"] and i + 1 == R["where"])
+            col = self.ballc + (255,) if hot else (255, 255, 255, 150)
+            put(fr, label_layer(str(i + 1), 76 if hot else 60, col), x, self.BASE + 95)
+        if picking:
+            k = 1 - (t - R["sw1"]) / max(0.1, R["reveal"] - R["sw1"])
+            bar(fr, 140, W - 140, self.BASE + 190, k, self.ballc)
+        ri = self.rounds.index(R)
+        if t >= R["t0"] - 0.3:
+            fr.alpha_composite(badge_layer(f"ROUND {ri + 1}"), (0, 470))
+
+    def sfx(self, mix):
+        for R in self.rounds:
+            mix.add(sfx_whoosh(0.06), R["show0"])
+            for a0, a1, _, _ in R["swaps"]:
+                mix.add(sfx_thump(180, .12, .10), a1 - 0.02)
+            s = R["sw1"] + 1
+            while s < R["reveal"] - 0.01:
+                mix.add(sfx_tick(0.12), s)
+                s += 1
+            mix.add(sfx_chime(0.11), R["reveal"])
+
+
+# ------------------------------------------------------------------ format: stroop (say the colour, not the word)
+STROOP_COLORS = {"RED": (240, 50, 50), "BLUE": (50, 120, 255), "GREEN": (40, 205, 85), "YELLOW": (255, 220, 0),
+                 "PURPLE": (175, 85, 255), "ORANGE": (255, 140, 25), "PINK": (255, 105, 205)}
+
+
+class Stroop(Clip):
+    PANEL = (110, 560, 970, 1260)
+
+    def __init__(self, spec, voice):
+        super().__init__(spec, voice)
+        L = spec["lines"]
+        rnd = random.Random(self.seed)
+        names = spec.get("colors", ["RED", "BLUE", "GREEN", "YELLOW", "PURPLE", "ORANGE"])
+        rounds = spec.get("rounds", [[6, 1.6], [8, 1.1], [10, 0.75]])
+        self.hint = spec.get("hint", "SAY THE COLOR")
+        t = self.speak(0.25, L["intro"])
+        self.rounds, self.words = [], []
+        pw = pi = None
+        for i, (n, d) in enumerate(rounds):
+            end = self.speak(t + 0.4, L["rounds"][i])
+            s = end + 0.35
+            for k in range(n):
+                while True:
+                    w_, ink = rnd.sample(names, 2)
+                    if w_ != pw and ink != pi:
+                        break
+                pw, pi = w_, ink
+                self.words.append(dict(t0=s, t1=s + d - 0.08, word=w_, ink=ink, round=i, k=k, n=n))
+                s += d
+            self.rounds.append(dict(t0=end - 0.3, t1=s))
+            t = s + 0.3
+        t = self.speak(t + 0.2, L["outro"])
+        self.duration = round(t + 1.3, 2)
+        self._wl = {}
+
+    def caption_y(self):
+        return 1500
+
+    def static(self):
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ov.alpha_composite(vignette())
+        draw_title(ov, self.spec["title"], self.accent)
+        panel(ov, self.PANEL, self.accent, fill=(16, 14, 22, 225))
+        text_shadow(ov, (W // 2, self.PANEL[1] + 70), self.hint, font(FONT_BOLD, 36), (255, 255, 255, 140), anchor="mm", blur=4)
+        return ov
+
+    def word_layer(self, word, ink):
+        key = (word, ink)
+        if key not in self._wl:
+            lay = Image.new("RGBA", (860, 300), (0, 0, 0, 0))
+            ImageDraw.Draw(lay).text((430, 150), word, font=font(FONT_BOLD, 160), fill=STROOP_COLORS[ink] + (255,), anchor="mm")
+            self._wl[key] = lay
+        return self._wl[key]
+
+    def draw(self, fr, t):
+        cur = None
+        for w_ in self.words:
+            if w_["t0"] <= t < w_["t1"]:
+                cur = w_
+        rnd_i = None
+        for i, r in enumerate(self.rounds):
+            if r["t0"] <= t < r["t1"] + 0.3:
+                rnd_i = i
+        if rnd_i is not None:
+            fr.alpha_composite(badge_layer(f"ROUND {rnd_i + 1}"), (0, 450))
+        if cur:
+            lay = self.word_layer(cur["word"], cur["ink"])
+            k = min(1.0, (t - cur["t0"]) / 0.12)
+            if k < 1:
+                s = 0.85 + 0.15 * k
+                lay = lay.resize((int(860 * s), int(300 * s)), Image.BILINEAR)
+            cx, cy = W // 2, (self.PANEL[1] + self.PANEL[3]) // 2 + 20
+            fr.alpha_composite(lay, (cx - lay.width // 2, cy - lay.height // 2))
+            d = ImageDraw.Draw(fr, "RGBA")
+            n = cur["n"]
+            gap = min(60, 760 // max(1, n - 1))
+            x0 = W // 2 - gap * (n - 1) / 2
+            for j in range(n):
+                x, y = x0 + j * gap, self.PANEL[3] - 60
+                r = 10 if j == cur["k"] else 8
+                fill = self.ballc + (255,) if j <= cur["k"] else (255, 255, 255, 70)
+                d.ellipse((x - r, y - r, x + r, y + r), fill=fill)
+
+    def sfx(self, mix):
+        for w_ in self.words:
+            mix.add(sfx_tick(0.10), w_["t0"])
+
+
+# ------------------------------------------------------------------ format: whichcolor (find the red one in black and white)
+def _lum(c):
+    return 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]
+
+
+def colour_at_lum(h, s, target):
+    best = None
+    for s_ in [s, s * .8, s * .6]:
+        for i in range(0, 1001):
+            v = i / 1000
+            c = tuple(int(round(x * 255)) for x in colorsys.hsv_to_rgb(h, s_, v))
+            e = abs(_lum(c) - target)
+            if best is None or e < best[0]:
+                best = (e, c)
+        if best[0] < 1.5:
+            break
+    return best[1]
+
+
+def shape_mask(kind, size):
+    S = 3
+    s = size * S
+    m = Image.new("L", (s, s), 0)
+    d = ImageDraw.Draw(m)
+    if kind == "heart":
+        pts = []
+        for i in range(240):
+            a = 2 * math.pi * i / 240
+            x = 16 * math.sin(a) ** 3
+            y = 13 * math.cos(a) - 5 * math.cos(2 * a) - 2 * math.cos(3 * a) - math.cos(4 * a)
+            pts.append((s / 2 + x / 17 * s * .48, s * .46 - y / 17 * s * .48))
+        d.polygon(pts, fill=255)
+    elif kind == "star":
+        pts = []
+        for k in range(10):
+            r = .49 if k % 2 == 0 else .21
+            a = math.radians(-90 + 36 * k)
+            pts.append((s / 2 + r * s * math.cos(a), s * .54 + r * s * math.sin(a)))
+        d.polygon(pts, fill=255)
+    elif kind == "balloon":
+        d.ellipse((s * .2, s * .02, s * .8, s * .76), fill=255)
+        d.polygon([(s * .45, s * .8), (s * .55, s * .8), (s * .5, s * .72)], fill=255)
+        d.line([(s * .5, s * .8), (s * .46, s * .88), (s * .54, s * .97)], fill=255, width=4 * S)
+    else:  # ball
+        d.ellipse((s * .06, s * .06, s * .94, s * .94), fill=255)
+    return m.resize((size, size), Image.LANCZOS)
+
+
+def shaded_object(color, mask):
+    size = mask.size[0]
+    yy, xx = np.mgrid[0:size, 0:size] / size
+    dark = np.clip((xx + yy - 0.95) * 0.5, 0, 0.4)
+    hl = np.exp(-(((xx - 0.37) ** 2 + (yy - 0.3) ** 2) / 0.01)) * 0.5
+    arr = np.zeros((size, size, 4), np.float32)
+    for c in range(3):
+        v = color[c] * (1 - dark)
+        arr[..., c] = v + (255 - v) * hl
+    arr[..., 3] = np.array(mask)
+    return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), "RGBA")
+
+
+class WhichColor(Clip):
+    PX, PY, PS = 110, 520, 860
+    TARGETS = {"RED": (0.0, .82, 1.0), "GREEN": (.36, .85, .75), "BLUE": (.62, .85, 1.0)}
+    DECOY_HUES = [.08, .14, .33, .5, .58, .66, .75, .83, .92]
+
+    def __init__(self, spec, voice):
+        super().__init__(spec, voice)
+        L = spec["lines"]
+        rnd = random.Random(self.seed)
+        self.view = float(spec.get("view_seconds", 4.0))
+        t = self.speak(0.25, L["intro"])
+        self.rounds = []
+        for i, R in enumerate(spec["rounds"]):
+            tgt = R.get("target", "RED")
+            h, s, v = self.TARGETS[tgt]
+            tc = tuple(int(x * 255) for x in colorsys.hsv_to_rgb(h, s, v))
+            lt = _lum(tc)
+            hues = [x for x in self.DECOY_HUES if min(abs(x - h), 1 - abs(x - h)) > .1]
+            while True:
+                pick = rnd.sample(hues, 3)
+                if all(min(abs(a - b), 1 - abs(a - b)) >= .15 for a in pick for b in pick if a != b):
+                    break
+            cols = [colour_at_lum(hh, rnd.uniform(.7, .9), lt + rnd.uniform(-9, 9)) for hh in pick]
+            where = rnd.randrange(4)
+            cols.insert(where, tc)
+            t0 = t + 0.35
+            end = self.speak(t0, L["rounds"][i])
+            v1 = max(t0 + self.view, end + 0.3) + 1.2
+            reveal = v1
+            rend = self.speak(reveal + 0.2, L.get("reveal", "Number {n}!").format(n=NUM_WORDS[where + 1]))
+            r1 = max(reveal + 2.0, rend + 0.4)
+            gray, colour = self.make_panels(R.get("shape", "heart"), cols, where)
+            self.rounds.append(dict(t0=t0, vstart=end + 0.1, reveal=reveal, r1=r1, where=where, gray=gray, colour=colour))
+            t = r1
+        t = self.speak(t + 0.3, L["outro"])
+        self.duration = round(t + 1.3, 2)
+
+    def make_panels(self, shape, cols, where):
+        S, cell, osz = self.PS, self.PS // 2, 300
+        mask = shape_mask(shape, osz)
+        colour = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+        for i, c in enumerate(cols):
+            r, k = divmod(i, 2)
+            obj = shaded_object(c, mask)
+            colour.alpha_composite(obj, (k * cell + (cell - osz) // 2, r * cell + (cell - osz) // 2 + 10))
+        g = colour.convert("LA").convert("RGBA")
+        out = []
+        for img in (g, colour):
+            lay = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+            d = ImageDraw.Draw(lay)
+            d.rounded_rectangle((0, 0, S - 1, S - 1), radius=36, fill=(222, 222, 226, 255))
+            d.line((S // 2, 30, S // 2, S - 30), fill=(190, 190, 196, 255), width=4)
+            d.line((30, S // 2, S - 30, S // 2), fill=(190, 190, 196, 255), width=4)
+            lay.alpha_composite(img)
+            d = ImageDraw.Draw(lay)
+            for i in range(4):
+                r, k = divmod(i, 2)
+                x, y = k * cell + 52, r * cell + 52
+                d.ellipse((x - 32, y - 32, x + 32, y + 32), fill=(30, 30, 36, 255))
+                d.text((x, y + 2), str(i + 1), font=font(FONT_BOLD, 40), fill=(255, 255, 255, 255), anchor="mm")
+            out.append(lay)
+        return out
+
+    def caption_y(self):
+        return 1540
+
+    def static(self):
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ov.alpha_composite(vignette())
+        draw_title(ov, self.spec["title"], self.accent)
+        return ov
+
+    def draw(self, fr, t):
+        R = self.rounds[0]
+        for r in self.rounds:
+            if t >= r["t0"] - 0.3:
+                R = r
+        if t > self.rounds[-1]["r1"] + 0.4:
+            R = self.rounds[0]          # loop back to the opening picture
+            k = 0.0
+        else:
+            k = min(1.0, max(0.0, (t - R["reveal"]) / 0.7))
+        img = R["gray"] if k <= 0 else R["colour"] if k >= 1 else Image.blend(R["gray"], R["colour"], k)
+        fr.alpha_composite(img, (self.PX, self.PY))
+        if k >= 1:
+            cell = self.PS // 2
+            r, c = divmod(R["where"], 2)
+            x0, y0 = self.PX + c * cell, self.PY + r * cell
+            d = ImageDraw.Draw(fr)
+            d.rounded_rectangle((x0 + 8, y0 + 8, x0 + cell - 8, y0 + cell - 8), radius=30, outline=self.ballc + (255,), width=12)
+        if R["vstart"] <= t < R["reveal"]:
+            kk = 1 - (t - R["vstart"]) / max(0.1, R["reveal"] - R["vstart"])
+            bar(fr, self.PX, self.PX + self.PS, self.PY + self.PS + 60, kk, self.ballc)
+        i = self.rounds.index(R)
+        if t <= self.rounds[-1]["r1"] + 0.4:
+            fr.alpha_composite(badge_layer(f"ROUND {i + 1}"), (0, 420))
+
+    def sfx(self, mix):
+        for R in self.rounds:
+            mix.add(sfx_whoosh(0.06), R["t0"] - 0.1)
+            s = R["vstart"] + 1
+            while s < R["reveal"] - 0.01:
+                mix.add(sfx_tick(0.12), s)
+                s += 1
+            mix.add(sfx_chime(0.12), R["reveal"])
+
+
+# ------------------------------------------------------------------ format: memory (digit span)
+class Memory(Clip):
+    PANEL = (110, 540, 970, 1260)
+
+    def __init__(self, spec, voice):
+        super().__init__(spec, voice)
+        L = spec["lines"]
+        rnd = random.Random(self.seed)
+        sizes = spec.get("levels", [4, 5, 6, 7])
+        dt = float(spec.get("digit_seconds", 0.8))
+        self.recall_s = float(spec.get("recall_seconds", 3.0))
+        t = self.speak(0.25, L["intro"])
+        self.levels = []
+        for i, n in enumerate(sizes):
+            t0 = t + 0.35
+            end = self.speak(t0, L["levels"][i])
+            digits = []
+            while len(digits) < n:
+                x = rnd.randrange(10)
+                if not digits or x != digits[-1]:
+                    digits.append(x)
+            s = end + 0.4
+            shows = [(s + k * dt, s + (k + 1) * dt - 0.14) for k in range(n)]
+            r0 = s + n * dt + 0.1
+            if i == 0 and L.get("recall"):
+                rend = self.speak(r0, L["recall"])
+                r1 = max(r0 + self.recall_s, rend + 0.5)
+            else:
+                r1 = r0 + self.recall_s
+            rv1 = r1 + 2.2
+            self.levels.append(dict(t0=t0, digits=digits, shows=shows, r0=r0, r1=r1, rv1=rv1))
+            t = rv1
+        t = self.speak(t + 0.3, L["outro"])
+        self.duration = round(t + 1.3, 2)
+
+    def caption_y(self):
+        return 1500
+
+    def static(self):
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ov.alpha_composite(vignette())
+        draw_title(ov, self.spec["title"], self.accent)
+        panel(ov, self.PANEL, self.accent)
+        return ov
+
+    def boxes(self, fr, digits, reveal):
+        n = len(digits)
+        gap = 14
+        bw = min(130, (800 - gap * (n - 1)) / n)
+        x0 = W / 2 - (bw * n + gap * (n - 1)) / 2
+        cy = (self.PANEL[1] + self.PANEL[3]) / 2
+        lay = Image.new("RGBA", (W, 400), (0, 0, 0, 0))
+        oy = int(cy) - 200
+        cy = 200
+        d = ImageDraw.Draw(lay)
+        f = font(FONT_BOLD, int(bw * 0.72))
+        for k, dg in enumerate(digits):
+            x = x0 + k * (bw + gap)
+            d.rounded_rectangle((x, cy - bw * .7, x + bw, cy + bw * .7), radius=18,
+                                fill=(255, 255, 255, 30), outline=(self.ballc if reveal else (255, 255, 255)) + (255,), width=5)
+            d.text((x + bw / 2, cy), str(dg) if reveal else "?", font=f,
+                   fill=(self.ballc + (255,)) if reveal else (255, 255, 255, 170), anchor="mm")
+        fr.alpha_composite(lay, (0, oy))
+
+    def draw(self, fr, t):
+        Lv = None
+        for i, l in enumerate(self.levels):
+            if l["t0"] - 0.3 <= t < l["rv1"]:
+                Lv = (i, l)
+        if Lv is None:
+            return
+        i, l = Lv
+        n = len(l["digits"])
+        fr.alpha_composite(badge_layer(f"LEVEL {i + 1}  ·  {n} DIGITS", 40), (0, 445))
+        cx, cy = W // 2, (self.PANEL[1] + self.PANEL[3]) // 2
+        for k, (a, b) in enumerate(l["shows"]):
+            if a <= t < b:
+                s = min(1.0, (t - a) / 0.1)
+                put(fr, label_layer(str(l["digits"][k]), int(300 + 60 * round(s, 1)), (255, 255, 255, 255), 8), cx, cy)
+                d = ImageDraw.Draw(fr, "RGBA")
+                for j in range(n):
+                    x = cx + (j - (n - 1) / 2) * 44
+                    d.ellipse((x - 9, self.PANEL[3] - 69, x + 9, self.PANEL[3] - 51),
+                              fill=(self.ballc + (255,)) if j <= k else (255, 255, 255, 70))
+        if l["r0"] <= t < l["r1"]:
+            self.boxes(fr, l["digits"], False)
+            k = 1 - (t - l["r0"]) / (l["r1"] - l["r0"])
+            bar(fr, self.PANEL[0] + 60, self.PANEL[2] - 60, self.PANEL[3] - 60, k, self.ballc)
+        elif l["r1"] <= t < l["rv1"]:
+            self.boxes(fr, l["digits"], True)
+
+    def sfx(self, mix):
+        for l in self.levels:
+            for a, _ in l["shows"]:
+                mix.add(sfx_tick(0.12), a)
+            s = l["r0"] + 1
+            while s < l["r1"] - 0.01:
+                mix.add(sfx_tick(0.08), s)
+                s += 1
+            mix.add(sfx_chime(0.11), l["r1"])
+
+
+FORMATS = {"breath": Breath, "hearing": Hearing, "stop": Stop, "oddcolor": OddColor,
+           "stare": Stare, "cups": Cups, "stroop": Stroop, "whichcolor": WhichColor, "memory": Memory}
 
 
 # ------------------------------------------------------------------ render

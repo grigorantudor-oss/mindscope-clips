@@ -1,0 +1,56 @@
+{
+ "format": "whichcolor",
+ "theme": "sunset",
+ "accent": [
+  255,
+  55,
+  55
+ ],
+ "title": [
+  [
+   [
+    "WHICH ONE",
+    false
+   ]
+  ],
+  [
+   [
+    "IS ",
+    false
+   ],
+   [
+    "RED",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "rounds": [
+  {
+   "shape": "heart",
+   "target": "RED"
+  },
+  {
+   "shape": "balloon",
+   "target": "RED"
+  },
+  {
+   "shape": "star",
+   "target": "RED"
+  }
+ ],
+ "lines": {
+  "intro": "The colors are gone. Only one of these is red. Can you tell which?",
+  "rounds": [
+   "Round one. Which heart is red?",
+   "Round two. Which balloon?",
+   "Last round. Which star is red?"
+  ],
+  "reveal": "Number {n}!",
+  "outro": "How many did you guess right? Tell me below!"
+ },
+ "seed": 8628
+}

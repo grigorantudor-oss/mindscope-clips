@@ -1,0 +1,45 @@
+{
+ "format": "memory",
+ "theme": "ocean",
+ "levels": [
+  4,
+  5,
+  6,
+  7
+ ],
+ "digit_seconds": 0.8,
+ "title": [
+  [
+   [
+    "HOW MANY DIGITS",
+    false
+   ]
+  ],
+  [
+   [
+    "CAN YOU ",
+    false
+   ],
+   [
+    "REMEMBER",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Watch the digits, then say them back in order.",
+  "levels": [
+   "Level one. Four digits.",
+   "Level two. Five digits.",
+   "Level three. Six digits.",
+   "Level four. Seven digits."
+  ],
+  "recall": "Now say them out loud!",
+  "outro": "What level did you reach? Comment your score!"
+ },
+ "seed": 2411
+}
