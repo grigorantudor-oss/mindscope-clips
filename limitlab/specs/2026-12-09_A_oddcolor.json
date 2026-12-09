@@ -1,0 +1,35 @@
+{
+ "format": "oddcolor",
+ "theme": "sunset",
+ "seed": 6232,
+ "title": [
+  [
+   [
+    "ONE TILE IS",
+    false
+   ]
+  ],
+  [
+   [
+    "LYING",
+    true
+   ],
+   [
+    " TO YOU",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Every grid hides one tile that doesn't match. Catch it fast.",
+  "levels": [
+   "Grid one. Nice and easy.",
+   "Grid two. Still with me?",
+   "Grid three. The shades get closer.",
+   "Grid four. Don't blink.",
+   "Grid five. This one is sneaky.",
+   "Last grid. Can you catch it?"
+  ],
+  "outro": "How many grids did you beat? Drop your score below!"
+ }
+}

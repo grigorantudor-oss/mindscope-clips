@@ -164,7 +164,7 @@
  {
   "date": "2026-12-08",
   "slot": "B",
-  "publish_at": "2026-12-08T19:00:00+02:00",
+  "publish_at": "2026-12-09T11:25:00+02:00",
   "format": "stop",
   "layout": null,
   "theme": "ocean",
@@ -182,9 +182,9 @@
    "pause challenge",
    "limit lab"
   ],
-  "video_id": null,
-  "status": "pending",
-  "note": "Windsor: daily YouTube upload limit reached (team plan: 1 upload/day, resets at midnight Pacific)"
+  "video_id": "nC1fONbqjmc",
+  "status": "scheduled",
+  "note": "Uploaded 2026-12-09 (was pending: daily upload limit); publish time moved to 2026-12-09 11:25 Bucharest"
  },
  {
   "date": "2026-12-08",

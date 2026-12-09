@@ -1,0 +1,51 @@
+{
+ "format": "breath",
+ "layout": "ring",
+ "theme": "ocean",
+ "seed": 7123,
+ "title": [
+  [
+   [
+    "ONE BREATH.",
+    false
+   ]
+  ],
+  [
+   [
+    "REACH ",
+    false
+   ],
+   [
+    "DIAMOND",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "labels": [
+  "BRONZE",
+  "SILVER",
+  "GOLD",
+  "DIAMOND"
+ ],
+ "top_label": "START",
+ "lines": {
+  "intro": "One breath, four ranks. Let's see how far you can climb.",
+  "deep": "Breathe in slowly...",
+  "countdown": [
+   "On three.",
+   "Two.",
+   "One."
+  ],
+  "hold": "Now hold, and stay calm.",
+  "stages": [
+   "Bronze! Nice start. Stay relaxed.",
+   "Silver! You're doing great, keep going.",
+   "Gold! Wow, that is a seriously good hold.",
+   "Diamond! The top rank. Amazing work!"
+  ]
+ }
+}

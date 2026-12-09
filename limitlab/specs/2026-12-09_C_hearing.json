@@ -1,0 +1,33 @@
+{
+ "format": "hearing",
+ "theme": "forest",
+ "seed": 3998,
+ "title": [
+  [
+   [
+    "HOW HIGH CAN",
+    false
+   ]
+  ],
+  [
+   [
+    "YOU ",
+    false
+   ],
+   [
+    "HEAR",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Headphones in, and set the volume low. Comfortable, never loud.",
+  "rule": "The tone keeps rising. When it fades away, look at the age on screen.",
+  "go": "Listen closely.",
+  "outro": "What number did your ears stop at? Tell me below!"
+ }
+}
