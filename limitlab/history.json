@@ -212,7 +212,7 @@
  {
   "date": "2026-12-09",
   "slot": "A",
-  "publish_at": "2026-12-09T15:00:00+02:00",
+  "publish_at": "2026-12-10T11:25:00+02:00",
   "format": "oddcolor",
   "layout": null,
   "theme": "sunset",
@@ -230,9 +230,9 @@
    "visual challenge",
    "limit lab"
   ],
-  "video_id": null,
-  "status": "pending",
-  "note": "Windsor: daily YouTube upload limit reached (team plan: 1 upload/day, resets at midnight Pacific)"
+  "video_id": "E5O2Os6veGA",
+  "status": "scheduled",
+  "note": "Uploaded 2026-12-10 (was pending: daily upload limit); publish time moved to 2026-12-10 11:25 Bucharest"
  },
  {
   "date": "2026-12-09",
@@ -257,7 +257,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Windsor: daily YouTube upload limit reached (team plan: 1 upload/day, resets at midnight Pacific)"
+  "note": "Windsor: daily YouTube upload limit reached again on 2026-12-10 (team plan: 1 upload/day, resets at midnight Pacific)"
  },
  {
   "date": "2026-12-09",
@@ -282,6 +282,81 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Windsor: daily YouTube upload limit reached (team plan: 1 upload/day, resets at midnight Pacific)"
+  "note": "Windsor: daily YouTube upload limit reached again on 2026-12-10 (team plan: 1 upload/day, resets at midnight Pacific)"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "A",
+  "publish_at": "2026-12-10T15:00:00+02:00",
+  "format": "hearing",
+  "layout": null,
+  "theme": "space",
+  "target": null,
+  "seed": 2841,
+  "spec": "specs/2026-12-10_A_hearing.json",
+  "file": "clips/2026-12-10_A_hearing.mp4",
+  "title": "Are Your Ears Younger Than You? 🎧 #shorts",
+  "description": "Headphones on, volume low. A tone rises from 8,000 to 17,000 Hz; when you lose it, check the age next to it.\n8,000 Hz: all ages · 12,000 Hz: under 50 · 15,000 Hz: under 40 · 16,000 Hz: under 30 · 17,000 Hz: under 24.\nWere your ears younger or older than you? Tell me in the comments!\nFor fun only, not a medical test.\n\n#hearingtest #earage #hearingage #challenge #shorts",
+  "tags": [
+   "hearing test",
+   "ear age test",
+   "are your ears younger than you",
+   "hearing age test",
+   "high frequency sound test",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending",
+  "note": "Not uploaded: Windsor daily YouTube upload limit already used on 2026-12-10 (team plan: 1 upload/day, resets at midnight Pacific)"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "B",
+  "publish_at": "2026-12-10T19:00:00+02:00",
+  "format": "stop",
+  "layout": null,
+  "theme": "lab",
+  "target": 12.34,
+  "seed": 9165,
+  "spec": "specs/2026-12-10_B_stop.json",
+  "file": "clips/2026-12-10_B_stop.mp4",
+  "title": "Freeze The Clock At 12.34 ⏱️ Pause Challenge #shorts",
+  "description": "Pause the video the moment the clock shows 12.34. One try, no rewinding!\nHow close did you get? Comment your time below!\n\n#stopwatchchallenge #pausechallenge #reactiontest #challenge #shorts",
+  "tags": [
+   "stopwatch challenge",
+   "pause at 12.34",
+   "stop the timer challenge",
+   "reaction time test",
+   "pause challenge",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending",
+  "note": "Not uploaded: Windsor daily YouTube upload limit already used on 2026-12-10 (team plan: 1 upload/day, resets at midnight Pacific)"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "C",
+  "publish_at": "2026-12-10T23:00:00+02:00",
+  "format": "hearing",
+  "layout": null,
+  "theme": "sunset",
+  "target": null,
+  "seed": 6448,
+  "spec": "specs/2026-12-10_C_hearing.json",
+  "file": "clips/2026-12-10_C_hearing.mp4",
+  "title": "Can You Still Hear This? 🎧 Hearing Age Check #shorts",
+  "description": "Use headphones and keep the volume low. The sound climbs from 8,000 to 17,000 Hz; notice when it goes silent and read the age band.\n8,000 Hz: all ages · 12,000 Hz: under 50 · 15,000 Hz: under 40 · 16,000 Hz: under 30 · 17,000 Hz: under 24.\nWhich band did you reach? Comment it below!\nFor fun only, not a medical test.\n\n#hearingtest #canyouhearthis #hearingcheck #challenge #shorts",
+  "tags": [
+   "hearing test",
+   "can you still hear this",
+   "hearing age check",
+   "high pitch sound test",
+   "ear test",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending",
+  "note": "Not uploaded: Windsor daily YouTube upload limit already used on 2026-12-10 (team plan: 1 upload/day, resets at midnight Pacific)"
  }
 ]

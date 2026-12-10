@@ -1,0 +1,29 @@
+{
+ "format": "hearing",
+ "theme": "space",
+ "seed": 2841,
+ "title": [
+  [
+   [
+    "ARE YOUR EARS",
+    false
+   ]
+  ],
+  [
+   [
+    "YOUNGER",
+    true
+   ],
+   [
+    " THAN YOU?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Are your ears younger than you? Headphones on, volume low.",
+  "rule": "The tone climbs higher. When you lose it, read the age on screen.",
+  "go": "Here comes the tone.",
+  "outro": "Were your ears younger or older than you? Tell me below!"
+ }
+}

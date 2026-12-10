@@ -1,0 +1,33 @@
+{
+ "format": "hearing",
+ "theme": "sunset",
+ "seed": 6448,
+ "title": [
+  [
+   [
+    "CAN YOU STILL",
+    false
+   ]
+  ],
+  [
+   [
+    "HEAR ",
+    false
+   ],
+   [
+    "THIS",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Quick ear check. Headphones on, volume low and comfy.",
+  "rule": "The sound gets higher. When it's gone, look at the age.",
+  "go": "Here we go.",
+  "outro": "Which band did you reach before it went silent? Comment it!"
+ }
+}

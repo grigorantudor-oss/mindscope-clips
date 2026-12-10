@@ -1,0 +1,30 @@
+{
+ "format": "stop",
+ "theme": "lab",
+ "seed": 9165,
+ "target": 12.34,
+ "title": [
+  [
+   [
+    "FREEZE THE CLOCK",
+    false
+   ]
+  ],
+  [
+   [
+    "AT ",
+    false
+   ],
+   [
+    "12.34",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Freeze the clock at exactly twelve point three four.",
+  "ready": "Finger ready on the screen.",
+  "go": "Start!",
+  "outro": "How close to twelve point three four did you get? Drop your time below!"
+ }
+}
