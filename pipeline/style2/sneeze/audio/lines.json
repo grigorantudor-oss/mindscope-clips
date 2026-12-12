@@ -1,0 +1,89 @@
+{
+ "duration": 36.533,
+ "lines": [
+  {
+   "i": 1,
+   "who": "N",
+   "text": "A man held in one sneeze and tore a hole in his throat.",
+   "start": 0.0,
+   "end": 3.055
+  },
+  {
+   "i": 2,
+   "who": "P",
+   "text": "Wait... from a sneeze?",
+   "start": 3.355,
+   "end": 4.418
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "text": "He pinched his nose and shut his mouth at the same time.",
+   "start": 4.668,
+   "end": 7.656
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "A sneeze is a burst of air from your lungs. And now it had nowhere to go.",
+   "start": 7.856,
+   "end": 11.988
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "text": "So the pressure went into his throat instead.",
+   "start": 12.238,
+   "end": 14.318
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "He felt a pop in his neck.",
+   "start": 14.568,
+   "end": 15.975
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "text": "The back of his throat had torn open.",
+   "start": 16.275,
+   "end": 18.042
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "Air leaked into his neck, and doctors could hear it crackle, all the way down to his ribs.",
+   "start": 18.292,
+   "end": 23.192
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "Did he get better?",
+   "start": 23.442,
+   "end": 24.32
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "Yes. He was fed through a tube for a week while it healed.",
+   "start": 24.52,
+   "end": 27.147
+  },
+  {
+   "i": 11,
+   "who": "N",
+   "text": "It's very rare. But doctors say: don't block your nose and mouth at the same time.",
+   "start": 27.397,
+   "end": 32.154
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "So next time you feel one coming, let it out into your elbow. Because...",
+   "start": 32.404,
+   "end": 36.383
+  }
+ ]
+}

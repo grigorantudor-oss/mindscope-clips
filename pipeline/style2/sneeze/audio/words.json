@@ -1,0 +1,1029 @@
+{
+"duration": 36.533,
+"lines": [
+{
+"i": 1,
+"who": "N",
+"text": "A man held in one sneeze and tore a hole in his throat.",
+"start": 0.0,
+"end": 3.055
+},
+{
+"i": 2,
+"who": "P",
+"text": "Wait... from a sneeze?",
+"start": 3.355,
+"end": 4.418
+},
+{
+"i": 3,
+"who": "N",
+"text": "He pinched his nose and shut his mouth at the same time.",
+"start": 4.668,
+"end": 7.656
+},
+{
+"i": 4,
+"who": "N",
+"text": "A sneeze is a burst of air from your lungs. And now it had nowhere to go.",
+"start": 7.856,
+"end": 11.988
+},
+{
+"i": 5,
+"who": "N",
+"text": "So the pressure went into his throat instead.",
+"start": 12.238,
+"end": 14.318
+},
+{
+"i": 6,
+"who": "N",
+"text": "He felt a pop in his neck.",
+"start": 14.568,
+"end": 15.975
+},
+{
+"i": 7,
+"who": "N",
+"text": "The back of his throat had torn open.",
+"start": 16.275,
+"end": 18.042
+},
+{
+"i": 8,
+"who": "N",
+"text": "Air leaked into his neck, and doctors could hear it crackle, all the way down to his ribs.",
+"start": 18.292,
+"end": 23.192
+},
+{
+"i": 9,
+"who": "P",
+"text": "Did he get better?",
+"start": 23.442,
+"end": 24.32
+},
+{
+"i": 10,
+"who": "N",
+"text": "Yes. He was fed through a tube for a week while it healed.",
+"start": 24.52,
+"end": 27.147
+},
+{
+"i": 11,
+"who": "N",
+"text": "It's very rare. But doctors say: don't block your nose and mouth at the same time.",
+"start": 27.397,
+"end": 32.154
+},
+{
+"i": 12,
+"who": "N",
+"text": "So next time you feel one coming, let it out into your elbow. Because...",
+"start": 32.404,
+"end": 36.383
+}
+],
+"words": [
+{
+"w": "A",
+"start": 0.0,
+"end": 0.06,
+"line": 1,
+"who": "N"
+},
+{
+"w": "man",
+"start": 0.06,
+"end": 0.36,
+"line": 1,
+"who": "N"
+},
+{
+"w": "held",
+"start": 0.36,
+"end": 0.61,
+"line": 1,
+"who": "N"
+},
+{
+"w": "in",
+"start": 0.61,
+"end": 0.72,
+"line": 1,
+"who": "N"
+},
+{
+"w": "one",
+"start": 0.72,
+"end": 0.9,
+"line": 1,
+"who": "N"
+},
+{
+"w": "sneeze",
+"start": 0.9,
+"end": 1.42,
+"line": 1,
+"who": "N"
+},
+{
+"w": "and",
+"start": 1.64,
+"end": 1.79,
+"line": 1,
+"who": "N"
+},
+{
+"w": "tore",
+"start": 1.79,
+"end": 2.03,
+"line": 1,
+"who": "N"
+},
+{
+"w": "a",
+"start": 2.03,
+"end": 2.06,
+"line": 1,
+"who": "N"
+},
+{
+"w": "hole",
+"start": 2.06,
+"end": 2.36,
+"line": 1,
+"who": "N"
+},
+{
+"w": "in",
+"start": 2.36,
+"end": 2.47,
+"line": 1,
+"who": "N"
+},
+{
+"w": "his",
+"start": 2.47,
+"end": 2.64,
+"line": 1,
+"who": "N"
+},
+{
+"w": "throat.",
+"start": 2.64,
+"end": 3.01,
+"line": 1,
+"who": "N"
+},
+{
+"w": "Wait...",
+"start": 3.365,
+"end": 3.635,
+"line": 2,
+"who": "P"
+},
+{
+"w": "from",
+"start": 3.635,
+"end": 3.795,
+"line": 2,
+"who": "P"
+},
+{
+"w": "a",
+"start": 3.795,
+"end": 3.825,
+"line": 2,
+"who": "P"
+},
+{
+"w": "sneeze?",
+"start": 3.825,
+"end": 4.375,
+"line": 2,
+"who": "P"
+},
+{
+"w": "He",
+"start": 4.618,
+"end": 4.728,
+"line": 3,
+"who": "N"
+},
+{
+"w": "pinched",
+"start": 4.728,
+"end": 5.088,
+"line": 3,
+"who": "N"
+},
+{
+"w": "his",
+"start": 5.088,
+"end": 5.228,
+"line": 3,
+"who": "N"
+},
+{
+"w": "nose",
+"start": 5.228,
+"end": 5.718,
+"line": 3,
+"who": "N"
+},
+{
+"w": "and",
+"start": 5.908,
+"end": 6.038,
+"line": 3,
+"who": "N"
+},
+{
+"w": "shut",
+"start": 6.038,
+"end": 6.258,
+"line": 3,
+"who": "N"
+},
+{
+"w": "his",
+"start": 6.258,
+"end": 6.408,
+"line": 3,
+"who": "N"
+},
+{
+"w": "mouth",
+"start": 6.408,
+"end": 6.748,
+"line": 3,
+"who": "N"
+},
+{
+"w": "at",
+"start": 6.748,
+"end": 6.838,
+"line": 3,
+"who": "N"
+},
+{
+"w": "the",
+"start": 6.838,
+"end": 6.898,
+"line": 3,
+"who": "N"
+},
+{
+"w": "same",
+"start": 6.898,
+"end": 7.198,
+"line": 3,
+"who": "N"
+},
+{
+"w": "time.",
+"start": 7.198,
+"end": 7.618,
+"line": 3,
+"who": "N"
+},
+{
+"w": "A",
+"start": 7.866,
+"end": 7.906,
+"line": 4,
+"who": "N"
+},
+{
+"w": "sneeze",
+"start": 7.906,
+"end": 8.456,
+"line": 4,
+"who": "N"
+},
+{
+"w": "is",
+"start": 8.456,
+"end": 8.586,
+"line": 4,
+"who": "N"
+},
+{
+"w": "a",
+"start": 8.586,
+"end": 8.626,
+"line": 4,
+"who": "N"
+},
+{
+"w": "burst",
+"start": 8.626,
+"end": 8.966,
+"line": 4,
+"who": "N"
+},
+{
+"w": "of",
+"start": 8.966,
+"end": 9.036,
+"line": 4,
+"who": "N"
+},
+{
+"w": "air",
+"start": 9.036,
+"end": 9.306,
+"line": 4,
+"who": "N"
+},
+{
+"w": "from",
+"start": 9.306,
+"end": 9.476,
+"line": 4,
+"who": "N"
+},
+{
+"w": "your",
+"start": 9.476,
+"end": 9.576,
+"line": 4,
+"who": "N"
+},
+{
+"w": "lungs.",
+"start": 9.576,
+"end": 10.076,
+"line": 4,
+"who": "N"
+},
+{
+"w": "And",
+"start": 10.396,
+"end": 10.546,
+"line": 4,
+"who": "N"
+},
+{
+"w": "now",
+"start": 10.546,
+"end": 10.886,
+"line": 4,
+"who": "N"
+},
+{
+"w": "it",
+"start": 10.886,
+"end": 10.946,
+"line": 4,
+"who": "N"
+},
+{
+"w": "had",
+"start": 10.946,
+"end": 11.176,
+"line": 4,
+"who": "N"
+},
+{
+"w": "nowhere",
+"start": 11.176,
+"end": 11.506,
+"line": 4,
+"who": "N"
+},
+{
+"w": "to",
+"start": 11.506,
+"end": 11.606,
+"line": 4,
+"who": "N"
+},
+{
+"w": "go.",
+"start": 11.606,
+"end": 11.946,
+"line": 4,
+"who": "N"
+},
+{
+"w": "So",
+"start": 12.248,
+"end": 12.378,
+"line": 5,
+"who": "N"
+},
+{
+"w": "the",
+"start": 12.378,
+"end": 12.458,
+"line": 5,
+"who": "N"
+},
+{
+"w": "pressure",
+"start": 12.458,
+"end": 12.878,
+"line": 5,
+"who": "N"
+},
+{
+"w": "went",
+"start": 12.878,
+"end": 13.058,
+"line": 5,
+"who": "N"
+},
+{
+"w": "into",
+"start": 13.058,
+"end": 13.238,
+"line": 5,
+"who": "N"
+},
+{
+"w": "his",
+"start": 13.238,
+"end": 13.388,
+"line": 5,
+"who": "N"
+},
+{
+"w": "throat",
+"start": 13.388,
+"end": 13.718,
+"line": 5,
+"who": "N"
+},
+{
+"w": "instead.",
+"start": 13.718,
+"end": 14.268,
+"line": 5,
+"who": "N"
+},
+{
+"w": "He",
+"start": 14.578,
+"end": 14.688,
+"line": 6,
+"who": "N"
+},
+{
+"w": "felt",
+"start": 14.688,
+"end": 14.918,
+"line": 6,
+"who": "N"
+},
+{
+"w": "a",
+"start": 14.918,
+"end": 14.968,
+"line": 6,
+"who": "N"
+},
+{
+"w": "pop",
+"start": 14.968,
+"end": 15.298,
+"line": 6,
+"who": "N"
+},
+{
+"w": "in",
+"start": 15.298,
+"end": 15.388,
+"line": 6,
+"who": "N"
+},
+{
+"w": "his",
+"start": 15.388,
+"end": 15.538,
+"line": 6,
+"who": "N"
+},
+{
+"w": "neck.",
+"start": 15.538,
+"end": 15.938,
+"line": 6,
+"who": "N"
+},
+{
+"w": "The",
+"start": 16.225,
+"end": 16.345,
+"line": 7,
+"who": "N"
+},
+{
+"w": "back",
+"start": 16.345,
+"end": 16.595,
+"line": 7,
+"who": "N"
+},
+{
+"w": "of",
+"start": 16.595,
+"end": 16.655,
+"line": 7,
+"who": "N"
+},
+{
+"w": "his",
+"start": 16.655,
+"end": 16.825,
+"line": 7,
+"who": "N"
+},
+{
+"w": "throat",
+"start": 16.825,
+"end": 17.135,
+"line": 7,
+"who": "N"
+},
+{
+"w": "had",
+"start": 17.135,
+"end": 17.275,
+"line": 7,
+"who": "N"
+},
+{
+"w": "torn",
+"start": 17.275,
+"end": 17.555,
+"line": 7,
+"who": "N"
+},
+{
+"w": "open.",
+"start": 17.555,
+"end": 18.005,
+"line": 7,
+"who": "N"
+},
+{
+"w": "Air",
+"start": 18.242,
+"end": 18.512,
+"line": 8,
+"who": "N"
+},
+{
+"w": "leaked",
+"start": 18.512,
+"end": 18.842,
+"line": 8,
+"who": "N"
+},
+{
+"w": "into",
+"start": 18.842,
+"end": 19.022,
+"line": 8,
+"who": "N"
+},
+{
+"w": "his",
+"start": 19.022,
+"end": 19.172,
+"line": 8,
+"who": "N"
+},
+{
+"w": "neck,",
+"start": 19.172,
+"end": 19.562,
+"line": 8,
+"who": "N"
+},
+{
+"w": "and",
+"start": 19.792,
+"end": 19.952,
+"line": 8,
+"who": "N"
+},
+{
+"w": "doctors",
+"start": 19.952,
+"end": 20.462,
+"line": 8,
+"who": "N"
+},
+{
+"w": "could",
+"start": 20.462,
+"end": 20.572,
+"line": 8,
+"who": "N"
+},
+{
+"w": "hear",
+"start": 20.572,
+"end": 20.782,
+"line": 8,
+"who": "N"
+},
+{
+"w": "it",
+"start": 20.782,
+"end": 20.862,
+"line": 8,
+"who": "N"
+},
+{
+"w": "crackle,",
+"start": 20.862,
+"end": 21.412,
+"line": 8,
+"who": "N"
+},
+{
+"w": "all",
+"start": 21.712,
+"end": 21.902,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 21.902,
+"end": 21.972,
+"line": 8,
+"who": "N"
+},
+{
+"w": "way",
+"start": 21.972,
+"end": 22.192,
+"line": 8,
+"who": "N"
+},
+{
+"w": "down",
+"start": 22.192,
+"end": 22.462,
+"line": 8,
+"who": "N"
+},
+{
+"w": "to",
+"start": 22.462,
+"end": 22.552,
+"line": 8,
+"who": "N"
+},
+{
+"w": "his",
+"start": 22.552,
+"end": 22.712,
+"line": 8,
+"who": "N"
+},
+{
+"w": "ribs.",
+"start": 22.712,
+"end": 23.142,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Did",
+"start": 23.392,
+"end": 23.532,
+"line": 9,
+"who": "P"
+},
+{
+"w": "he",
+"start": 23.532,
+"end": 23.622,
+"line": 9,
+"who": "P"
+},
+{
+"w": "get",
+"start": 23.622,
+"end": 23.792,
+"line": 9,
+"who": "P"
+},
+{
+"w": "better?",
+"start": 23.792,
+"end": 24.172,
+"line": 9,
+"who": "P"
+},
+{
+"w": "Yes.",
+"start": 24.47,
+"end": 24.97,
+"line": 10,
+"who": "N"
+},
+{
+"w": "He",
+"start": 24.97,
+"end": 25.16,
+"line": 10,
+"who": "N"
+},
+{
+"w": "was",
+"start": 25.16,
+"end": 25.32,
+"line": 10,
+"who": "N"
+},
+{
+"w": "fed",
+"start": 25.32,
+"end": 25.53,
+"line": 10,
+"who": "N"
+},
+{
+"w": "through",
+"start": 25.53,
+"end": 25.65,
+"line": 10,
+"who": "N"
+},
+{
+"w": "a",
+"start": 25.65,
+"end": 25.71,
+"line": 10,
+"who": "N"
+},
+{
+"w": "tube",
+"start": 25.71,
+"end": 26.0,
+"line": 10,
+"who": "N"
+},
+{
+"w": "for",
+"start": 26.0,
+"end": 26.22,
+"line": 10,
+"who": "N"
+},
+{
+"w": "a",
+"start": 26.22,
+"end": 26.25,
+"line": 10,
+"who": "N"
+},
+{
+"w": "week",
+"start": 26.25,
+"end": 26.5,
+"line": 10,
+"who": "N"
+},
+{
+"w": "while",
+"start": 26.5,
+"end": 26.64,
+"line": 10,
+"who": "N"
+},
+{
+"w": "it",
+"start": 26.64,
+"end": 26.72,
+"line": 10,
+"who": "N"
+},
+{
+"w": "healed.",
+"start": 26.72,
+"end": 27.1,
+"line": 10,
+"who": "N"
+},
+{
+"w": "It's",
+"start": 27.347,
+"end": 27.577,
+"line": 11,
+"who": "N"
+},
+{
+"w": "very",
+"start": 27.577,
+"end": 27.867,
+"line": 11,
+"who": "N"
+},
+{
+"w": "rare.",
+"start": 27.867,
+"end": 28.287,
+"line": 11,
+"who": "N"
+},
+{
+"w": "But",
+"start": 28.537,
+"end": 28.697,
+"line": 11,
+"who": "N"
+},
+{
+"w": "doctors",
+"start": 28.697,
+"end": 29.207,
+"line": 11,
+"who": "N"
+},
+{
+"w": "say:",
+"start": 29.207,
+"end": 29.517,
+"line": 11,
+"who": "N"
+},
+{
+"w": "don't",
+"start": 29.787,
+"end": 30.007,
+"line": 11,
+"who": "N"
+},
+{
+"w": "block",
+"start": 30.007,
+"end": 30.287,
+"line": 11,
+"who": "N"
+},
+{
+"w": "your",
+"start": 30.287,
+"end": 30.377,
+"line": 11,
+"who": "N"
+},
+{
+"w": "nose",
+"start": 30.377,
+"end": 30.787,
+"line": 11,
+"who": "N"
+},
+{
+"w": "and",
+"start": 30.787,
+"end": 30.887,
+"line": 11,
+"who": "N"
+},
+{
+"w": "mouth",
+"start": 30.887,
+"end": 31.247,
+"line": 11,
+"who": "N"
+},
+{
+"w": "at",
+"start": 31.247,
+"end": 31.317,
+"line": 11,
+"who": "N"
+},
+{
+"w": "the",
+"start": 31.317,
+"end": 31.387,
+"line": 11,
+"who": "N"
+},
+{
+"w": "same",
+"start": 31.387,
+"end": 31.687,
+"line": 11,
+"who": "N"
+},
+{
+"w": "time.",
+"start": 31.687,
+"end": 32.117,
+"line": 11,
+"who": "N"
+},
+{
+"w": "So",
+"start": 32.414,
+"end": 32.544,
+"line": 12,
+"who": "N"
+},
+{
+"w": "next",
+"start": 32.544,
+"end": 32.824,
+"line": 12,
+"who": "N"
+},
+{
+"w": "time",
+"start": 32.824,
+"end": 33.014,
+"line": 12,
+"who": "N"
+},
+{
+"w": "you",
+"start": 33.014,
+"end": 33.114,
+"line": 12,
+"who": "N"
+},
+{
+"w": "feel",
+"start": 33.114,
+"end": 33.364,
+"line": 12,
+"who": "N"
+},
+{
+"w": "one",
+"start": 33.364,
+"end": 33.594,
+"line": 12,
+"who": "N"
+},
+{
+"w": "coming,",
+"start": 33.594,
+"end": 34.024,
+"line": 12,
+"who": "N"
+},
+{
+"w": "let",
+"start": 34.234,
+"end": 34.384,
+"line": 12,
+"who": "N"
+},
+{
+"w": "it",
+"start": 34.384,
+"end": 34.464,
+"line": 12,
+"who": "N"
+},
+{
+"w": "out",
+"start": 34.464,
+"end": 34.664,
+"line": 12,
+"who": "N"
+},
+{
+"w": "into",
+"start": 34.664,
+"end": 34.844,
+"line": 12,
+"who": "N"
+},
+{
+"w": "your",
+"start": 34.844,
+"end": 34.974,
+"line": 12,
+"who": "N"
+},
+{
+"w": "elbow.",
+"start": 34.974,
+"end": 35.454,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Because...",
+"start": 35.764,
+"end": 36.344,
+"line": 12,
+"who": "N"
+}
+]
+}

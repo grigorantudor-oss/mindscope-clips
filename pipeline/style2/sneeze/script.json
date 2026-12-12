@@ -1,0 +1,15 @@
+{"voices": {"N": {"mix": {"af_heart": 1.0}, "speed": 1.0}, "P": {"mix": {"am_puck": 1.0}, "speed": 1.04, "gain": 0.95}},
+ "lines": [
+  {"who": "N", "text": "A man held in one sneeze and tore a hole in his throat.", "pause": 0.3},
+  {"who": "P", "text": "Wait... from a sneeze?", "pause": 0.25},
+  {"who": "N", "text": "He pinched his nose and shut his mouth at the same time.", "pause": 0.2},
+  {"who": "N", "text": "A sneeze is a burst of air from your lungs. And now it had nowhere to go.", "pause": 0.25},
+  {"who": "N", "text": "So the pressure went into his throat instead.", "pause": 0.25},
+  {"who": "N", "text": "He felt a pop in his neck.", "pause": 0.3},
+  {"who": "N", "text": "The back of his throat had torn open.", "pause": 0.25},
+  {"who": "N", "text": "Air leaked into his neck, and doctors could hear it crackle, all the way down to his ribs.", "pause": 0.25},
+  {"who": "P", "text": "Did he get better?", "pause": 0.2},
+  {"who": "N", "text": "Yes. He was fed through a tube for a week while it healed.", "pause": 0.25},
+  {"who": "N", "text": "It's very rare. But doctors say: don't block your nose and mouth at the same time.", "pause": 0.25},
+  {"who": "N", "text": "So next time you feel one coming, let it out into your elbow. Because...", "pause": 0.15}
+ ]}

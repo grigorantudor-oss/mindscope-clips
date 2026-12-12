@@ -109,4 +109,54 @@ window.KIT_ENVS = function (K) {
     const lb = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.15), new THREE.MeshStandardMaterial({ map: lab, roughness: 0.8 })); lb.position.set(0, 0, 0.161); cool.add(lb);
     return W;
   };
+
+  // night library: dark wood, green walls, tall shelves of colourful books, arched night window, long reading table
+  K.env.library = function () {
+    const W = new THREE.Group(); S.add(W);
+    const fl = tex(512, 512, (x, w, h) => { const cols = ['#6b3f2a', '#74462f', '#633a27', '#7a4a32'];
+      for (let r = 0; r < 16; r++) for (let c = 0; c < 4; c++) { x.fillStyle = cols[(r * 3 + c) % 4]; const o = (r % 2) * 64; x.fillRect(c * 128 + o - 64, r * 32, 126, 30); }
+      for (let i = 0; i < 400; i++) { x.fillStyle = `rgba(30,12,5,${0.08 * hash(i * 1.9)})`; x.fillRect(hash(i * 2.3) * w, hash(i * 4.1) * h, 30 * hash(i * 6.7), 1); } });
+    fl.wrapS = fl.wrapT = THREE.RepeatWrapping; fl.repeat.set(5, 5);
+    const f = new THREE.Mesh(new THREE.PlaneGeometry(16, 16), clay(0xffffff, 0.6, { map: fl })); f.rotation.x = -Math.PI / 2; f.receiveShadow = true; W.add(f);
+    const wallM = clay(0x2f5a4a, 0.9);
+    const back = new THREE.Mesh(new THREE.PlaneGeometry(16, 7), wallM); back.position.set(0, 3.5, -2.9); W.add(back);
+    const left = new THREE.Mesh(new THREE.PlaneGeometry(16, 7), wallM); left.position.set(-3.4, 3.5, 0); left.rotation.y = Math.PI / 2; W.add(left);
+    // shelves full of books
+    const books = tex(1024, 512, (x, w, h) => { x.fillStyle = '#4a2c1c'; x.fillRect(0, 0, w, h);
+      const cols = ['#e8573f', '#f2b84b', '#34b3a4', '#7a6ad8', '#ff9fbf', '#5fb36b', '#f4e3c8', '#3a7fb8', '#c0485a'];
+      for (let row = 0; row < 4; row++) { let xx = 6; const y0 = row * 128 + 14; while (xx < w - 10) { const bw = 14 + 22 * hash(xx * 0.37 + row), bh = 84 + 26 * hash(xx * 0.91 + row * 3);
+        x.fillStyle = cols[Math.floor(hash(xx * 1.3 + row * 7) * cols.length)]; x.fillRect(xx, y0 + 108 - bh, bw, bh);
+        x.fillStyle = 'rgba(255,255,255,.35)'; x.fillRect(xx + 3, y0 + 120 - bh, bw - 6, 4); xx += bw + 2; }
+        x.fillStyle = '#2e1a10'; x.fillRect(0, y0 + 108, w, 20); } });
+    [-2.2, 0, 2.2].forEach((x0, i) => { const sh = new THREE.Group(); sh.position.set(x0, 0, -2.6); W.add(sh);
+      const frame = new THREE.Mesh(new THREE.BoxGeometry(2.1, 3.4, 0.5), clay(0x5a3522, 0.7)); frame.position.y = 1.7; frame.castShadow = true; sh.add(frame);
+      const face = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 3.1), new THREE.MeshStandardMaterial({ map: books, roughness: 0.85 })); face.position.set(0, 1.7, 0.255); sh.add(face); });
+    // arched night window on the left wall
+    const sky = tex(256, 512, (x, w, h) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#0e1638'); g.addColorStop(1, '#2a3a7a'); x.fillStyle = g; x.fillRect(0, 0, w, h);
+      for (let i = 0; i < 60; i++) { x.fillStyle = `rgba(255,255,220,${0.4 + 0.6 * hash(i * 3.3)})`; x.beginPath(); x.arc(hash(i * 1.1) * w, hash(i * 2.2) * h * 0.8, 1 + 2 * hash(i * 5.5), 0, 7); x.fill(); }
+      x.fillStyle = '#fff6d0'; x.beginPath(); x.arc(w * 0.68, h * 0.22, 34, 0, 7); x.fill(); x.fillStyle = '#16204a'; x.beginPath(); x.arc(w * 0.68 + 14, h * 0.22 - 8, 30, 0, 7); x.fill(); });
+    const win = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 2.4), new THREE.MeshBasicMaterial({ map: sky })); win.position.set(-3.38, 2.4, 0.2); win.rotation.y = Math.PI / 2; W.add(win);
+    const wf = clay(0xf4e3c8, 0.6); [[0, 1.2, 1.5, 0.08], [0, -1.2, 1.5, 0.08], [0.72, 0, 0.08, 2.4], [-0.72, 0, 0.08, 2.4], [0, 0, 0.05, 2.4], [0, 0.2, 1.4, 0.05]].forEach(([a, b, ww, hh]) => {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(0.06, hh, ww), wf); m.position.set(-3.36, 2.4 + b, 0.2 + a); W.add(m); });
+    // long reading table + chairs
+    const wood = clay(0x8a5634, 0.55);
+    const top = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.07, 0.95), wood); top.position.set(0.2, 0.78, 0.62); top.castShadow = true; top.receiveShadow = true; W.add(top);
+    [[-1.0, 0.25], [1.4, 0.25], [-1.0, 1.0], [1.4, 1.0]].forEach(([x, z]) => { const l = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.76, 0.07), wood); l.position.set(x, 0.38, z); W.add(l); });
+    K.chair = (x, z, ry) => { const c = new THREE.Group(); c.position.set(x, 0, z); c.rotation.y = ry; W.add(c);
+      const seat = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.06, 0.44), wood); seat.position.y = 0.47; seat.castShadow = true; c.add(seat);
+      const bk = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.5, 0.05), wood); bk.position.set(0, 0.75, -0.22); c.add(bk);
+      [[-0.2, -0.19], [0.2, -0.19], [-0.2, 0.19], [0.2, 0.19]].forEach(([a, b]) => { const l = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.47, 0.05), wood); l.position.set(a, 0.235, b); c.add(l); }); return c; };
+    // banker lamp (warm glow) + books on the table
+    const lamp = new THREE.Group(); lamp.position.set(0.55, 0.81, 0.75); W.add(lamp);
+    const st = cap(0.015, 0.25, clay(0xd8b060, 0.3, { metalness: 0.6 })); st.position.y = 0.15; lamp.add(st);
+    const shade = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.13, 0.1, 24, 1, true), new THREE.MeshStandardMaterial({ color: 0x1f7a4a, emissive: 0x2a9a5a, emissiveIntensity: 0.5, side: THREE.DoubleSide, roughness: 0.4 })); shade.position.y = 0.32; shade.rotation.z = 0.15; lamp.add(shade);
+    const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.04, 12, 8), new THREE.MeshBasicMaterial({ color: 0xfff0c0 })); bulb.position.y = 0.29; lamp.add(bulb);
+    const warm = new THREE.PointLight(0xffb060, 5, 4.5, 1.6); warm.position.set(0.55, 1.1, 0.75); S.add(warm);
+    const bc = [0xe8573f, 0x34b3a4, 0xf2b84b, 0x7a6ad8];
+    for (let i = 0; i < 4; i++) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.05, 0.19), clay(bc[i], 0.7)); b.position.set(-0.75, 0.84 + i * 0.05, 0.85); b.rotation.y = 0.2 * (i % 2 ? 1 : -1); b.castShadow = true; W.add(b); }
+    // QUIET sign
+    const sg = tex(512, 160, (x, w, h) => { x.fillStyle = '#f4e3c8'; x.fillRect(0, 0, w, h); x.strokeStyle = '#2b2140'; x.lineWidth = 10; x.strokeRect(5, 5, w - 10, h - 10); x.fillStyle = '#2b2140'; x.font = '900 84px Rubik, sans-serif'; x.textAlign = 'center'; x.fillText('QUIET, PLEASE', w / 2, 112); });
+    const sign = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 0.44), new THREE.MeshStandardMaterial({ map: sg, roughness: 0.8 })); sign.position.set(0.2, 3.75, -2.34); W.add(sign);
+    return W;
+  };
 };

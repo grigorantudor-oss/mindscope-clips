@@ -132,3 +132,39 @@ def pizz(dur, bpm=100, seed=7, chords=None):
     from scipy.signal import lfilter
     a = np.exp(-2 * np.pi * 7000 / SR)
     return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
+
+def jazz(dur, bpm=88, seed=11, chords=None):
+    """Late-night library jazz: walking upright bass, vibraphone with tremolo, brushed snare swirls."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 4 * beat
+    chords = chords or [[50, 53, 57, 60], [43, 47, 50, 53], [48, 52, 55, 59], [45, 49, 52, 55]]  # Dm7 G7 Cmaj7 A7
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0: x = x[-i:]; i = 0
+        if i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def bass(f, v):
+        m = int(beat * 1.1 * SR); t = np.arange(m) / SR
+        x = (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 5)) * np.exp(-t * 3.2)
+        x[:int(0.01 * SR)] += rng.standard_normal(int(0.01 * SR)) * 0.08
+        return (x * np.minimum(1, t / 0.006) * v).astype(np.float32)
+    def vib(f, d, v):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = (np.sin(2 * np.pi * f * t) + 0.25 * np.sin(2 * np.pi * 4 * f * t) * np.exp(-t * 8)) * np.exp(-t * 1.2) * (1 + 0.25 * np.sin(2 * np.pi * 5.5 * t))
+        return (x * np.minimum(1, t / 0.003) * v).astype(np.float32)
+    def brush(d, g):
+        m = int(d * SR); t = np.arange(m) / SR; x = rng.standard_normal(m).astype(np.float32)
+        x = np.convolve(x, np.ones(8) / 8, mode='same')
+        return (x * np.sin(np.pi * t / d) ** 2 * g).astype(np.float32)
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; ch = chords[b % len(chords)]
+        walk = [ch[0] - 12, ch[1] - 12, ch[2] - 12, ch[3] - 12 + (1 if b % 2 else -2)]
+        for q in range(4):
+            add(int((t0 + q * beat) * SR), bass(mtof(walk[q]), 0.38))
+            add(int((t0 + q * beat) * SR), brush(beat * 0.9, 0.05 if q % 2 == 0 else 0.08))
+        for k, mn in enumerate(ch[1:]):
+            add(int((t0 + 1.5 * beat + 0.015 * k) * SR), vib(mtof(mn + 12), beat * 1.6, 0.07))
+        if b % 2: add(int((t0 + 3.5 * beat) * SR), vib(mtof(ch[3] + 24), beat, 0.05))
+    from scipy.signal import lfilter
+    a = np.exp(-2 * np.pi * 5000 / SR)
+    return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]

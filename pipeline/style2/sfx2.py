@@ -204,3 +204,52 @@ def scanbeep(gain=0.15):         # scanner sweep: rising sine
     return (np.sin(2 * np.pi * np.cumsum(700 + 1400 * t / 0.4) / SR) * np.sin(np.pi * t / 0.4) * gain).astype(np.float32)
 
 LIB.update(beep=beep, clink=clink, glove=glove, plop=plop, stitch=stitch, trickle=trickle, snore=snore, doors=doors, scanbeep=scanbeep)
+
+# ---- library / sneeze set ----
+def page(gain=0.2):              # page flip
+    n, t = _t(0.35)
+    x = hp(noise(n), 1500) * (np.sin(np.pi * t / 0.35) ** 2) * (0.6 + 0.4 * np.sin(2 * np.pi * 18 * t))
+    return (x * gain).astype(np.float32)
+
+def shh(gain=0.18):
+    n, t = _t(0.9)
+    x = hp(lp(noise(n), 7000), 2200) * np.minimum(1, np.minimum(t / 0.08, (0.9 - t) / 0.3))
+    return (x * gain).astype(np.float32)
+
+def inhale(dur=0.9, gain=0.18):  # "ah... ah..." build-up before a sneeze
+    n, t = _t(dur)
+    x = lp(noise(n), 1800) * (t / dur) ** 1.5 * (1 + 0.5 * np.sin(2 * np.pi * 3 * t))
+    return (x * np.minimum(1, (dur - t) / 0.05) * gain).astype(np.float32)
+
+def muffled(gain=0.5):           # stifled sneeze: a thump behind closed lips
+    n, t = _t(0.5)
+    x = np.sin(2 * np.pi * (90 * np.exp(-t * 6) + 50) * t) * env(n, 0.003, 0.12) + lp(noise(n), 400) * env(n, 0.002, 0.08) * 0.8
+    return (x * gain).astype(np.float32)
+
+def rip(gain=0.35):              # tearing
+    n, t = _t(0.45); x = np.zeros(n, np.float32); p = 0.0
+    while p < 0.4:
+        i = int(p * SR); m = int(0.006 * SR); x[i:i + m] += noise(m)[: max(0, n - i)] * (0.6 + 0.4 * rng.random()); p += 0.004 + 0.01 * rng.random()
+    return (hp(x, 900) * env(n, 0.002, 0.2) * gain).astype(np.float32)
+
+def pop2(gain=0.45):             # cork-like pop
+    n, t = _t(0.25)
+    x = np.sin(2 * np.pi * (600 * np.exp(-t * 30) + 180) * t) * env(n, 0.0005, 0.04) + hp(noise(n), 2000) * env(n, 0.0003, 0.004) * 0.8
+    return (x * gain).astype(np.float32)
+
+def crackle(dur=1.0, gain=0.25):  # tiny popping bubbles under the skin
+    n, t = _t(dur); x = np.zeros(n, np.float32)
+    for k in range(int(dur * 70)):
+        i = int(rng.random() * n); m = int(0.003 * SR); x[i:i + m] += noise(m)[: n - i] * (0.3 + 0.7 * rng.random())
+    return (hp(x, 1200) * np.minimum(1, np.minimum(t / 0.05, (dur - t) / 0.2)) * gain).astype(np.float32)
+
+def achoo(gain=0.4):             # sneeze into the elbow (muffled by the sleeve)
+    n, t = _t(0.7)
+    x = lp(noise(n), 2500) * np.where(t < 0.25, (t / 0.25) ** 2 * 0.3, np.exp(-(t - 0.25) * 9)) + np.sin(2 * np.pi * 180 * t) * env(n, 0.25, 0.1) * 0.2
+    return (x * gain).astype(np.float32)
+
+def flick(gain=0.15):            # calendar page flick
+    n, t = _t(0.08)
+    return (hp(noise(n), 3000) * env(n, 0.0005, 0.02) * gain).astype(np.float32)
+
+LIB.update(page=page, shh=shh, inhale=inhale, muffled=muffled, rip=rip, pop2=pop2, crackle=crackle, achoo=achoo, flick=flick)
