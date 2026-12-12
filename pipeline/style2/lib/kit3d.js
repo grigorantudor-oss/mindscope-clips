@@ -76,6 +76,7 @@ function init() {
     if (o.cap) { const cm = clay(o.cap, 0.7); M.cap = cm; const cp = new THREE.Mesh(new THREE.SphereGeometry(0.365, 40, 20, 0, Math.PI * 2, 0, 1.25), cm); cp.rotation.x = -0.25; head.add(cp);
       const br = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.025, 32, 1, false, -Math.PI / 2, Math.PI), cm); br.position.set(0, 0.11, 0.27); br.rotation.x = 0.18; head.add(br); }
     if (o.band) { M.band = clay(o.band, 0.8); const bd = new THREE.Mesh(new THREE.TorusGeometry(0.335, 0.035, 10, 48), M.band); bd.rotation.x = Math.PI / 2 - 0.25; bd.position.y = 0.13; head.add(bd); }
+    if (o.mask) { M.mask = clay(o.mask, 0.8); const mk = new THREE.Mesh(new THREE.SphereGeometry(0.2, 28, 18), M.mask); mk.scale.set(1.05, 0.62, 0.55); mk.position.set(0, -0.12, 0.24); head.add(mk); P.maskM = mk; }
     if (o.glasses) { const gm = clay(0x2b2140, 0.4); [-1, 1].forEach(s => { const r = new THREE.Mesh(new THREE.TorusGeometry(0.075, 0.014, 8, 24), gm); r.position.set(s * 0.12, 0.03, 0.33); head.add(r); }); const br2 = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.1, 6), gm); br2.rotation.z = Math.PI / 2; br2.position.set(0, 0.04, 0.34); head.add(br2); }
     P.eyesO = []; P.eyesC = [];
     [-1, 1].forEach(s => {
@@ -99,7 +100,8 @@ function init() {
     const limb = (r, L, m) => { const c2 = cap(r, L, m); g.add(c2); return c2; };
     const upper = o.sleeveless ? M.skin : M.sleeve;
     P.uArm = [limb(0.085, 0.24, upper), limb(0.085, 0.24, upper)]; P.fArm = [limb(0.072, 0.24, M.skin), limb(0.072, 0.24, M.skin)];
-    P.hand = [0, 1].map(() => { const h2 = new THREE.Mesh(new THREE.SphereGeometry(0.1, 24, 18), M.skin); h2.scale.set(0.95, 1.15, 0.62); h2.castShadow = true; g.add(h2); return h2; });
+    if (o.gloves) M.glove = clay(o.gloves, 0.4);
+    P.hand = [0, 1].map(() => { const h2 = new THREE.Mesh(new THREE.SphereGeometry(0.1, 24, 18), M.glove || M.skin); h2.scale.set(0.95, 1.15, 0.62); h2.castShadow = true; g.add(h2); return h2; });
     const shinM = o.shorts ? M.skin : M.pants;
     P.thigh = [limb(0.12, 0.3, M.pants), limb(0.12, 0.3, M.pants)]; P.shin = [limb(0.1, 0.3, shinM), limb(0.1, 0.3, shinM)];
     P.shoe = [0, 1].map(() => { const s2 = new THREE.Mesh(new THREE.SphereGeometry(0.12, 24, 16), M.shoe); s2.scale.set(0.9, 0.7, 1.6); s2.castShadow = true; g.add(s2); return s2; });

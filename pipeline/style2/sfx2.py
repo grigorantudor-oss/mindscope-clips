@@ -152,3 +152,55 @@ def underwater(dur=0.9, gain=0.3):  # dive into the micro world
     return (x * gain).astype(np.float32)
 
 LIB.update(gulp=gulp, pour=pour, slosh=slosh, balloon=balloon, creak=creak, crowd=crowd, whistle=whistle, drip=drip, underwater=underwater)
+
+# ---- clinic / operating-room set ----
+def beep(gain=0.06, f=1000):     # patient monitor beep
+    n, t = _t(0.12)
+    return (np.sin(2 * np.pi * f * t) * np.minimum(1, np.minimum(t / 0.005, (0.12 - t) / 0.02)) * gain).astype(np.float32)
+
+def clink(gain=0.18):            # metal instrument on a tray
+    n, t = _t(0.5); x = np.zeros(n, np.float32)
+    for f, d in [(2350, 9), (3870, 14), (5210, 20), (7130, 28)]:
+        x += (np.sin(2 * np.pi * f * (1 + 0.01 * rng.random()) * t) * np.exp(-t * d)).astype(np.float32)
+    return (x * 0.3 * gain / 0.18 * 0.18).astype(np.float32)
+
+def glove(gain=0.25):            # latex glove snap
+    n, t = _t(0.15)
+    x = hp(noise(n), 1200) * env(n, 0.0005, 0.01) + np.sin(2 * np.pi * 220 * t) * env(n, 0.001, 0.03) * 0.5
+    return (x * gain).astype(np.float32)
+
+def plop(gain=0.35):             # soft wet landing
+    n, t = _t(0.35)
+    f = 140 + 320 * np.exp(-t * 25)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.002, 0.09) + lp(noise(n), 1500) * env(n, 0.001, 0.02) * 0.3
+    return (x * gain).astype(np.float32)
+
+def stitch(gain=0.2):            # thread pulled through: short zip
+    n, t = _t(0.18)
+    am = 0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 90 * t))
+    x = hp(noise(n), 2500) * am * np.sin(np.pi * t / 0.18)
+    return (x * gain).astype(np.float32)
+
+def trickle(dur=1.2, gain=0.12):  # small stream
+    n, t = _t(dur); x = np.zeros(n, np.float32)
+    for k in range(int(dur * 60)):
+        i = int(rng.random() * n); m = int(0.012 * SR); tt = np.arange(m) / SR
+        x[i:i + m] += (np.sin(2 * np.pi * (1500 + 1800 * rng.random()) * tt) * np.exp(-tt * 300))[: n - i].astype(np.float32)
+    x = x * 0.4 + lp(hp(noise(n), 1500), 5000) * 0.15
+    return (x * np.minimum(1, np.minimum(t / 0.1, (dur - t) / 0.2)) * gain).astype(np.float32)
+
+def snore(gain=0.15):            # tiny "zzz" breath
+    n, t = _t(0.9)
+    x = lp(noise(n), 650) * np.sin(np.pi * t / 0.9) ** 2 * (1 + 0.6 * np.sin(2 * np.pi * 28 * t))
+    return (x * gain).astype(np.float32)
+
+def doors(gain=0.25):            # sliding hospital doors: pneumatic hiss
+    n, t = _t(0.5)
+    x = hp(lp(noise(n), 6000), 900) * np.minimum(1, t / 0.03) * np.exp(-t * 5) + 0.3 * np.sin(2 * np.pi * 80 * t) * env(n, 0.01, 0.1)
+    return (x * gain).astype(np.float32)
+
+def scanbeep(gain=0.15):         # scanner sweep: rising sine
+    n, t = _t(0.4)
+    return (np.sin(2 * np.pi * np.cumsum(700 + 1400 * t / 0.4) / SR) * np.sin(np.pi * t / 0.4) * gain).astype(np.float32)
+
+LIB.update(beep=beep, clink=clink, glove=glove, plop=plop, stitch=stitch, trickle=trickle, snore=snore, doors=doors, scanbeep=scanbeep)

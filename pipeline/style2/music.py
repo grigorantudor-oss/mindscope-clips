@@ -95,3 +95,40 @@ def marimba(dur, bpm=120, seed=5, chords=None):
     from scipy.signal import lfilter
     a = np.exp(-2 * np.pi * 6500 / SR)
     return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
+
+def pizz(dur, bpm=100, seed=7, chords=None):
+    """Playful pizzicato strings + glockenspiel + finger snaps (clinic / curious clips)."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 4 * beat
+    chords = chords or [[53, 57, 60], [50, 53, 57], [46, 50, 53], [48, 52, 55]]  # F Dm Bb C
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0: x = x[-i:]; i = 0
+        if i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def pz(f, v):
+        m = int(0.45 * SR); t = np.arange(m) / SR
+        x = (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 9) + 0.15 * np.sin(2 * np.pi * 3 * f * t) * np.exp(-t * 14)) * np.exp(-t * 6.5)
+        x[:int(0.004 * SR)] += rng.standard_normal(int(0.004 * SR)) * 0.2
+        return (x * np.minimum(1, t / 0.003) * v).astype(np.float32)
+    def glock(f, v):
+        m = int(1.2 * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) * np.exp(-t * 2.5) + 0.3 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t * 6) + 0.12 * np.sin(2 * np.pi * 5.4 * f * t) * np.exp(-t * 12)
+        return (x * np.minimum(1, t / 0.002) * v).astype(np.float32)
+    def snap():
+        m = int(0.08 * SR); t = np.arange(m) / SR; x = rng.standard_normal(m).astype(np.float32)
+        x = x - np.convolve(x, np.ones(6) / 6, mode='same')
+        return (x * np.exp(-t * 70) * 0.25 + np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 90) * 0.15).astype(np.float32)
+    mel = [2, 1, 0, 1, 2, 2, 1, 0]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; ch = chords[b % len(chords)]
+        add(int(t0 * SR), pz(mtof(ch[0] - 12), 0.32)); add(int((t0 + 2 * beat) * SR), pz(mtof(ch[0] - 12 + 7), 0.26))
+        for e in range(8):
+            if e % 2: add(int((t0 + e * beat / 2) * SR), pz(mtof(ch[e % 3] + 12), 0.12))
+        for q in range(4):
+            if q in (1, 3): add(int((t0 + q * beat) * SR), snap())
+        for k in range(2 if b % 2 else 3):
+            add(int((t0 + (0.5 + 1.5 * k) * beat) * SR), glock(mtof(ch[mel[(b + k) % 8]] + 24), 0.06))
+    from scipy.signal import lfilter
+    a = np.exp(-2 * np.pi * 7000 / SR)
+    return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]

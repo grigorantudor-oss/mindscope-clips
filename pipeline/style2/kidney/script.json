@@ -1,0 +1,89 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "am_puck": 1.0
+   },
+   "speed": 1.04,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "After a kidney transplant, most people have three kidneys.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait... they don't take the old ones out?",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Usually, no. The old ones just stay where they are.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Taking them out means more surgery, so doctors only do it if they cause problems.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "So the new kidney goes somewhere else. Low in your belly, just above one leg.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Surgeons connect it to the big blood vessels that run to that leg.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Then its tube goes straight into your bladder.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Fun twist: a left kidney usually goes on your right side.",
+   "pause": 0.25
+  },
+  {
+   "who": "P",
+   "text": "And does it work right away?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Often, yes. A kidney from a living donor usually starts making urine right away.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "The whole surgery takes about three to four hours.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "And your two old kidneys?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "They stay. Quiet, but still there.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "So if someone tells you they have three kidneys, they might be right. Because...",
+   "pause": 0.15
+  }
+ ]
+}

@@ -52,4 +52,61 @@ window.KIT_ENVS = function (K) {
     for (let i = 0; i < 12; i++) { const h = 3 + 5 * hash(i + 2), b = new THREE.Mesh(new THREE.BoxGeometry(2.4, h, 2.4), clay(bcol[i % 5], 0.9)); b.position.set(-14 + i * 2.6, h / 2, -24 - 4 * hash(i)); W.add(b); }
     return W;
   };
+
+  // bright operating room (mint tiles, surgical lamp, monitor, wall clock)
+  K.env.or = function () {
+    const W = new THREE.Group(); S.add(W);
+    const tile = tex(512, 512, (x, w, h) => { x.fillStyle = '#d8efe8'; x.fillRect(0, 0, w, h);
+      for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) { x.fillStyle = (i + j) % 2 ? '#d1ebe3' : '#e0f4ee'; x.fillRect(i * 64 + 2, j * 64 + 2, 60, 60); }
+      for (let i = 0; i < 900; i++) { x.fillStyle = `rgba(60,120,110,${0.05 + 0.06 * hash(i * 1.7)})`; x.fillRect(hash(i * 3.3) * w, hash(i * 5.9) * h, 3, 3); } });
+    tile.wrapS = tile.wrapT = THREE.RepeatWrapping; tile.repeat.set(6, 6);
+    const fl = new THREE.Mesh(new THREE.PlaneGeometry(16, 16), clay(0xffffff, 0.5, { map: tile })); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; W.add(fl);
+    const wt = tex(512, 512, (x, w, h) => { x.fillStyle = '#bfe6dc'; x.fillRect(0, 0, w, h); x.fillStyle = '#a8dccf'; x.fillRect(0, h * 0.62, w, h * 0.38); x.fillStyle = '#ffffff'; x.fillRect(0, h * 0.6, w, 8);
+      x.strokeStyle = 'rgba(255,255,255,.5)'; x.lineWidth = 3; for (let i = 0; i < 9; i++) { x.beginPath(); x.moveTo(i * 64, h * 0.62); x.lineTo(i * 64, h); x.stroke(); } });
+    wt.wrapS = THREE.RepeatWrapping; wt.repeat.set(4, 1);
+    const wm = clay(0xffffff, 0.9, { map: wt });
+    const w1 = new THREE.Mesh(new THREE.PlaneGeometry(16, 6), wm); w1.position.set(0, 3, -4.2); w1.receiveShadow = true; W.add(w1);
+    const w2 = new THREE.Mesh(new THREE.PlaneGeometry(16, 6), wm); w2.position.set(-4.6, 3, 0); w2.rotation.y = Math.PI / 2; w2.receiveShadow = true; W.add(w2);
+    const w3 = new THREE.Mesh(new THREE.PlaneGeometry(16, 6), wm); w3.position.set(4.6, 3, 0); w3.rotation.y = -Math.PI / 2; w3.receiveShadow = true; W.add(w3);
+    // operating table
+    const tb = new THREE.Group(); W.add(tb); K.table = tb;
+    const base = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.32, 0.8, 32), clay(0xe8eef0, 0.35, { metalness: 0.3 })); base.position.y = 0.4; base.castShadow = true; tb.add(base);
+    const foot = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.08, 1.2), clay(0xdde6ea, 0.4)); foot.position.y = 0.04; tb.add(foot);
+    const pad = new THREE.Mesh(new THREE.BoxGeometry(0.78, 0.14, 2.2), clay(0x34508a, 0.7)); pad.position.set(0, 0.88, 0.1); pad.castShadow = true; pad.receiveShadow = true; tb.add(pad);
+    // surgical lamp
+    const lamp = new THREE.Group(); lamp.position.set(1.25, 3.05, -1.0); W.add(lamp);
+    const arm = cap(0.04, 1.2, clay(0xdfe6ea, 0.3)); arm.rotation.z = Math.PI / 2; arm.position.set(0.7, 0.35, 0); lamp.add(arm);
+    const disc = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.6, 0.16, 48), clay(0xf2f6f8, 0.35)); disc.castShadow = false; lamp.add(disc);
+    for (let i = 0; i < 7; i++) { const a = i / 6 * 6.283, r = i ? 0.33 : 0; const b = new THREE.Mesh(new THREE.CircleGeometry(0.11, 24), new THREE.MeshBasicMaterial({ color: 0xfffbe8 })); b.rotation.x = Math.PI / 2; b.position.set(Math.cos(a) * r, -0.085, Math.sin(a) * r); lamp.add(b); }
+    // monitor on a pole
+    const mon = new THREE.Group(); mon.position.set(1.3, 0, -1.4); mon.rotation.y = -0.5; W.add(mon);
+    const pole = cap(0.03, 1.5, clay(0xbfc8cc, 0.3)); pole.position.y = 0.8; mon.add(pole);
+    const ecg = tex(512, 320, (x, w, h) => { x.fillStyle = '#10232a'; x.fillRect(0, 0, w, h); x.strokeStyle = '#4dffb0'; x.lineWidth = 6; x.beginPath();
+      for (let i = 0; i <= w; i += 4) { const ph = (i % 170) / 170; const y = ph > 0.45 && ph < 0.5 ? h * 0.15 : ph > 0.5 && ph < 0.55 ? h * 0.75 : h * 0.5 + Math.sin(i * 0.05) * 4; i ? x.lineTo(i, y) : x.moveTo(i, y); } x.stroke();
+      x.fillStyle = '#4dffb0'; x.font = '900 64px Rubik, sans-serif'; x.fillText('72', w - 110, 70); x.fillStyle = '#ffd34d'; x.fillText('98', w - 110, 290); });
+    const scr = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.42, 0.06), [clay(0x2b3a40, 0.4), clay(0x2b3a40, 0.4), clay(0x2b3a40, 0.4), clay(0x2b3a40, 0.4), new THREE.MeshBasicMaterial({ map: ecg }), clay(0x2b3a40, 0.4)]); scr.position.y = 1.65; mon.add(scr);
+    // instrument tray
+    const tr = new THREE.Group(); tr.position.set(-1.25, 0, 0.9); W.add(tr);
+    const tt = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.03, 0.4), clay(0xd9e2e6, 0.25, { metalness: 0.5 })); tt.position.y = 1.0; tr.add(tt);
+    const tl2 = cap(0.025, 0.95, clay(0xbfc8cc, 0.3)); tl2.position.y = 0.5; tr.add(tl2);
+    for (let i = 0; i < 6; i++) { const ins = cap(0.012, 0.2, clay(0xe8eef2, 0.15, { metalness: 0.8 })); ins.rotation.z = Math.PI / 2; ins.rotation.y = 0.2 * (i - 3); ins.position.set(-0.05 + 0.02 * i, 1.03, -0.14 + i * 0.055); tr.add(ins); }
+    // IV pole
+    const iv = new THREE.Group(); iv.position.set(-0.9, 0, -1.3); W.add(iv);
+    const ivp = cap(0.02, 1.9, clay(0xc7d0d4, 0.3)); ivp.position.y = 1.0; iv.add(ivp);
+    const bag = new THREE.Mesh(new THREE.SphereGeometry(0.12, 20, 14), new THREE.MeshStandardMaterial({ color: 0xe8f7ff, roughness: 0.1, transparent: true, opacity: 0.7 })); bag.scale.set(0.8, 1.3, 0.4); bag.position.set(0.12, 1.85, 0); iv.add(bag);
+    // wall clock
+    const clk = new THREE.Group(); clk.position.set(-1.6, 3.4, -4.15); W.add(clk); K.clock = clk;
+    const face = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.06, 48), clay(0xffffff, 0.4)); face.rotation.x = Math.PI / 2; clk.add(face);
+    const rimc = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.04, 12, 48), clay(0x2b2140, 0.4)); clk.add(rimc);
+    for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.07, 0.02), clay(0x2b2140, 0.4)); const a = i / 12 * 6.283; m.position.set(Math.sin(a) * 0.34, Math.cos(a) * 0.34, 0.04); m.rotation.z = -a; clk.add(m); }
+    const hh = new THREE.Mesh(new THREE.BoxGeometry(0.035, 0.2, 0.02), clay(0x2b2140, 0.4)); hh.geometry.translate(0, 0.09, 0); hh.position.z = 0.05; clk.add(hh); K.clockH = hh;
+    const mh = new THREE.Mesh(new THREE.BoxGeometry(0.025, 0.3, 0.02), clay(0xe8573f, 0.4)); mh.geometry.translate(0, 0.14, 0); mh.position.z = 0.06; clk.add(mh); K.clockM = mh;
+    // organ cooler (carried in later)
+    const cool = new THREE.Group(); K.cooler = cool; S.add(cool);
+    const cb = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.32, 0.32), clay(0x3a9fe8, 0.5)); cb.castShadow = true; cool.add(cb);
+    const lid = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.07, 0.36), clay(0xffffff, 0.5)); lid.position.y = 0.19; cool.add(lid); K.coolerLid = lid;
+    const lab = tex(256, 128, (x, w, h) => { x.fillStyle = '#ffffff'; x.fillRect(0, 0, w, h); x.fillStyle = '#e8573f'; x.font = '900 46px Rubik, sans-serif'; x.textAlign = 'center'; x.fillText('ORGAN', w / 2, 56); x.fillStyle = '#2b2140'; x.font = '800 30px Rubik, sans-serif'; x.fillText('handle with care', w / 2, 100); });
+    const lb = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.15), new THREE.MeshStandardMaterial({ map: lab, roughness: 0.8 })); lb.position.set(0, 0, 0.161); cool.add(lb);
+    return W;
+  };
 };
