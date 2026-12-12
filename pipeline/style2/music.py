@@ -1,0 +1,97 @@
+# Procedural warm lo-fi bed (no samples): soft Rhodes-like FM chords, brushed drums, vinyl crackle. 48 kHz mono.
+import numpy as np
+SR = 48000
+
+def lofi(dur, bpm=110, seed=3, chords=None):
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 4 * beat
+    chords = chords or [[53, 57, 60, 64], [52, 55, 59, 62], [50, 53, 57, 60], [48, 52, 55, 59]]  # Fmaj7 Em7 Dm7 Cmaj7
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0: x = x[-i:]; i = 0
+        if i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def rhodes(f, d, v):
+        m = int(d * SR); t = np.arange(m) / SR
+        mod = np.sin(2 * np.pi * f * 1.0 * t) * 1.6 * np.exp(-t * 3)
+        x = np.sin(2 * np.pi * f * t + mod) * np.exp(-t * 1.1) + 0.25 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 4)
+        a = np.minimum(1, t / 0.008) * np.minimum(1, (d - t) / 0.15)
+        return (x * a * v).astype(np.float32)
+    def kick():
+        m = int(0.35 * SR); t = np.arange(m) / SR
+        return (np.sin(2 * np.pi * (110 * np.exp(-t * 22) + 45) * t) * np.exp(-t * 9)).astype(np.float32) * 0.9
+    def brush(d=0.18, g=0.35):
+        m = int(d * SR); t = np.arange(m) / SR; x = rng.standard_normal(m).astype(np.float32)
+        x = np.convolve(x, np.ones(6) / 6, mode='same')
+        return (x * np.exp(-t * 18) * g).astype(np.float32)
+    def hat(g=0.12):
+        m = int(0.05 * SR); t = np.arange(m) / SR; x = rng.standard_normal(m).astype(np.float32)
+        x = x - np.convolve(x, np.ones(4) / 4, mode='same')
+        return (x * np.exp(-t * 80) * g).astype(np.float32)
+    nb = int(dur / bar) + 2
+    for b in range(nb):
+        t0 = b * bar; ch = chords[b % len(chords)]
+        for k, mn in enumerate(ch):  # slightly strummed
+            add(int((t0 + 0.012 * k) * SR), rhodes(mtof(mn), bar * 0.98, 0.16))
+        add(int((t0 + 2.5 * beat) * SR), rhodes(mtof(ch[-1] + 12), beat * 1.2, 0.07))
+        add(int(t0 * SR), rhodes(mtof(ch[0] - 12), bar * 0.9, 0.2))
+        for q in range(4):
+            tq = t0 + q * beat
+            if q in (0, 2): add(int(tq * SR), kick())
+            if q == 2 and b % 2: add(int((tq + 0.75 * beat) * SR), kick() * 0.5)
+            if q in (1, 3): add(int(tq * SR), brush())
+            for e8 in (0, 1):
+                sw = 0.58 if e8 else 0
+                add(int((tq + sw * beat) * SR), hat(0.1 if e8 else 0.14))
+    # vinyl crackle + warm low-pass
+    cr = np.zeros(len(out), np.float32); idx = rng.integers(0, len(out), int(dur * 9)); cr[idx] = rng.standard_normal(len(idx)) * 0.25
+    out += np.convolve(cr, np.exp(-np.arange(60) / 8), mode='same').astype(np.float32)
+    out += rng.standard_normal(len(out)).astype(np.float32) * 0.004
+    a = np.exp(-2 * np.pi * 3800 / SR); y = np.empty_like(out); s = 0.0
+    from scipy.signal import lfilter
+    y = lfilter([1 - a], [1, -a], out).astype(np.float32)
+    return y[:n]
+
+def marimba(dur, bpm=120, seed=5, chords=None):
+    """Bright marimba + plucked bass + claps + shaker (sunny/outdoor clips)."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 4 * beat
+    chords = chords or [[55, 59, 62], [52, 55, 59], [48, 52, 55], [50, 54, 57]]  # G Em C D
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0: x = x[-i:]; i = 0
+        if i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def mar(f, v, d=0.5):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) * np.exp(-t * 7) + 0.35 * np.sin(2 * np.pi * 3.98 * f * t) * np.exp(-t * 28) + 0.1 * np.sin(2 * np.pi * 9.9 * f * t) * np.exp(-t * 60)
+        return (x * np.minimum(1, t / 0.002) * v).astype(np.float32)
+    def bass(f, d, v):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t + 0.8 * np.sin(2 * np.pi * f * t) * np.exp(-t * 6)) * np.exp(-t * 3.5)
+        return (x * np.minimum(1, t / 0.004) * v).astype(np.float32)
+    def clap():
+        m = int(0.2 * SR); t = np.arange(m) / SR; x = rng.standard_normal(m).astype(np.float32)
+        env = np.zeros(m)
+        for o in (0, 0.009, 0.018, 0.026):
+            k = int(o * SR); env[k:] += np.exp(-t[:m - k] * (60 if o < 0.02 else 18))
+        x = x - np.convolve(x, np.ones(3) / 3, mode='same')
+        return (x * env * 0.22).astype(np.float32)
+    def shaker(g):
+        m = int(0.07 * SR); t = np.arange(m) / SR; x = rng.standard_normal(m).astype(np.float32)
+        x = x - np.convolve(x, np.ones(5) / 5, mode='same')
+        return (x * np.sin(np.pi * t / t[-1]) * g).astype(np.float32)
+    pat = [0, 2, 1, 2, 0, 1, 2, 1]  # 8th-note arpeggio over chord tones
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; ch = chords[b % len(chords)]
+        for e in range(8):
+            mn = ch[pat[e]] + (12 if e in (3, 6) else 0)
+            add(int((t0 + e * beat / 2 + (0.02 if e % 2 else 0)) * SR), mar(mtof(mn + 12), 0.15 if e % 2 else 0.2))
+        for q in range(4):
+            tq = t0 + q * beat
+            if q in (0, 2): add(int(tq * SR), bass(mtof(ch[0] - 24 + (7 if q == 2 else 0)), beat * 1.6, 0.35))
+            if q in (1, 3): add(int(tq * SR), clap())
+            for s16 in range(4): add(int((tq + s16 * beat / 4) * SR), shaker(0.07 if s16 % 2 else 0.04))
+    from scipy.signal import lfilter
+    a = np.exp(-2 * np.pi * 6500 / SR)
+    return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]

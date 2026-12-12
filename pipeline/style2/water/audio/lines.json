@@ -1,0 +1,103 @@
+{
+ "duration": 45.138,
+ "lines": [
+  {
+   "i": 1,
+   "who": "N",
+   "text": "You can drink so much water that your brain starts to swell.",
+   "start": 0.0,
+   "end": 2.961
+  },
+  {
+   "i": 2,
+   "who": "P",
+   "text": "Wait... from water?",
+   "start": 3.261,
+   "end": 4.233
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "text": "Your kidneys can only get rid of about one liter an hour.",
+   "start": 4.483,
+   "end": 7.531
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Drink faster than that, and the extra water stays in your blood.",
+   "start": 7.731,
+   "end": 10.993
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "text": "It waters down the salt in your blood.",
+   "start": 11.193,
+   "end": 12.946
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "And water always moves to where there's more salt. Inside your cells.",
+   "start": 13.196,
+   "end": 16.886
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "text": "So your cells fill up like water balloons.",
+   "start": 17.086,
+   "end": 19.176
+  },
+  {
+   "i": 8,
+   "who": "P",
+   "text": "Is that bad?",
+   "start": 19.426,
+   "end": 20.171
+  },
+  {
+   "i": 9,
+   "who": "N",
+   "text": "For most cells, not really. But your brain is locked inside your skull.",
+   "start": 20.371,
+   "end": 24.308
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "It has nowhere to grow, so the pressure rises.",
+   "start": 24.508,
+   "end": 27.034
+  },
+  {
+   "i": 11,
+   "who": "N",
+   "text": "Headache. Nausea. Confusion. In rare cases, seizures.",
+   "start": 27.234,
+   "end": 30.405
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "In one Boston Marathon study, about one in eight runners had too little salt in their blood.",
+   "start": 30.705,
+   "end": 35.897
+  },
+  {
+   "i": 13,
+   "who": "N",
+   "text": "The ones most at risk had gained weight during the race. They drank more than they sweated.",
+   "start": 36.097,
+   "end": 40.834
+  },
+  {
+   "i": 14,
+   "who": "N",
+   "text": "So in a long race, don't force it. Drink when you're thirsty. Because...",
+   "start": 41.134,
+   "end": 44.988
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+# SFX v2: softer, warmer, "toy" sound palette made in code (no samples). Mono float32 @ 48 kHz.
+import numpy as np
+import sys
+sys.path.insert(0, '/home/claude/mindscope/tools')
+import sfx as v1
+SR = 48000
+rng = np.random.default_rng(11)
+
+def _t(d): n = int(d * SR); return n, np.arange(n) / SR
+def env(n, a, d): return v1.env(n, a, d)
+def lp(x, f): return v1.lp(x.astype(np.float32), f)
+def hp(x, f): return v1.hp(x.astype(np.float32), f)
+def noise(n): return rng.standard_normal(n).astype(np.float32)
+
+def thump(gain=0.5):           # chest compression: soft low thud + cloth rustle
+    n, t = _t(0.32)
+    body = np.sin(2 * np.pi * (95 * np.exp(-t * 14) + 48) * t) * env(n, 0.004, 0.08)
+    cloth = lp(hp(noise(n), 700), 2500) * env(n, 0.003, 0.03) * 0.35
+    return ((body + cloth) * gain).astype(np.float32)
+
+def crack(gain=0.6):           # bone crack: crackle cluster + knock + small sub
+    n, t = _t(0.6); out = np.zeros(n, np.float32)
+    for k in range(6):
+        i = int((0.004 * k + 0.012 * rng.random()) * SR); m = int(0.03 * SR)
+        b = hp(noise(m), 1800) * env(m, 0.0005, 0.006 + 0.004 * rng.random()) * (1 - k * 0.12)
+        out[i:i + m] += b
+    out += (np.sin(2 * np.pi * (420 * np.exp(-t * 40) + 140) * t) * env(n, 0.001, 0.04)).astype(np.float32) * 0.8
+    out += (np.sin(2 * np.pi * 52 * t) * env(n, 0.004, 0.18)).astype(np.float32) * 0.7
+    return out * gain
+
+def bubble(gain=0.35, f0=520):  # sticker pop: rounded upward blip
+    n, t = _t(0.16)
+    f = f0 * (1 + 1.6 * (1 - np.exp(-t * 40)))
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.002, 0.05) * gain).astype(np.float32)
+
+def swish(dur=0.32, gain=0.4, up=True):  # whip transition
+    return v1.whoosh(dur, up, gain)
+
+def scribble(dur=0.5, gain=0.22):  # pencil drawing
+    n, t = _t(dur)
+    am = 0.5 + 0.5 * np.sin(2 * np.pi * (11 + 6 * np.sin(2 * np.pi * 1.3 * t)) * t) ** 2
+    x = lp(hp(noise(n), 2500), 7000) * am * np.minimum(1, np.minimum(t / 0.03, (dur - t) / 0.06))
+    return (x * gain).astype(np.float32)
+
+def block(gain=0.3, f=1150):    # wood block / metronome tick
+    n, t = _t(0.12)
+    x = np.sin(2 * np.pi * f * t) * env(n, 0.0005, 0.018) + 0.5 * np.sin(2 * np.pi * f * 2.7 * t) * env(n, 0.0005, 0.006)
+    return (x * gain).astype(np.float32)
+
+def boing(gain=0.3):            # comic surprise (YOU lines)
+    n, t = _t(0.55)
+    f = 260 + 140 * np.exp(-t * 5) * np.cos(2 * np.pi * 9 * t)
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.005, 0.22) * gain).astype(np.float32)
+
+def chime(gain=0.25, notes=(784, 988, 1175, 1568)):  # payoff sparkle arpeggio
+    n, t = _t(1.4); out = np.zeros(n, np.float32)
+    for k, f in enumerate(notes):
+        i = int(k * 0.07 * SR); m = n - i; tt = np.arange(m) / SR
+        out[i:] += (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt)) * env(m, 0.002, 0.35).astype(np.float32) * 0.5
+    return out * gain
+
+def bwoop(gain=0.3):            # something stops: descending soft tone
+    n, t = _t(0.9)
+    f = 520 * np.exp(-t * 1.6)
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.01, 0.5) * gain).astype(np.float32)
+
+def riser(dur=0.8, gain=0.25):
+    n, t = _t(dur)
+    x = lp(noise(n), 1200) * (t / dur) ** 2.2 + v1.rise(dur, 0.6) * 0.5
+    return (x * np.minimum(1, (dur - t) / 0.02) * gain).astype(np.float32)
+
+def impact(gain=0.45):          # soft boom for big reveals
+    n, t = _t(1.0)
+    x = np.sin(2 * np.pi * (70 * np.exp(-t * 3) + 38) * t) * env(n, 0.003, 0.35) + lp(noise(n), 500) * env(n, 0.002, 0.12) * 0.5
+    return (x * gain).astype(np.float32)
+
+def tick(gain=0.2, f=2600): return v1.tick(gain, f)
+def heartbeat(gain=0.45): return v1.heartbeat(gain)
+def ding(gain=0.25): return v1.ding(gain)
+
+LIB = dict(thump=thump, crack=crack, bubble=bubble, swish=swish, scribble=scribble, block=block, boing=boing, chime=chime,
+           bwoop=bwoop, riser=riser, impact=impact, tick=tick, heartbeat=heartbeat, ding=ding)
+
+def render(events, dur):
+    out = np.zeros(int((dur + 2) * SR), np.float32)
+    for e in events:
+        kind, at = e['kind'], e['t']; kw = {k: v for k, v in e.items() if k not in ('kind', 't')}
+        x = LIB[kind](**kw); i = int(at * SR)
+        if i < 0: x = x[-i:]; i = 0
+        out[i:i + len(x)] += x[: len(out) - i]
+    return out[: int(dur * SR)]
+
+# ---- water / outdoor set ----
+def gulp(gain=0.4):              # swallow: low formant bloop + throat click
+    n, t = _t(0.28)
+    f = 180 + 260 * np.exp(-t * 18)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.006, 0.07)
+    x += lp(noise(n), 900) * env(n, 0.002, 0.02) * 0.4
+    return (x * gain).astype(np.float32)
+
+def pour(dur=0.8, gain=0.25):    # water pouring: bubbly filtered noise
+    n, t = _t(dur); b = np.zeros(n, np.float32)
+    for k in range(int(dur * 40)):
+        i = int(rng.random() * n); m = int(0.03 * SR); tt = np.arange(m) / SR; f = 600 + 1400 * rng.random()
+        seg = np.sin(2 * np.pi * (f + 2500 * tt) * tt) * np.exp(-tt * 90); b[i:i + m] += seg[: n - i].astype(np.float32) * 0.5
+    x = lp(hp(noise(n), 400), 3000) * 0.4 + b
+    return (x * np.minimum(1, np.minimum(t / 0.05, (dur - t) / 0.15)) * gain).astype(np.float32)
+
+def slosh(gain=0.3):
+    n, t = _t(0.5)
+    x = lp(noise(n), 700) * (0.5 + 0.5 * np.sin(2 * np.pi * 7 * t)) * env(n, 0.03, 0.2)
+    return (x * gain).astype(np.float32)
+
+def balloon(dur=0.6, gain=0.25, up=True):  # rubber stretch squeak
+    n, t = _t(dur)
+    f = (300 + 500 * (t / dur) if up else 800 - 400 * (t / dur)) * (1 + 0.04 * np.sin(2 * np.pi * 33 * t))
+    x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.3 + np.sin(2 * np.pi * np.cumsum(f) / SR)
+    x = lp(x.astype(np.float32), 2500) * np.minimum(1, np.minimum(t / 0.03, (dur - t) / 0.08))
+    return (x * gain).astype(np.float32)
+
+def creak(dur=0.9, gain=0.25):   # pressure creak
+    n, t = _t(dur); out = np.zeros(n, np.float32); p = 0.0
+    while p < dur:
+        i = int(p * SR); m = int(0.004 * SR); out[i:i + m] += (noise(m) * 0.8)[: max(0, n - i)]; p += 0.006 + 0.03 * (1 - t[min(i, n - 1)] / dur) * rng.random()
+    return (lp(out, 1800) * env(n, 0.05, dur * 0.6) * gain).astype(np.float32)
+
+def crowd(dur=3.0, gain=0.12):   # distant crowd bed
+    n, t = _t(dur); x = np.zeros(n, np.float32)
+    for k in range(14):
+        f0 = 140 + 260 * rng.random(); ph = rng.random() * 6
+        am = 0.5 + 0.5 * np.sin(2 * np.pi * (0.6 + rng.random() * 2) * t + ph)
+        x += (np.sin(2 * np.pi * f0 * t + 3 * np.sin(2 * np.pi * 5 * t + ph)) * am * 0.08).astype(np.float32)
+    x = lp(x + lp(noise(n), 1500) * 0.3, 2200) * np.minimum(1, np.minimum(t / 0.4, (dur - t) / 0.4))
+    return (x * gain).astype(np.float32)
+
+def whistle(gain=0.2):
+    n, t = _t(0.55)
+    f = 2800 * (1 + 0.03 * np.sign(np.sin(2 * np.pi * 28 * t)))
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.01, 0.35) * gain).astype(np.float32)
+
+def drip(gain=0.22, f=1400):     # water drop plink
+    n, t = _t(0.25)
+    fr = f * (1 + 1.2 * np.exp(-t * 40))
+    return (np.sin(2 * np.pi * np.cumsum(fr) / SR) * env(n, 0.001, 0.06) * gain).astype(np.float32)
+
+def underwater(dur=0.9, gain=0.3):  # dive into the micro world
+    n, t = _t(dur)
+    x = lp(noise(n), 450) * (t / dur) ** 0.5 * np.minimum(1, (dur - t) / 0.2) + 0.4 * np.sin(2 * np.pi * (60 + 40 * t / dur) * t) * env(n, 0.3, 0.3)
+    for k in range(10):
+        i = int(rng.random() * n * 0.9); m = int(0.05 * SR); tt = np.arange(m) / SR
+        x[i:i + m] += (np.sin(2 * np.pi * (300 + 900 * rng.random()) * (1 + 2 * tt) * tt) * np.exp(-tt * 50) * 0.3)[: n - i]
+    return (x * gain).astype(np.float32)
+
+LIB.update(gulp=gulp, pour=pour, slosh=slosh, balloon=balloon, creak=creak, crowd=crowd, whistle=whistle, drip=drip, underwater=underwater)
