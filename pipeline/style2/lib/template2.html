@@ -140,6 +140,9 @@ __TL__
     tl.fromTo('#you', { opacity: 0, y: 14, scale: 0.6, rotation: -10 }, { opacity: 1, y: 0, scale: 1, rotation: -3, duration: 0.25, ease: 'back.out(3)' }, L.start - 0.08);
     tl.to('#you', { opacity: 0, duration: 0.15 }, Math.min(END - 0.05, L.end + 0.3));
   });
+  // fromTo() renders its start values the moment it is created, so the last helper call would leave the 3D layer
+  // shifted/zoomed until its first tween. Reset to a clean state at t = 0 (created last, so it wins).
+  tl.set('#w3wrap', { x: 0, y: 0, scale: 1, filter: 'blur(0px)' }, 0);
   window.__timelines = window.__timelines || {}; window.__timelines['main'] = tl;
 })();
 </script>
