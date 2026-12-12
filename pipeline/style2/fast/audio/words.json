@@ -1,0 +1,889 @@
+{
+"duration": 35.184,
+"lines": [
+{
+"i": 1,
+"who": "N",
+"text": "If you stop eating for three days, your brain switches fuel.",
+"start": 0.0,
+"end": 3.183
+},
+{
+"i": 2,
+"who": "P",
+"text": "Wait... my brain has a backup fuel?",
+"start": 3.483,
+"end": 5.093
+},
+{
+"i": 3,
+"who": "N",
+"text": "It does. Here's how it works.",
+"start": 5.343,
+"end": 6.843
+},
+{
+"i": 4,
+"who": "N",
+"text": "Day one, you run on stored sugar, mostly from your liver.",
+"start": 7.093,
+"end": 10.296
+},
+{
+"i": 5,
+"who": "N",
+"text": "By about twenty-four hours, it's nearly gone.",
+"start": 10.496,
+"end": 12.894
+},
+{
+"i": 6,
+"who": "N",
+"text": "Hunger comes in waves, right around your usual mealtimes.",
+"start": 13.144,
+"end": 16.523
+},
+{
+"i": 7,
+"who": "P",
+"text": "So what does my body burn next?",
+"start": 16.773,
+"end": 18.403
+},
+{
+"i": 8,
+"who": "N",
+"text": "Fat. Your liver turns it into ketones.",
+"start": 18.603,
+"end": 20.691
+},
+{
+"i": 9,
+"who": "N",
+"text": "And some muscle gets broken down to make sugar.",
+"start": 20.941,
+"end": 23.448
+},
+{
+"i": 10,
+"who": "N",
+"text": "By day three, ketones feed about a quarter of your brain.",
+"start": 23.698,
+"end": 26.724
+},
+{
+"i": 11,
+"who": "N",
+"text": "That quick drop on the scale?",
+"start": 27.024,
+"end": 28.411
+},
+{
+"i": 12,
+"who": "N",
+"text": "Much of it is just water.",
+"start": 28.561,
+"end": 29.995
+},
+{
+"i": 13,
+"who": "N",
+"text": "Long fasts aren't safe for everyone, so talk to a doctor first.",
+"start": 30.245,
+"end": 34.061
+},
+{
+"i": 14,
+"who": "N",
+"text": "So yes...",
+"start": 34.311,
+"end": 35.064
+}
+],
+"words": [
+{
+"w": "If",
+"start": 0.0,
+"end": 0.1,
+"line": 1,
+"who": "N"
+},
+{
+"w": "you",
+"start": 0.1,
+"end": 0.19,
+"line": 1,
+"who": "N"
+},
+{
+"w": "stop",
+"start": 0.19,
+"end": 0.56,
+"line": 1,
+"who": "N"
+},
+{
+"w": "eating",
+"start": 0.56,
+"end": 0.88,
+"line": 1,
+"who": "N"
+},
+{
+"w": "for",
+"start": 0.88,
+"end": 1.0,
+"line": 1,
+"who": "N"
+},
+{
+"w": "three",
+"start": 1.0,
+"end": 1.28,
+"line": 1,
+"who": "N"
+},
+{
+"w": "days,",
+"start": 1.28,
+"end": 1.68,
+"line": 1,
+"who": "N"
+},
+{
+"w": "your",
+"start": 1.9,
+"end": 2.04,
+"line": 1,
+"who": "N"
+},
+{
+"w": "brain",
+"start": 2.04,
+"end": 2.34,
+"line": 1,
+"who": "N"
+},
+{
+"w": "switches",
+"start": 2.34,
+"end": 2.77,
+"line": 1,
+"who": "N"
+},
+{
+"w": "fuel.",
+"start": 2.77,
+"end": 3.14,
+"line": 1,
+"who": "N"
+},
+{
+"w": "Wait...",
+"start": 3.483,
+"end": 3.773,
+"line": 2,
+"who": "P"
+},
+{
+"w": "my",
+"start": 3.773,
+"end": 3.923,
+"line": 2,
+"who": "P"
+},
+{
+"w": "brain",
+"start": 3.923,
+"end": 4.143,
+"line": 2,
+"who": "P"
+},
+{
+"w": "has",
+"start": 4.143,
+"end": 4.273,
+"line": 2,
+"who": "P"
+},
+{
+"w": "a",
+"start": 4.273,
+"end": 4.313,
+"line": 2,
+"who": "P"
+},
+{
+"w": "backup",
+"start": 4.313,
+"end": 4.653,
+"line": 2,
+"who": "P"
+},
+{
+"w": "fuel?",
+"start": 4.653,
+"end": 5.033,
+"line": 2,
+"who": "P"
+},
+{
+"w": "It",
+"start": 5.293,
+"end": 5.453,
+"line": 3,
+"who": "N"
+},
+{
+"w": "does.",
+"start": 5.453,
+"end": 5.783,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Here's",
+"start": 5.783,
+"end": 6.113,
+"line": 3,
+"who": "N"
+},
+{
+"w": "how",
+"start": 6.113,
+"end": 6.293,
+"line": 3,
+"who": "N"
+},
+{
+"w": "it",
+"start": 6.293,
+"end": 6.353,
+"line": 3,
+"who": "N"
+},
+{
+"w": "works.",
+"start": 6.353,
+"end": 6.793,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Day",
+"start": 7.043,
+"end": 7.273,
+"line": 4,
+"who": "N"
+},
+{
+"w": "one,",
+"start": 7.273,
+"end": 7.683,
+"line": 4,
+"who": "N"
+},
+{
+"w": "you",
+"start": 7.743,
+"end": 7.863,
+"line": 4,
+"who": "N"
+},
+{
+"w": "run",
+"start": 7.863,
+"end": 8.043,
+"line": 4,
+"who": "N"
+},
+{
+"w": "on",
+"start": 8.043,
+"end": 8.163,
+"line": 4,
+"who": "N"
+},
+{
+"w": "stored",
+"start": 8.163,
+"end": 8.493,
+"line": 4,
+"who": "N"
+},
+{
+"w": "sugar,",
+"start": 8.493,
+"end": 8.943,
+"line": 4,
+"who": "N"
+},
+{
+"w": "mostly",
+"start": 9.203,
+"end": 9.643,
+"line": 4,
+"who": "N"
+},
+{
+"w": "from",
+"start": 9.643,
+"end": 9.793,
+"line": 4,
+"who": "N"
+},
+{
+"w": "your",
+"start": 9.793,
+"end": 9.903,
+"line": 4,
+"who": "N"
+},
+{
+"w": "liver.",
+"start": 9.903,
+"end": 10.253,
+"line": 4,
+"who": "N"
+},
+{
+"w": "By",
+"start": 10.446,
+"end": 10.606,
+"line": 5,
+"who": "N"
+},
+{
+"w": "about",
+"start": 10.606,
+"end": 10.816,
+"line": 5,
+"who": "N"
+},
+{
+"w": "twenty-",
+"start": 10.816,
+"end": 11.086,
+"line": 5,
+"who": "N"
+},
+{
+"w": "four",
+"start": 11.086,
+"end": 11.316,
+"line": 5,
+"who": "N"
+},
+{
+"w": "hours,",
+"start": 11.316,
+"end": 11.826,
+"line": 5,
+"who": "N"
+},
+{
+"w": "it's",
+"start": 11.946,
+"end": 12.136,
+"line": 5,
+"who": "N"
+},
+{
+"w": "nearly",
+"start": 12.136,
+"end": 12.446,
+"line": 5,
+"who": "N"
+},
+{
+"w": "gone.",
+"start": 12.446,
+"end": 12.866,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Hunger",
+"start": 13.154,
+"end": 13.494,
+"line": 6,
+"who": "N"
+},
+{
+"w": "comes",
+"start": 13.494,
+"end": 13.804,
+"line": 6,
+"who": "N"
+},
+{
+"w": "in",
+"start": 13.804,
+"end": 13.904,
+"line": 6,
+"who": "N"
+},
+{
+"w": "waves,",
+"start": 13.904,
+"end": 14.474,
+"line": 6,
+"who": "N"
+},
+{
+"w": "right",
+"start": 14.724,
+"end": 15.034,
+"line": 6,
+"who": "N"
+},
+{
+"w": "around",
+"start": 15.034,
+"end": 15.314,
+"line": 6,
+"who": "N"
+},
+{
+"w": "your",
+"start": 15.314,
+"end": 15.414,
+"line": 6,
+"who": "N"
+},
+{
+"w": "usual",
+"start": 15.414,
+"end": 15.734,
+"line": 6,
+"who": "N"
+},
+{
+"w": "mealtimes.",
+"start": 15.734,
+"end": 16.474,
+"line": 6,
+"who": "N"
+},
+{
+"w": "So",
+"start": 16.783,
+"end": 16.903,
+"line": 7,
+"who": "P"
+},
+{
+"w": "what",
+"start": 16.903,
+"end": 17.053,
+"line": 7,
+"who": "P"
+},
+{
+"w": "does",
+"start": 17.053,
+"end": 17.183,
+"line": 7,
+"who": "P"
+},
+{
+"w": "my",
+"start": 17.183,
+"end": 17.323,
+"line": 7,
+"who": "P"
+},
+{
+"w": "body",
+"start": 17.323,
+"end": 17.613,
+"line": 7,
+"who": "P"
+},
+{
+"w": "burn",
+"start": 17.613,
+"end": 17.903,
+"line": 7,
+"who": "P"
+},
+{
+"w": "next?",
+"start": 17.903,
+"end": 18.363,
+"line": 7,
+"who": "P"
+},
+{
+"w": "Fat.",
+"start": 18.603,
+"end": 18.933,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 19.053,
+"end": 19.203,
+"line": 8,
+"who": "N"
+},
+{
+"w": "liver",
+"start": 19.203,
+"end": 19.453,
+"line": 8,
+"who": "N"
+},
+{
+"w": "turns",
+"start": 19.453,
+"end": 19.773,
+"line": 8,
+"who": "N"
+},
+{
+"w": "it",
+"start": 19.773,
+"end": 19.843,
+"line": 8,
+"who": "N"
+},
+{
+"w": "into",
+"start": 19.843,
+"end": 19.973,
+"line": 8,
+"who": "N"
+},
+{
+"w": "ketones.",
+"start": 19.973,
+"end": 20.643,
+"line": 8,
+"who": "N"
+},
+{
+"w": "And",
+"start": 20.891,
+"end": 21.061,
+"line": 9,
+"who": "N"
+},
+{
+"w": "some",
+"start": 21.061,
+"end": 21.341,
+"line": 9,
+"who": "N"
+},
+{
+"w": "muscle",
+"start": 21.341,
+"end": 21.711,
+"line": 9,
+"who": "N"
+},
+{
+"w": "gets",
+"start": 21.711,
+"end": 22.051,
+"line": 9,
+"who": "N"
+},
+{
+"w": "broken",
+"start": 22.051,
+"end": 22.411,
+"line": 9,
+"who": "N"
+},
+{
+"w": "down",
+"start": 22.411,
+"end": 22.691,
+"line": 9,
+"who": "N"
+},
+{
+"w": "to",
+"start": 22.691,
+"end": 22.781,
+"line": 9,
+"who": "N"
+},
+{
+"w": "make",
+"start": 22.781,
+"end": 22.961,
+"line": 9,
+"who": "N"
+},
+{
+"w": "sugar.",
+"start": 22.961,
+"end": 23.421,
+"line": 9,
+"who": "N"
+},
+{
+"w": "By",
+"start": 23.648,
+"end": 23.828,
+"line": 10,
+"who": "N"
+},
+{
+"w": "day",
+"start": 23.828,
+"end": 24.058,
+"line": 10,
+"who": "N"
+},
+{
+"w": "three,",
+"start": 24.058,
+"end": 24.488,
+"line": 10,
+"who": "N"
+},
+{
+"w": "ketones",
+"start": 24.698,
+"end": 25.238,
+"line": 10,
+"who": "N"
+},
+{
+"w": "feed",
+"start": 25.238,
+"end": 25.438,
+"line": 10,
+"who": "N"
+},
+{
+"w": "about",
+"start": 25.438,
+"end": 25.628,
+"line": 10,
+"who": "N"
+},
+{
+"w": "a",
+"start": 25.628,
+"end": 25.668,
+"line": 10,
+"who": "N"
+},
+{
+"w": "quarter",
+"start": 25.668,
+"end": 26.038,
+"line": 10,
+"who": "N"
+},
+{
+"w": "of",
+"start": 26.038,
+"end": 26.118,
+"line": 10,
+"who": "N"
+},
+{
+"w": "your",
+"start": 26.118,
+"end": 26.228,
+"line": 10,
+"who": "N"
+},
+{
+"w": "brain.",
+"start": 26.228,
+"end": 26.688,
+"line": 10,
+"who": "N"
+},
+{
+"w": "That",
+"start": 26.974,
+"end": 27.204,
+"line": 11,
+"who": "N"
+},
+{
+"w": "quick",
+"start": 27.204,
+"end": 27.444,
+"line": 11,
+"who": "N"
+},
+{
+"w": "drop",
+"start": 27.444,
+"end": 27.754,
+"line": 11,
+"who": "N"
+},
+{
+"w": "on",
+"start": 27.754,
+"end": 27.864,
+"line": 11,
+"who": "N"
+},
+{
+"w": "the",
+"start": 27.864,
+"end": 27.934,
+"line": 11,
+"who": "N"
+},
+{
+"w": "scale?",
+"start": 27.934,
+"end": 28.364,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Much",
+"start": 28.571,
+"end": 28.841,
+"line": 12,
+"who": "N"
+},
+{
+"w": "of",
+"start": 28.841,
+"end": 28.911,
+"line": 12,
+"who": "N"
+},
+{
+"w": "it",
+"start": 28.911,
+"end": 29.081,
+"line": 12,
+"who": "N"
+},
+{
+"w": "is",
+"start": 29.081,
+"end": 29.251,
+"line": 12,
+"who": "N"
+},
+{
+"w": "just",
+"start": 29.251,
+"end": 29.491,
+"line": 12,
+"who": "N"
+},
+{
+"w": "water.",
+"start": 29.491,
+"end": 29.941,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Long",
+"start": 30.255,
+"end": 30.585,
+"line": 13,
+"who": "N"
+},
+{
+"w": "fasts",
+"start": 30.585,
+"end": 31.065,
+"line": 13,
+"who": "N"
+},
+{
+"w": "aren't",
+"start": 31.065,
+"end": 31.225,
+"line": 13,
+"who": "N"
+},
+{
+"w": "safe",
+"start": 31.225,
+"end": 31.515,
+"line": 13,
+"who": "N"
+},
+{
+"w": "for",
+"start": 31.515,
+"end": 31.685,
+"line": 13,
+"who": "N"
+},
+{
+"w": "everyone,",
+"start": 31.685,
+"end": 32.235,
+"line": 13,
+"who": "N"
+},
+{
+"w": "so",
+"start": 32.505,
+"end": 32.685,
+"line": 13,
+"who": "N"
+},
+{
+"w": "talk",
+"start": 32.685,
+"end": 32.965,
+"line": 13,
+"who": "N"
+},
+{
+"w": "to",
+"start": 32.965,
+"end": 33.085,
+"line": 13,
+"who": "N"
+},
+{
+"w": "a",
+"start": 33.085,
+"end": 33.145,
+"line": 13,
+"who": "N"
+},
+{
+"w": "doctor",
+"start": 33.145,
+"end": 33.525,
+"line": 13,
+"who": "N"
+},
+{
+"w": "first.",
+"start": 33.525,
+"end": 34.015,
+"line": 13,
+"who": "N"
+},
+{
+"w": "So",
+"start": 34.321,
+"end": 34.521,
+"line": 14,
+"who": "N"
+},
+{
+"w": "yes...",
+"start": 34.521,
+"end": 35.011,
+"line": 14,
+"who": "N"
+}
+]
+}

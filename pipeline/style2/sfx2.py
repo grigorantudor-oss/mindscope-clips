@@ -253,3 +253,66 @@ def flick(gain=0.15):            # calendar page flick
     return (hp(noise(n), 3000) * env(n, 0.0005, 0.02) * gain).astype(np.float32)
 
 LIB.update(page=page, shh=shh, inhale=inhale, muffled=muffled, rip=rip, pop2=pop2, crackle=crackle, achoo=achoo, flick=flick)
+
+# ---- kitchen / fasting set ----
+from scipy.signal import lfilter as _lf
+def _lp1(x, f):
+    a = np.exp(-2 * np.pi * f / SR); return _lf([1 - a], [1, -a], x).astype(np.float32)
+def _bp(x, f, q=6.0):
+    w = 2 * np.pi * f / SR; al = np.sin(w) / (2 * q)
+    b = [al, 0, -al]; a = [1 + al, -2 * np.cos(w), 1 - al]; return _lf(b, a, x).astype(np.float32)
+
+def growl(dur=1.1, gain=0.35):   # stomach rumble: low gurgle with a wandering formant
+    n, t = _t(dur)
+    f = 70 + 35 * np.sin(2 * np.pi * 1.7 * t) + 20 * np.sin(2 * np.pi * 4.3 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t)) + _bp(noise(n), 300, 3) * 2.5 * (0.5 + 0.5 * np.sin(2 * np.pi * 6.5 * t + 1))
+    gl = np.zeros(n, np.float32)
+    for k in range(9):
+        i = int((0.1 + 0.85 * rng.random()) * n * 0.9); m = int(0.05 * SR); tt = np.arange(m) / SR
+        gl[i:i + m] += (np.sin(2 * np.pi * (260 + 200 * rng.random()) * tt * (1 + 3 * tt)) * np.exp(-tt * 60))[: n - i]
+    y = _lp1(x + 0.35 * gl, 900) * np.sin(np.pi * t / dur) ** 0.7
+    return (y * gain).astype(np.float32)
+
+def fridge(dur=2.5, gain=0.08):   # fridge hum bed
+    n, t = _t(dur)
+    x = np.sin(2 * np.pi * 60 * t) + 0.5 * np.sin(2 * np.pi * 120 * t) + 0.2 * np.sin(2 * np.pi * 180 * t) + 0.3 * _lp1(noise(n), 300)
+    return (x * np.minimum(1, np.minimum(t / 0.4, (dur - t) / 0.4)) * gain).astype(np.float32)
+
+def fizz(dur=0.9, gain=0.2):     # ketones: soft fizzy sparkle
+    n, t = _t(dur); x = np.zeros(n, np.float32)
+    for k in range(int(dur * 120)):
+        i = int(rng.random() * n); m = int(0.004 * SR); tt = np.arange(m) / SR
+        x[i:i + m] += (np.sin(2 * np.pi * (2500 + 3500 * rng.random()) * tt) * np.exp(-tt * 900))[: n - i] * (0.3 + 0.7 * rng.random())
+    x += hp(noise(n), 4000) * 0.15
+    return (x * np.minimum(1, np.minimum(t / 0.08, (dur - t) / 0.3)) * gain).astype(np.float32)
+
+def ratchet(dur=0.7, gain=0.18):  # clock hands spinning fast
+    n, t = _t(dur); x = np.zeros(n, np.float32); p = 0.0; k = 0
+    while p < dur - 0.02:
+        i = int(p * SR); m = int(0.012 * SR); tt = np.arange(m) / SR
+        x[i:i + m] += (np.sin(2 * np.pi * (2200 if k % 2 else 1700) * tt) * np.exp(-tt * 500))[: n - i]; p += 0.045 - 0.02 * (p / dur); k += 1
+    return (x * np.minimum(1, (dur - t) / 0.1) * gain).astype(np.float32)
+
+def scaledown(gain=0.12):          # digital scale: three falling beeps
+    n, t = _t(0.62); x = np.zeros(n, np.float32)
+    for k, f in enumerate((1568, 1319, 1047)):
+        i = int(k * 0.19 * SR); m = int(0.12 * SR); tt = np.arange(m) / SR
+        x[i:i + m] += (np.sign(np.sin(2 * np.pi * f * tt)) * 0.3 + np.sin(2 * np.pi * f * tt)) * np.minimum(1, (0.12 - tt) / 0.02)
+    return (_lp1(x, 6000) * gain).astype(np.float32)
+
+def splash(gain=0.3):            # water splash out of the scale
+    n, t = _t(0.8)
+    x = _lp1(noise(n), 3500) * np.exp(-t * 6) * np.minimum(1, t / 0.01)
+    for k in range(10):
+        i = int((0.05 + 0.6 * rng.random()) * SR); m = int(0.07 * SR); tt = np.arange(m) / SR
+        x[i:i + m] += (np.sin(2 * np.pi * (700 + 900 * rng.random()) * (1 + 4 * tt) * tt) * np.exp(-tt * 45))[: n - i] * 0.4
+    return (x * gain).astype(np.float32)
+
+def chimeclock(gain=0.2):        # kitchen clock chime: two soft bell tones
+    n, t = _t(1.4)
+    x = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, d in ((880, 2.5), (1320, 3.5), (2210, 6)))
+    x = x + np.roll(x, int(0.35 * SR)) * 0.8 * (t > 0.35)
+    return (x * np.minimum(1, t / 0.003) * gain * 0.4).astype(np.float32)
+
+LIB.update(growl=growl, fridge=fridge, fizz=fizz, ratchet=ratchet, scaledown=scaledown, splash=splash, chimeclock=chimeclock)

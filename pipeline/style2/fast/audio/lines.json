@@ -1,0 +1,103 @@
+{
+ "duration": 35.184,
+ "lines": [
+  {
+   "i": 1,
+   "who": "N",
+   "text": "If you stop eating for three days, your brain switches fuel.",
+   "start": 0.0,
+   "end": 3.183
+  },
+  {
+   "i": 2,
+   "who": "P",
+   "text": "Wait... my brain has a backup fuel?",
+   "start": 3.483,
+   "end": 5.093
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "text": "It does. Here's how it works.",
+   "start": 5.343,
+   "end": 6.843
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Day one, you run on stored sugar, mostly from your liver.",
+   "start": 7.093,
+   "end": 10.296
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "text": "By about twenty-four hours, it's nearly gone.",
+   "start": 10.496,
+   "end": 12.894
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Hunger comes in waves, right around your usual mealtimes.",
+   "start": 13.144,
+   "end": 16.523
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "So what does my body burn next?",
+   "start": 16.773,
+   "end": 18.403
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "Fat. Your liver turns it into ketones.",
+   "start": 18.603,
+   "end": 20.691
+  },
+  {
+   "i": 9,
+   "who": "N",
+   "text": "And some muscle gets broken down to make sugar.",
+   "start": 20.941,
+   "end": 23.448
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "By day three, ketones feed about a quarter of your brain.",
+   "start": 23.698,
+   "end": 26.724
+  },
+  {
+   "i": 11,
+   "who": "N",
+   "text": "That quick drop on the scale?",
+   "start": 27.024,
+   "end": 28.411
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "Much of it is just water.",
+   "start": 28.561,
+   "end": 29.995
+  },
+  {
+   "i": 13,
+   "who": "N",
+   "text": "Long fasts aren't safe for everyone, so talk to a doctor first.",
+   "start": 30.245,
+   "end": 34.061
+  },
+  {
+   "i": 14,
+   "who": "N",
+   "text": "So yes...",
+   "start": 34.311,
+   "end": 35.064
+  }
+ ]
+}

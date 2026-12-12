@@ -159,4 +159,95 @@ window.KIT_ENVS = function (K) {
     const sign = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 0.44), new THREE.MeshStandardMaterial({ map: sg, roughness: 0.8 })); sign.position.set(0.2, 3.75, -2.34); W.add(sign);
     return W;
   };
+  // ---------- sunny kitchen with a day/night window, wall clock and a calendar on the fridge (fasting) ----------
+  K.env.kitchen = function () {
+    const W = new THREE.Group(); S.add(W);
+    const fl = tex(512, 512, (x, w, h) => { for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) { x.fillStyle = (r + c) % 2 ? '#f6ead6' : '#8f73b8'; x.fillRect(c * 64, r * 64, 64, 64); }
+      for (let i = 0; i < 300; i++) { x.fillStyle = `rgba(60,30,80,${0.05 * hash(i * 1.3)})`; x.fillRect(hash(i * 2.7) * w, hash(i * 5.1) * h, 2, 2); } });
+    fl.wrapS = fl.wrapT = THREE.RepeatWrapping; fl.repeat.set(5, 5);
+    const f = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), clay(0xffffff, 0.55, { map: fl })); f.rotation.x = -Math.PI / 2; f.receiveShadow = true; W.add(f);
+    const wallM = clay(0xcdb7ee, 0.92);
+    const back = new THREE.Mesh(new THREE.PlaneGeometry(14, 7), wallM); back.position.set(0, 3.5, -2.9); back.receiveShadow = true; W.add(back);
+    const left = new THREE.Mesh(new THREE.PlaneGeometry(14, 7), clay(0xbfa6e6, 0.92)); left.position.set(-3.4, 3.5, 0); left.rotation.y = Math.PI / 2; left.receiveShadow = true; W.add(left);
+    const right = new THREE.Mesh(new THREE.PlaneGeometry(14, 7), clay(0xbfa6e6, 0.92)); right.position.set(3.6, 3.5, 0); right.rotation.y = -Math.PI / 2; W.add(right);
+    const trim = new THREE.Mesh(new THREE.BoxGeometry(14, 0.12, 0.04), clay(0xfff4e2, 0.6)); trim.position.set(0, 0.06, -2.88); W.add(trim);
+    // counter + cabinets (plum) on the back-left
+    const plum = clay(0x5e467f, 0.6), top = clay(0xd9a46a, 0.5);
+    const base = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.88, 0.62), plum); base.position.set(-1.95, 0.44, -2.58); base.castShadow = true; base.receiveShadow = true; W.add(base);
+    const ct = new THREE.Mesh(new THREE.BoxGeometry(2.7, 0.06, 0.68), top); ct.position.set(-1.95, 0.91, -2.56); ct.castShadow = true; W.add(ct);
+    for (let i = 0; i < 4; i++) { const d = new THREE.Mesh(new THREE.BoxGeometry(0.58, 0.7, 0.02), clay(0x6c5292, 0.6)); d.position.set(-3.0 + i * 0.66, 0.46, -2.26); W.add(d);
+      const kn = new THREE.Mesh(new THREE.SphereGeometry(0.025, 10, 8), clay(0xf2c14e, 0.3, { metalness: 0.4 })); kn.position.set(-2.8 + i * 0.66, 0.72, -2.24); W.add(kn); }
+    const up = new THREE.Mesh(new THREE.BoxGeometry(2.0, 0.7, 0.36), plum); up.position.set(-2.25, 2.1, -2.72); up.castShadow = true; W.add(up);
+    const jarC = [0xff7a59, 0xf2c14e, 0x5fd39a, 0x7fb8ff];
+    for (let i = 0; i < 4; i++) { const j = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.22 + 0.05 * (i % 2), 20), clay(jarC[i], 0.4)); j.position.set(-2.9 + i * 0.28, 1.06, -2.6); j.castShadow = true; W.add(j);
+      const lid = new THREE.Mesh(new THREE.CylinderGeometry(0.095, 0.095, 0.03, 20), clay(0xfff4e2, 0.5)); lid.position.set(-2.9 + i * 0.28, 1.19 + 0.025 * (i % 2), -2.6); W.add(lid); }
+    // butter-yellow fridge with a DAY calendar
+    const fr = new THREE.Group(); fr.position.set(2.35, 0, -2.45); W.add(fr);
+    const body = new THREE.Mesh(new THREE.BoxGeometry(0.86, 1.9, 0.72), clay(0xffdf86, 0.45)); body.position.y = 0.95; body.castShadow = true; body.receiveShadow = true; fr.add(body);
+    const seam = new THREE.Mesh(new THREE.BoxGeometry(0.87, 0.02, 0.02), clay(0xd8b060, 0.5)); seam.position.set(0, 1.3, 0.36); fr.add(seam);
+    [0.95, 1.6].forEach(y => { const hd = cap(0.02, 0.22, clay(0xfff4e2, 0.3)); hd.position.set(-0.33, y, 0.39); fr.add(hd); });
+    K.dayTex = [1, 2, 3].map(dn => tex(256, 320, (x, w, h) => { x.fillStyle = '#fffaf0'; x.fillRect(0, 0, w, h); x.fillStyle = '#ff7a59'; x.fillRect(0, 0, w, 84);
+      x.fillStyle = '#fff'; x.font = '900 60px sans-serif'; x.textAlign = 'center'; x.fillText('DAY', w / 2, 64); x.fillStyle = '#2b2140'; x.font = '900 190px sans-serif'; x.fillText(String(dn), w / 2, 270);
+      x.strokeStyle = '#2b2140'; x.lineWidth = 8; x.strokeRect(4, 4, w - 8, h - 8); }));
+    K.calMat = new THREE.MeshStandardMaterial({ map: K.dayTex[0], roughness: 0.8 });
+    const cal = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.42), K.calMat); cal.position.set(0.08, 1.62, 0.365); cal.rotation.z = 0.04; fr.add(cal);
+    [[0.25, 1.05, 0xff7a59], [-0.1, 0.8, 0x5fd39a], [0.2, 0.6, 0x7fb8ff]].forEach(([a, b, c]) => { const mg = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.02, 16), clay(c, 0.4)); mg.rotation.x = Math.PI / 2; mg.position.set(a, b, 0.37); fr.add(mg); });
+    // window on the back wall: day sky and night sky, cross-faded by the scene
+    const dayT = tex(256, 256, (x, w, h) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#7cc6ff'); g.addColorStop(1, '#d6f0ff'); x.fillStyle = g; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#ffe27a'; x.beginPath(); x.arc(w * 0.72, h * 0.3, 30, 0, 7); x.fill(); x.fillStyle = 'rgba(255,255,255,.95)';
+      [[0.25, 0.55, 34], [0.36, 0.5, 26], [0.15, 0.52, 22], [0.62, 0.72, 24], [0.72, 0.7, 30]].forEach(([a, b, r]) => { x.beginPath(); x.arc(a * w, b * h, r, 0, 7); x.fill(); });
+      x.fillStyle = '#7fcf8a'; x.fillRect(0, h * 0.86, w, h); });
+    const nightT = tex(256, 256, (x, w, h) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#141a44'); g.addColorStop(1, '#3a3a8a'); x.fillStyle = g; x.fillRect(0, 0, w, h);
+      for (let i = 0; i < 50; i++) { x.fillStyle = `rgba(255,255,220,${0.4 + 0.6 * hash(i * 3.7)})`; x.beginPath(); x.arc(hash(i * 1.9) * w, hash(i * 2.9) * h * 0.8, 1 + 1.6 * hash(i * 5.3), 0, 7); x.fill(); }
+      x.fillStyle = '#fff3c4'; x.beginPath(); x.arc(w * 0.3, h * 0.28, 26, 0, 7); x.fill(); x.fillStyle = '#20265a'; x.beginPath(); x.arc(w * 0.3 + 11, h * 0.28 - 7, 23, 0, 7); x.fill();
+      x.fillStyle = '#24305a'; x.fillRect(0, h * 0.86, w, h); });
+    const winD = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 1.15), new THREE.MeshBasicMaterial({ map: dayT })); winD.position.set(0.75, 1.9, -2.885); W.add(winD);
+    K.winNight = new THREE.MeshBasicMaterial({ map: nightT, transparent: true, opacity: 0, depthWrite: false });
+    const winN = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 1.15), K.winNight); winN.position.set(0.75, 1.9, -2.88); W.add(winN);
+    const wf = clay(0xfff4e2, 0.55); [[0, 0.6, 1.42, 0.08], [0, -0.6, 1.42, 0.1], [0.69, 0, 0.08, 1.28], [-0.69, 0, 0.08, 1.28], [0, 0, 0.05, 1.2], [0, 0, 1.3, 0.05]].forEach(([a, b, ww, hh]) => {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(ww, hh, 0.07), wf); m.position.set(0.75 + a, 1.9 + b, -2.86); m.castShadow = true; W.add(m); });
+    const sill = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.05, 0.2), wf); sill.position.set(0.75, 1.28, -2.8); W.add(sill);
+    const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.06, 0.12, 16), clay(0xff7a59, 0.6)); pot.position.set(1.25, 1.37, -2.78); W.add(pot);
+    for (let i = 0; i < 5; i++) { const lf = new THREE.Mesh(new THREE.SphereGeometry(0.06, 10, 8), clay(0x4aa05d, 0.7)); lf.scale.set(0.5, 1.4, 0.3); const a = i / 5 * 6.283; lf.position.set(1.25 + Math.cos(a) * 0.05, 1.5, -2.78 + Math.sin(a) * 0.05); lf.rotation.z = Math.cos(a) * 0.5; W.add(lf); }
+    // wall clock (hands driven by the scene)
+    const clk = new THREE.Group(); clk.position.set(-0.55, 2.45, -2.86); W.add(clk);
+    const face = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.05, 40), clay(0xfffaf0, 0.5)); face.rotation.x = Math.PI / 2; clk.add(face);
+    const rimm = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.035, 12, 40), clay(0xff7a59, 0.45)); rimm.position.z = 0.02; clk.add(rimm);
+    for (let i = 0; i < 12; i++) { const tk = new THREE.Mesh(new THREE.BoxGeometry(0.02, i % 3 ? 0.035 : 0.06, 0.01), clay(0x2b2140, 0.5)); const a = i / 12 * 6.283; tk.position.set(Math.sin(a) * 0.24, Math.cos(a) * 0.24, 0.03); tk.rotation.z = -a; clk.add(tk); }
+    const hand = (L, w2) => { const g = new THREE.Group(); const m = new THREE.Mesh(new THREE.BoxGeometry(w2, L, 0.012), clay(0x2b2140, 0.4)); m.position.y = L / 2 - 0.02; g.add(m); g.position.z = 0.04; clk.add(g); return g; };
+    K.clockH = hand(0.15, 0.03); K.clockM = hand(0.22, 0.02);
+    const pin = new THREE.Mesh(new THREE.SphereGeometry(0.022, 12, 8), clay(0xff7a59, 0.4)); pin.position.z = 0.05; clk.add(pin);
+    // round table with a gingham cloth, chair, plate, fork, glass of water
+    const ging = tex(256, 256, (x, w, h) => { x.fillStyle = '#fff6ec'; x.fillRect(0, 0, w, h); x.fillStyle = 'rgba(255,110,90,.55)';
+      for (let i = 0; i < 8; i++) { x.fillRect(i * 32, 0, 16, h); x.fillRect(0, i * 32, w, 16); } });
+    ging.wrapS = ging.wrapT = THREE.RepeatWrapping; ging.repeat.set(2, 2);
+    const tb = new THREE.Group(); tb.position.set(0, 0, 0.72); W.add(tb); K.table = tb;
+    const ttop = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.05, 48), clay(0xffffff, 0.75, { map: ging })); ttop.position.y = 0.77; ttop.castShadow = true; ttop.receiveShadow = true; tb.add(ttop);
+    const drape = new THREE.Mesh(new THREE.CylinderGeometry(0.63, 0.66, 0.16, 48, 1, true), clay(0xffffff, 0.8, { map: ging, side: THREE.DoubleSide })); drape.position.y = 0.7; tb.add(drape);
+    const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.07, 0.72, 16), clay(0xd9a46a, 0.5)); leg.position.y = 0.36; tb.add(leg);
+    const foot = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.3, 0.04, 32), clay(0xd9a46a, 0.5)); foot.position.y = 0.02; tb.add(foot);
+    const plate = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.12, 0.03, 40), clay(0xffffff, 0.25)); plate.position.set(0, 0.81, -0.28); plate.castShadow = true; tb.add(plate);
+    const prim = new THREE.Mesh(new THREE.TorusGeometry(0.155, 0.012, 8, 40), clay(0x7fb8ff, 0.3)); prim.rotation.x = Math.PI / 2; prim.position.set(0, 0.825, -0.28); tb.add(prim);
+    const fork = cap(0.008, 0.16, clay(0xc8ccd8, 0.25, { metalness: 0.6 })); fork.rotation.x = Math.PI / 2; fork.position.set(0.23, 0.8, -0.28); tb.add(fork);
+    K.glass = new THREE.Group(); K.glass.position.set(-0.27, 0.8, -0.2); tb.add(K.glass);
+    const gl = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.045, 0.16, 24, 1, true), new THREE.MeshStandardMaterial({ color: 0xe8f6ff, roughness: 0.05, transparent: true, opacity: 0.45, side: THREE.DoubleSide }));
+    gl.position.y = 0.08; K.glass.add(gl);
+    const wat = new THREE.Mesh(new THREE.CylinderGeometry(0.044, 0.04, 0.1, 24), new THREE.MeshStandardMaterial({ color: 0x8fd0ff, roughness: 0.1, transparent: true, opacity: 0.7 })); wat.position.y = 0.055; K.glass.add(wat);
+    K.chair = (x, z, ry) => { const c = new THREE.Group(); c.position.set(x, 0, z); c.rotation.y = ry; W.add(c); const wd = clay(0xff9f6a, 0.55);
+      const seat = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.06, 0.44), wd); seat.position.y = 0.47; seat.castShadow = true; c.add(seat);
+      const bk = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.42, 0.05), wd); bk.position.set(0, 0.74, -0.22); bk.castShadow = true; c.add(bk);
+      [[-0.2, -0.19], [0.2, -0.19], [-0.2, 0.19], [0.2, 0.19]].forEach(([a, b]) => { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.02, 0.47, 10), wd); l.position.set(a, 0.235, b); c.add(l); }); return c; };
+    // bathroom scale on the floor (right side)
+    K.scaleG = new THREE.Group(); K.scaleG.position.set(1.75, 0, 0.55); W.add(K.scaleG);
+    const sc = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.06, 0.44), clay(0xffffff, 0.3)); sc.position.y = 0.03; sc.castShadow = true; K.scaleG.add(sc);
+    K.scaleScr = new THREE.MeshStandardMaterial({ color: 0x1b2440, emissive: 0x2a8aff, emissiveIntensity: 0.4, roughness: 0.2 });
+    const scr = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.012, 0.07), K.scaleScr); scr.position.set(0, 0.065, 0.15); K.scaleG.add(scr);
+    // pendant lamp over the table
+    const cord = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, 2.0, 6), clay(0x2b2140, 0.5)); cord.position.set(0, 3.55, 0.72); W.add(cord);
+    const shade = new THREE.Mesh(new THREE.ConeGeometry(0.26, 0.24, 32, 1, true), new THREE.MeshStandardMaterial({ color: 0xf2c14e, roughness: 0.5, side: THREE.DoubleSide, emissive: 0x6a4a10, emissiveIntensity: 0.3 }));
+    shade.position.set(0, 2.45, 0.72); W.add(shade);
+    const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.06, 16, 12), new THREE.MeshBasicMaterial({ color: 0xfff0c0 })); bulb.position.set(0, 2.36, 0.72); W.add(bulb);
+    K.lampL = new THREE.PointLight(0xffb060, 0, 6, 1.4); K.lampL.position.set(0, 2.25, 0.72); S.add(K.lampL);
+    return W;
+  };
 };

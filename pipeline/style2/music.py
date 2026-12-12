@@ -168,3 +168,46 @@ def jazz(dur, bpm=88, seed=11, chords=None):
     from scipy.signal import lfilter
     a = np.exp(-2 * np.pi * 5000 / SR)
     return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
+
+def musicbox(dur, bpm=84, seed=13, chords=None):
+    """Kitchen-clock waltz in 3/4: music-box melody, soft felt-piano chords, pizzicato bass, a quiet tick-tock."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 3 * beat
+    chords = chords or [[48, 52, 55], [45, 48, 52], [41, 45, 48], [43, 47, 50]]  # C Am F G
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0: x = x[-i:]; i = 0
+        if i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def box(f, v):  # music-box tine: bright partials, fast decay, tiny detune shimmer
+        m = int(1.6 * SR); t = np.arange(m) / SR
+        x = (np.sin(2 * np.pi * f * t) + 0.45 * np.sin(2 * np.pi * f * 2.0 * t) * np.exp(-t * 4) + 0.2 * np.sin(2 * np.pi * f * 4.95 * t) * np.exp(-t * 9)
+             + 0.3 * np.sin(2 * np.pi * f * 1.003 * t)) * np.exp(-t * 2.6)
+        return (x * np.minimum(1, t / 0.002) * v).astype(np.float32)
+    def felt(f, d, v):  # soft piano chord tone
+        m = int(d * SR); t = np.arange(m) / SR
+        x = (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 3)) * np.exp(-t * 1.8)
+        return (x * np.minimum(1, t / 0.012) * np.minimum(1, (d - t) / 0.1) * v).astype(np.float32)
+    def pizzb(f, v):
+        m = int(0.5 * SR); t = np.arange(m) / SR
+        x = (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 8)) * np.exp(-t * 7)
+        return (x * np.minimum(1, t / 0.004) * v).astype(np.float32)
+    def tock(f, g):
+        m = int(0.06 * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) * np.exp(-t * 90) + rng.standard_normal(m) * np.exp(-t * 200) * 0.15
+        return (x * g).astype(np.float32)
+    # 4-bar melody fragments (scale degrees over each chord), varied every 8 bars
+    mel = [[67, 72, 76], [69, 72, 76], [65, 69, 72], [67, 71, 74]]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; ch = chords[b % 4]
+        add(int(t0 * SR), pizzb(mtof(ch[0] - 12), 0.34))
+        for q in (1, 2):
+            for k, mn in enumerate(ch): add(int((t0 + q * beat + 0.01 * k) * SR), felt(mtof(mn + 12), beat * 0.9, 0.045))
+        for q in range(3): add(int((t0 + q * beat) * SR), tock(1900 if q == 0 else 1400, 0.03))
+        line = mel[b % 4] if (b // 8) % 2 == 0 else mel[b % 4][::-1]
+        for q, mn in enumerate(line):
+            add(int((t0 + q * beat) * SR), box(mtof(mn + 12), 0.075 if q == 0 else 0.055))
+        if b % 4 == 3: add(int((t0 + 2.5 * beat) * SR), box(mtof(line[-1] + 14), 0.04))
+    from scipy.signal import lfilter
+    a = np.exp(-2 * np.pi * 7000 / SR)
+    return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
