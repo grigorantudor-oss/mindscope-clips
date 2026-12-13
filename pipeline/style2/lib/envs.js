@@ -364,4 +364,5 @@ window.KIT_ENVS = function (K) {
     const back = new THREE.Mesh(new THREE.PlaneGeometry(40, 20), clay(col, 0.9)); back.position.set(0, 13, -6); W.add(back);
     return W;
   };
+  K.env.none = function () { const g = new THREE.Group(); S.add(g); return g; };
 };

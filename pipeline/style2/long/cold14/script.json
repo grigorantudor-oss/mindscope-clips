@@ -1,0 +1,307 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "am_puck": 1.0
+   },
+   "speed": 1.04,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "Imagine this. It's minus thirty outside. Your power goes out. And it won't come back for fourteen days.",
+   "pause": 0.35,
+   "ch": 0
+  },
+  {
+   "who": "N",
+   "text": "Every hour, your house gets colder. What you do in the first hour decides how the next two weeks go.",
+   "pause": 0.35,
+   "ch": 0
+  },
+  {
+   "who": "P",
+   "text": "Okay... I'll just wait it out?",
+   "pause": 0.35,
+   "ch": 0
+  },
+  {
+   "who": "N",
+   "text": "No. Waiting is the worst plan. And the first thing most people try to stay warm can kill them in their sleep. We'll get to that on day four.",
+   "pause": 0.35,
+   "ch": 0
+  },
+  {
+   "who": "N",
+   "text": "So here's exactly what to do, day by day. Milo will show you every step.",
+   "pause": 0.9,
+   "ch": 0
+  },
+  {
+   "who": "N",
+   "text": "Day one. Don't try to heat the whole house. You can't. Pick one room, the smallest one, and shut the door.",
+   "pause": 0.35,
+   "ch": 1
+  },
+  {
+   "who": "N",
+   "text": "Towels under the door. Blankets over the windows. Then do something that looks crazy: set up a tent... inside the room.",
+   "pause": 0.35,
+   "ch": 1
+  },
+  {
+   "who": "P",
+   "text": "A tent. Indoors. Sure.",
+   "pause": 0.35,
+   "ch": 1
+  },
+  {
+   "who": "N",
+   "text": "The smaller the space, the easier it is to keep warm. Your body heats a tent far faster than a whole room.",
+   "pause": 0.9,
+   "ch": 1
+  },
+  {
+   "who": "N",
+   "text": "Day two. The pipes can freeze overnight. So on day one, fill pots, bottles and the bathtub while the water still runs.",
+   "pause": 0.35,
+   "ch": 2
+  },
+  {
+   "who": "N",
+   "text": "That saved water is all you'll have. And here's the strange part: cold dries you out almost as much as heat. So keep drinking.",
+   "pause": 0.9,
+   "ch": 2
+  },
+  {
+   "who": "N",
+   "text": "Day three. You'll be hungry all the time, and that's normal. Keeping your body warm burns a lot of calories.",
+   "pause": 0.35,
+   "ch": 3
+  },
+  {
+   "who": "N",
+   "text": "So eat the high-fat, high-calorie food first. And keep the fridge closed, so the cold food lasts.",
+   "pause": 0.35,
+   "ch": 3
+  },
+  {
+   "who": "P",
+   "text": "Finally. Good news.",
+   "pause": 0.9,
+   "ch": 3
+  },
+  {
+   "who": "N",
+   "text": "Day four. This is the day most people make the deadly mistake.",
+   "pause": 0.35,
+   "ch": 4
+  },
+  {
+   "who": "P",
+   "text": "Just ten minutes of heat. What's the harm?",
+   "pause": 0.35,
+   "ch": 4
+  },
+  {
+   "who": "N",
+   "text": "Carbon monoxide. You can't see it. You can't smell it. And it can kill sleeping people before they even notice they're sick.",
+   "pause": 0.35,
+   "ch": 4
+  },
+  {
+   "who": "N",
+   "text": "Never use a generator, a grill or a camp stove inside, or in the garage, even with the door open.",
+   "pause": 0.35,
+   "ch": 4
+  },
+  {
+   "who": "N",
+   "text": "A generator stays outside, far from windows and doors. And a carbon monoxide alarm with batteries is worth more than any heater.",
+   "pause": 0.35,
+   "ch": 4
+  },
+  {
+   "who": "N",
+   "text": "If you feel dizzy, sick or sleepy near anything that burns, get to fresh air right away. Milo puts the stove away. Good call.",
+   "pause": 0.9,
+   "ch": 4
+  },
+  {
+   "who": "N",
+   "text": "Day five. Sooner or later, you'll have to go outside.",
+   "pause": 0.35,
+   "ch": 5
+  },
+  {
+   "who": "N",
+   "text": "At minus thirty, with even a little wind, bare skin can start to freeze in minutes. Nose, ears and fingers go first.",
+   "pause": 0.35,
+   "ch": 5
+  },
+  {
+   "who": "N",
+   "text": "So: a hat, a scarf over the face, and mittens, not gloves. Mittens are warmer, because the fingers share their heat.",
+   "pause": 0.35,
+   "ch": 5
+  },
+  {
+   "who": "P",
+   "text": "No mittens. Okay... wool socks on my hands.",
+   "pause": 0.35,
+   "ch": 5
+  },
+  {
+   "who": "N",
+   "text": "Honestly? Still better than gloves.",
+   "pause": 0.9,
+   "ch": 5
+  },
+  {
+   "who": "N",
+   "text": "Day six. If you can't stop shivering, that's actually your body fighting back. But it's a warning.",
+   "pause": 0.35,
+   "ch": 6
+  },
+  {
+   "who": "N",
+   "text": "Your core is normally about thirty-seven degrees Celsius. Below thirty-five, that's hypothermia. Between thirty-five and thirty-two, you shiver, your hands get clumsy, and your decisions get worse.",
+   "pause": 0.9,
+   "ch": 6
+  },
+  {
+   "who": "N",
+   "text": "Day seven. Here's the scariest sign of all. The shivering... stops.",
+   "pause": 0.35,
+   "ch": 7
+  },
+  {
+   "who": "P",
+   "text": "Hey, I feel better!",
+   "pause": 0.35,
+   "ch": 7
+  },
+  {
+   "who": "N",
+   "text": "He doesn't. When shivering stops, hypothermia is getting worse, and confusion grows. In severe cases, people even start taking their clothes off.",
+   "pause": 0.35,
+   "ch": 7
+  },
+  {
+   "who": "N",
+   "text": "If that happens to you or anyone with you: dry clothes, more layers, a warm drink without caffeine, huddle close, and get help.",
+   "pause": 0.9,
+   "ch": 7
+  },
+  {
+   "who": "N",
+   "text": "Day eight. A strange rule: don't sweat. Wet clothes steal your heat fast.",
+   "pause": 0.35,
+   "ch": 8
+  },
+  {
+   "who": "N",
+   "text": "If you get too warm while working, take a layer off. Several loose layers beat one thick coat.",
+   "pause": 0.9,
+   "ch": 8
+  },
+  {
+   "who": "N",
+   "text": "Day nine. The coldest hours are at night, and the cold attacks from below.",
+   "pause": 0.35,
+   "ch": 9
+  },
+  {
+   "who": "N",
+   "text": "So sleep on blankets, not just under them. And if you're not alone, huddle together. Body heat is the best heater in the house.",
+   "pause": 0.9,
+   "ch": 9
+  },
+  {
+   "who": "N",
+   "text": "Day ten. The enemy now isn't only the cold. It's boredom, and giving up.",
+   "pause": 0.35,
+   "ch": 10
+  },
+  {
+   "who": "N",
+   "text": "So move. Squats, games, singing. Anything that keeps you moving keeps you warmer.",
+   "pause": 0.9,
+   "ch": 10
+  },
+  {
+   "who": "N",
+   "text": "Day eleven. Candles feel cozy. But an open flame next to blankets and a tent can start a fire.",
+   "pause": 0.35,
+   "ch": 11
+  },
+  {
+   "who": "N",
+   "text": "Use a flashlight or a battery lamp instead. No flame, no fire risk.",
+   "pause": 0.9,
+   "ch": 11
+  },
+  {
+   "who": "N",
+   "text": "Day twelve. When the sun comes out, use it. Move to a room with south-facing windows and let the light in.",
+   "pause": 0.35,
+   "ch": 12
+  },
+  {
+   "who": "N",
+   "text": "Clear plastic taped over the window keeps the warmth in, and still lets the sun through.",
+   "pause": 0.9,
+   "ch": 12
+  },
+  {
+   "who": "N",
+   "text": "Day thirteen. If the inside gets too cold, or someone needs power for medical equipment, the smart move is to leave for a warming center.",
+   "pause": 0.35,
+   "ch": 13
+  },
+  {
+   "who": "P",
+   "text": "So... leaving is allowed?",
+   "pause": 0.35,
+   "ch": 13
+  },
+  {
+   "who": "N",
+   "text": "Leaving isn't losing. It's surviving.",
+   "pause": 0.9,
+   "ch": 13
+  },
+  {
+   "who": "N",
+   "text": "Day fourteen. The power is back. Milo made it with one small room, a tent, blankets under and over him, food, water, and one rule he never broke: nothing that burns, inside.",
+   "pause": 0.35,
+   "ch": 14
+  },
+  {
+   "who": "N",
+   "text": "Here's your checklist. One room. Save water. Eat. Nothing that burns inside. Cover your face, mittens on. If shivering stops, act fast. Don't sweat. And know when to leave.",
+   "pause": 0.35,
+   "ch": 14
+  },
+  {
+   "who": "P",
+   "text": "Next time... can I go somewhere warm?",
+   "pause": 0.35,
+   "ch": 14
+  },
+  {
+   "who": "N",
+   "text": "Next time: what to do if you're trapped underwater. Subscribe, so you know what to do when it counts.",
+   "pause": 0.9,
+   "ch": 14
+  }
+ ]
+}

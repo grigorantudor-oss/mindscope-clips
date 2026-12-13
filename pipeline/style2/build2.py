@@ -17,7 +17,9 @@ def build(D, look=False):
     cue['end'] = T.DUR
     P = f"{KIT}/{S['slug']}"; os.makedirs(f'{P}/assets/fonts', exist_ok=True)
     shutil.copy(f'{BASE}/hyperframes.json', P)
-    open(f'{P}/meta.json', 'w').write(open(f'{BASE}/meta.json').read().replace('SLUG', S['slug']))
+    mt = open(f'{BASE}/meta.json').read().replace('SLUG', S['slug'])
+    if S.get('landscape'): mt = mt.replace('"width": 1080', '"width": 1920').replace('"height": 1920', '"height": 1080')
+    open(f'{P}/meta.json', 'w').write(mt)
     shutil.copy(f'{NM}/gsap/dist/gsap.min.js', f'{P}/assets/gsap.min.js')
     shutil.copy(f'{NM}/three/build/three.min.js', f'{P}/assets/three.min.js')
     shutil.copy('/home/claude/mindscope/assets/Rubik-VF.ttf', f'{P}/assets/fonts/Rubik-VF.ttf')
@@ -29,11 +31,20 @@ def build(D, look=False):
     elif not os.path.exists(f'{P}/assets/mix.wav'):
         os.system(f'ffmpeg -v error -y -f lavfi -i anullsrc=r=48000:cl=stereo -t {T.DUR} {P}/assets/mix.wav')
     html = open(f'{LIB}/template2.html').read()
+    if S.get('landscape'):
+        for x, y in [('width:1080px;height:1920px', 'width:1920px;height:1080px'), ('width="864" height="1536"', 'width="1536" height="864"'),
+                     ('data-width="1080" data-height="1920"', 'data-width="1920" data-height="1080"'), ('(R(i) * 1080)', '(R(i) * 1920)'), ('(R(i + 40) * 1920)', '(R(i + 40) * 1080)'),
+                     ('top:1190px;text-align:center;font-weight:900;font-size:72px', 'top:880px;text-align:center;font-weight:900;font-size:60px'),
+                     ('#you{position:absolute;left:50%;top:1092px', '#you{position:absolute;left:50%;top:800px'), ('#cta{position:absolute;left:0;right:0;top:520px', '#cta{position:absolute;left:0;right:0;top:330px'),
+                     ('.cg{position:absolute;left:70px;right:70px', '.cg{position:absolute;left:260px;right:260px')]:
+            assert x in html, x
+            html = html.replace(x, y)
+        html = html.replace('<script src="assets/warm3d.js"></script>', '<script>window.KIT_SIZE={W:1920,H:1080,GW:1536,GH:864};</script>\n<script src="assets/warm3d.js"></script>')
     rep = {'__TITLE__': S['title'], '__DUR__': str(T.DUR), '__CSS__': S.get('css', ''), '__HTML__': S.get('html', ''),
            '__CTA1__': S.get('cta1', 'FOLLOW'), '__CTA2__': S.get('cta2', 'for more'), '__KEYS__': S['keys'], '__TL__': S.get('tl', '')}
     for a, b in rep.items(): html = html.replace(a, b)
     if S.get('scene'):  # kit mode: clip scene -> extra worlds -> kit, all inline and in this order
-        eng = open(f"{D}/{S['scene']}").read() + '\n' + open(f'{LIB}/envs.js').read() + '\n' + open(f'{LIB}/kit3d.js').read()
+        eng = open(f"{D}/{S['scene']}").read() + '\n' + open(f'{LIB}/mascot.js').read() + '\n' + open(f'{LIB}/envs.js').read() + '\n' + open(f'{LIB}/kit3d.js').read()
     else:
         eng = open(f'{LIB}/warm3d.js').read()
     # inline: the render compiler hoists external scripts, so the engine must sit after the keys script
