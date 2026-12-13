@@ -14,7 +14,6 @@ Tudor uploads the files himself (Windsor free plan = 1 upload/day). Send each mp
 | Throat swells shut | retro diner / boogie 128, neon flicker | Thu 17, 17:00 | sent (clips/2026-12-17_allergy.mp4) |
 | Fall through ice | frozen lake / frost pad + glass bells 72, frost bursts | Thu 17, 22:00 | sent (clips/2026-12-17_ice.mp4) |
 | Next: cataract, hold breath, eat too much, crack neck, heart stops | each a new world | Fri 18 - Sun 20 | todo |
-| (old line) throat swells shut, icy water, cataract, hold breath, eat too much, crack neck, heart stops | each a new world | Wed 16 - Sun 20 | todo |
 
 Lessons:
 - The vertical frame is only 0.56x as wide as it is tall: a head needs ~3 m camera distance at fov 30. Check with snapshots first.
