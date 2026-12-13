@@ -1,0 +1,39 @@
+{
+ "format": "oddcolor",
+ "theme": "ocean",
+ "seed": 2897,
+ "title": [
+  [
+   [
+    "CAN YOU BEAT",
+    false
+   ]
+  ],
+  [
+   [
+    "ALL ",
+    false
+   ],
+   [
+    "6 LEVELS",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "One square in each grid is a different shade. Can you beat all six levels?",
+  "levels": [
+   "Level one. Easy warm-up.",
+   "Level two. Keep your eyes moving.",
+   "Level three. It's getting tricky.",
+   "Level four. Check the edges too.",
+   "Level five. Sharp eyes only.",
+   "Level six. The final boss!"
+  ],
+  "outro": "Did you beat all six? Tell me which level stopped you!"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "format": "breath",
+ "layout": "line",
+ "theme": "forest",
+ "seed": 2172,
+ "title": [
+  [
+   [
+    "HOLD YOUR BREATH:",
+    false
+   ]
+  ],
+  [
+   [
+    "ROOKIE OR ",
+    false
+   ],
+   [
+    "LEGEND",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "labels": [
+  "ROOKIE",
+  "STRONG",
+  "ELITE",
+  "LEGEND"
+ ],
+ "top_label": "FILL YOUR LUNGS",
+ "lines": {
+  "intro": "Rookie or legend? Let's find out with a single breath.",
+  "deep": "Fill your lungs, nice and slow...",
+  "countdown": [
+   "Here we go. Three.",
+   "Two...",
+   "One..."
+  ],
+  "hold": "Hold it right there.",
+  "stages": [
+   "Rookie level unlocked. Keep it calm.",
+   "Strong! Your focus is paying off.",
+   "Elite! A little longer, only if you feel comfortable.",
+   "Legend! Top of the bar. Now breathe out and relax."
+  ]
+ }
+}

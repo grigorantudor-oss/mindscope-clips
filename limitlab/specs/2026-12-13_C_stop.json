@@ -1,0 +1,30 @@
+{
+ "format": "stop",
+ "theme": "lab",
+ "seed": 9495,
+ "target": 9.99,
+ "title": [
+  [
+   [
+    "BET YOU CAN'T",
+    false
+   ]
+  ],
+  [
+   [
+    "STOP AT ",
+    false
+   ],
+   [
+    "9.99",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "I bet you can't stop the clock at exactly nine point nine nine.",
+  "ready": "Get your thumb on the screen.",
+  "go": "Clock's running!",
+  "outro": "Did you land on nine point nine nine, or slip past it? Comment your time!"
+ }
+}
