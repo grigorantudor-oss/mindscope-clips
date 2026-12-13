@@ -1,0 +1,96 @@
+{
+ "duration": 32.495,
+ "lines": [
+  {
+   "i": 1,
+   "who": "N",
+   "text": "One bite, and your throat can start to swell shut.",
+   "start": 0.0,
+   "end": 2.553
+  },
+  {
+   "i": 2,
+   "who": "P",
+   "text": "Wait... from food?",
+   "start": 2.853,
+   "end": 3.843
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "text": "If you're badly allergic, yes. And it can start within minutes.",
+   "start": 4.093,
+   "end": 7.533
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Your immune system mistakes the food for an attack.",
+   "start": 7.833,
+   "end": 10.639
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "text": "It floods your body with histamine.",
+   "start": 10.839,
+   "end": 12.599
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Blood vessels leak, and your lips, tongue and throat swell.",
+   "start": 12.799,
+   "end": 15.694
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "text": "Your blood pressure can drop fast.",
+   "start": 15.944,
+   "end": 17.772
+  },
+  {
+   "i": 8,
+   "who": "P",
+   "text": "So what do I do?",
+   "start": 18.072,
+   "end": 19.021
+  },
+  {
+   "i": 9,
+   "who": "N",
+   "text": "If there's an auto-injector, use it right away, in the outer thigh.",
+   "start": 19.221,
+   "end": 22.86
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "That's epinephrine. It can work within minutes.",
+   "start": 23.06,
+   "end": 25.644
+  },
+  {
+   "i": 11,
+   "who": "N",
+   "text": "Then call emergency services, even if you feel better.",
+   "start": 25.894,
+   "end": 29.21
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "A second wave can hit hours later.",
+   "start": 29.41,
+   "end": 31.247
+  },
+  {
+   "i": 13,
+   "who": "N",
+   "text": "So remember...",
+   "start": 31.547,
+   "end": 32.375
+  }
+ ]
+}

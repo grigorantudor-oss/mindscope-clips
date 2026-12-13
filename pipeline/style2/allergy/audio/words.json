@@ -1,0 +1,784 @@
+{
+"duration": 32.495,
+"lines": [
+{
+"i": 1,
+"who": "N",
+"text": "One bite, and your throat can start to swell shut.",
+"start": 0.0,
+"end": 2.553
+},
+{
+"i": 2,
+"who": "P",
+"text": "Wait... from food?",
+"start": 2.853,
+"end": 3.843
+},
+{
+"i": 3,
+"who": "N",
+"text": "If you're badly allergic, yes. And it can start within minutes.",
+"start": 4.093,
+"end": 7.533
+},
+{
+"i": 4,
+"who": "N",
+"text": "Your immune system mistakes the food for an attack.",
+"start": 7.833,
+"end": 10.639
+},
+{
+"i": 5,
+"who": "N",
+"text": "It floods your body with histamine.",
+"start": 10.839,
+"end": 12.599
+},
+{
+"i": 6,
+"who": "N",
+"text": "Blood vessels leak, and your lips, tongue and throat swell.",
+"start": 12.799,
+"end": 15.694
+},
+{
+"i": 7,
+"who": "N",
+"text": "Your blood pressure can drop fast.",
+"start": 15.944,
+"end": 17.772
+},
+{
+"i": 8,
+"who": "P",
+"text": "So what do I do?",
+"start": 18.072,
+"end": 19.021
+},
+{
+"i": 9,
+"who": "N",
+"text": "If there's an auto-injector, use it right away, in the outer thigh.",
+"start": 19.221,
+"end": 22.86
+},
+{
+"i": 10,
+"who": "N",
+"text": "That's epinephrine. It can work within minutes.",
+"start": 23.06,
+"end": 25.644
+},
+{
+"i": 11,
+"who": "N",
+"text": "Then call emergency services, even if you feel better.",
+"start": 25.894,
+"end": 29.21
+},
+{
+"i": 12,
+"who": "N",
+"text": "A second wave can hit hours later.",
+"start": 29.41,
+"end": 31.247
+},
+{
+"i": 13,
+"who": "N",
+"text": "So remember...",
+"start": 31.547,
+"end": 32.375
+}
+],
+"words": [
+{
+"w": "One",
+"start": 0.0,
+"end": 0.26,
+"line": 1,
+"who": "N"
+},
+{
+"w": "bite,",
+"start": 0.26,
+"end": 0.57,
+"line": 1,
+"who": "N"
+},
+{
+"w": "and",
+"start": 0.68,
+"end": 0.82,
+"line": 1,
+"who": "N"
+},
+{
+"w": "your",
+"start": 0.82,
+"end": 0.93,
+"line": 1,
+"who": "N"
+},
+{
+"w": "throat",
+"start": 0.93,
+"end": 1.33,
+"line": 1,
+"who": "N"
+},
+{
+"w": "can",
+"start": 1.33,
+"end": 1.49,
+"line": 1,
+"who": "N"
+},
+{
+"w": "start",
+"start": 1.49,
+"end": 1.76,
+"line": 1,
+"who": "N"
+},
+{
+"w": "to",
+"start": 1.76,
+"end": 1.83,
+"line": 1,
+"who": "N"
+},
+{
+"w": "swell",
+"start": 1.83,
+"end": 2.09,
+"line": 1,
+"who": "N"
+},
+{
+"w": "shut.",
+"start": 2.09,
+"end": 2.51,
+"line": 1,
+"who": "N"
+},
+{
+"w": "Wait...",
+"start": 2.863,
+"end": 3.133,
+"line": 2,
+"who": "P"
+},
+{
+"w": "from",
+"start": 3.133,
+"end": 3.323,
+"line": 2,
+"who": "P"
+},
+{
+"w": "food?",
+"start": 3.323,
+"end": 3.763,
+"line": 2,
+"who": "P"
+},
+{
+"w": "If",
+"start": 4.043,
+"end": 4.223,
+"line": 3,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 4.223,
+"end": 4.373,
+"line": 3,
+"who": "N"
+},
+{
+"w": "badly",
+"start": 4.373,
+"end": 4.803,
+"line": 3,
+"who": "N"
+},
+{
+"w": "allergic,",
+"start": 4.803,
+"end": 5.413,
+"line": 3,
+"who": "N"
+},
+{
+"w": "yes.",
+"start": 5.413,
+"end": 5.873,
+"line": 3,
+"who": "N"
+},
+{
+"w": "And",
+"start": 6.153,
+"end": 6.303,
+"line": 3,
+"who": "N"
+},
+{
+"w": "it",
+"start": 6.303,
+"end": 6.373,
+"line": 3,
+"who": "N"
+},
+{
+"w": "can",
+"start": 6.373,
+"end": 6.513,
+"line": 3,
+"who": "N"
+},
+{
+"w": "start",
+"start": 6.513,
+"end": 6.783,
+"line": 3,
+"who": "N"
+},
+{
+"w": "within",
+"start": 6.783,
+"end": 7.013,
+"line": 3,
+"who": "N"
+},
+{
+"w": "minutes.",
+"start": 7.013,
+"end": 7.493,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 7.783,
+"end": 8.013,
+"line": 4,
+"who": "N"
+},
+{
+"w": "immune",
+"start": 8.013,
+"end": 8.343,
+"line": 4,
+"who": "N"
+},
+{
+"w": "system",
+"start": 8.343,
+"end": 8.823,
+"line": 4,
+"who": "N"
+},
+{
+"w": "mistakes",
+"start": 9.023,
+"end": 9.433,
+"line": 4,
+"who": "N"
+},
+{
+"w": "the",
+"start": 9.433,
+"end": 9.513,
+"line": 4,
+"who": "N"
+},
+{
+"w": "food",
+"start": 9.513,
+"end": 9.863,
+"line": 4,
+"who": "N"
+},
+{
+"w": "for",
+"start": 9.863,
+"end": 10.053,
+"line": 4,
+"who": "N"
+},
+{
+"w": "an",
+"start": 10.053,
+"end": 10.123,
+"line": 4,
+"who": "N"
+},
+{
+"w": "attack.",
+"start": 10.123,
+"end": 10.613,
+"line": 4,
+"who": "N"
+},
+{
+"w": "It",
+"start": 10.789,
+"end": 10.949,
+"line": 5,
+"who": "N"
+},
+{
+"w": "floods",
+"start": 10.949,
+"end": 11.299,
+"line": 5,
+"who": "N"
+},
+{
+"w": "your",
+"start": 11.299,
+"end": 11.399,
+"line": 5,
+"who": "N"
+},
+{
+"w": "body",
+"start": 11.399,
+"end": 11.809,
+"line": 5,
+"who": "N"
+},
+{
+"w": "with",
+"start": 11.809,
+"end": 11.969,
+"line": 5,
+"who": "N"
+},
+{
+"w": "histamine.",
+"start": 11.969,
+"end": 12.559,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Blood",
+"start": 12.749,
+"end": 13.019,
+"line": 6,
+"who": "N"
+},
+{
+"w": "vessels",
+"start": 13.019,
+"end": 13.389,
+"line": 6,
+"who": "N"
+},
+{
+"w": "leak,",
+"start": 13.389,
+"end": 13.689,
+"line": 6,
+"who": "N"
+},
+{
+"w": "and",
+"start": 13.689,
+"end": 14.029,
+"line": 6,
+"who": "N"
+},
+{
+"w": "your",
+"start": 14.029,
+"end": 14.129,
+"line": 6,
+"who": "N"
+},
+{
+"w": "lips,",
+"start": 14.129,
+"end": 14.489,
+"line": 6,
+"who": "N"
+},
+{
+"w": "tongue",
+"start": 14.489,
+"end": 14.829,
+"line": 6,
+"who": "N"
+},
+{
+"w": "and",
+"start": 14.829,
+"end": 14.959,
+"line": 6,
+"who": "N"
+},
+{
+"w": "throat",
+"start": 14.959,
+"end": 15.259,
+"line": 6,
+"who": "N"
+},
+{
+"w": "swell.",
+"start": 15.259,
+"end": 15.649,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 15.894,
+"end": 16.104,
+"line": 7,
+"who": "N"
+},
+{
+"w": "blood",
+"start": 16.104,
+"end": 16.374,
+"line": 7,
+"who": "N"
+},
+{
+"w": "pressure",
+"start": 16.374,
+"end": 16.784,
+"line": 7,
+"who": "N"
+},
+{
+"w": "can",
+"start": 16.784,
+"end": 16.944,
+"line": 7,
+"who": "N"
+},
+{
+"w": "drop",
+"start": 16.944,
+"end": 17.204,
+"line": 7,
+"who": "N"
+},
+{
+"w": "fast.",
+"start": 17.204,
+"end": 17.724,
+"line": 7,
+"who": "N"
+},
+{
+"w": "So",
+"start": 18.082,
+"end": 18.232,
+"line": 8,
+"who": "P"
+},
+{
+"w": "what",
+"start": 18.232,
+"end": 18.352,
+"line": 8,
+"who": "P"
+},
+{
+"w": "do",
+"start": 18.352,
+"end": 18.472,
+"line": 8,
+"who": "P"
+},
+{
+"w": "I",
+"start": 18.472,
+"end": 18.582,
+"line": 8,
+"who": "P"
+},
+{
+"w": "do?",
+"start": 18.582,
+"end": 18.912,
+"line": 8,
+"who": "P"
+},
+{
+"w": "If",
+"start": 19.171,
+"end": 19.361,
+"line": 9,
+"who": "N"
+},
+{
+"w": "there's",
+"start": 19.361,
+"end": 19.611,
+"line": 9,
+"who": "N"
+},
+{
+"w": "an",
+"start": 19.611,
+"end": 19.681,
+"line": 9,
+"who": "N"
+},
+{
+"w": "auto-",
+"start": 19.681,
+"end": 20.031,
+"line": 9,
+"who": "N"
+},
+{
+"w": "injector,",
+"start": 20.031,
+"end": 20.621,
+"line": 9,
+"who": "N"
+},
+{
+"w": "use",
+"start": 20.941,
+"end": 21.151,
+"line": 9,
+"who": "N"
+},
+{
+"w": "it",
+"start": 21.151,
+"end": 21.271,
+"line": 9,
+"who": "N"
+},
+{
+"w": "right",
+"start": 21.271,
+"end": 21.481,
+"line": 9,
+"who": "N"
+},
+{
+"w": "away,",
+"start": 21.481,
+"end": 21.951,
+"line": 9,
+"who": "N"
+},
+{
+"w": "in",
+"start": 21.951,
+"end": 22.051,
+"line": 9,
+"who": "N"
+},
+{
+"w": "the",
+"start": 22.051,
+"end": 22.191,
+"line": 9,
+"who": "N"
+},
+{
+"w": "outer",
+"start": 22.191,
+"end": 22.411,
+"line": 9,
+"who": "N"
+},
+{
+"w": "thigh.",
+"start": 22.411,
+"end": 22.811,
+"line": 9,
+"who": "N"
+},
+{
+"w": "That's",
+"start": 23.01,
+"end": 23.31,
+"line": 10,
+"who": "N"
+},
+{
+"w": "epinephrine.",
+"start": 23.31,
+"end": 24.13,
+"line": 10,
+"who": "N"
+},
+{
+"w": "It",
+"start": 24.38,
+"end": 24.49,
+"line": 10,
+"who": "N"
+},
+{
+"w": "can",
+"start": 24.49,
+"end": 24.62,
+"line": 10,
+"who": "N"
+},
+{
+"w": "work",
+"start": 24.62,
+"end": 24.89,
+"line": 10,
+"who": "N"
+},
+{
+"w": "within",
+"start": 24.89,
+"end": 25.11,
+"line": 10,
+"who": "N"
+},
+{
+"w": "minutes.",
+"start": 25.11,
+"end": 25.6,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Then",
+"start": 25.844,
+"end": 26.074,
+"line": 11,
+"who": "N"
+},
+{
+"w": "call",
+"start": 26.074,
+"end": 26.394,
+"line": 11,
+"who": "N"
+},
+{
+"w": "emergency",
+"start": 26.394,
+"end": 27.064,
+"line": 11,
+"who": "N"
+},
+{
+"w": "services,",
+"start": 27.064,
+"end": 27.784,
+"line": 11,
+"who": "N"
+},
+{
+"w": "even",
+"start": 28.024,
+"end": 28.314,
+"line": 11,
+"who": "N"
+},
+{
+"w": "if",
+"start": 28.314,
+"end": 28.424,
+"line": 11,
+"who": "N"
+},
+{
+"w": "you",
+"start": 28.424,
+"end": 28.544,
+"line": 11,
+"who": "N"
+},
+{
+"w": "feel",
+"start": 28.544,
+"end": 28.794,
+"line": 11,
+"who": "N"
+},
+{
+"w": "better.",
+"start": 28.794,
+"end": 29.184,
+"line": 11,
+"who": "N"
+},
+{
+"w": "A",
+"start": 29.42,
+"end": 29.46,
+"line": 12,
+"who": "N"
+},
+{
+"w": "second",
+"start": 29.46,
+"end": 29.84,
+"line": 12,
+"who": "N"
+},
+{
+"w": "wave",
+"start": 29.84,
+"end": 30.19,
+"line": 12,
+"who": "N"
+},
+{
+"w": "can",
+"start": 30.19,
+"end": 30.34,
+"line": 12,
+"who": "N"
+},
+{
+"w": "hit",
+"start": 30.34,
+"end": 30.49,
+"line": 12,
+"who": "N"
+},
+{
+"w": "hours",
+"start": 30.49,
+"end": 30.84,
+"line": 12,
+"who": "N"
+},
+{
+"w": "later.",
+"start": 30.84,
+"end": 31.22,
+"line": 12,
+"who": "N"
+},
+{
+"w": "So",
+"start": 31.557,
+"end": 31.757,
+"line": 13,
+"who": "N"
+},
+{
+"w": "remember...",
+"start": 31.757,
+"end": 32.287,
+"line": 13,
+"who": "N"
+}
+]
+}

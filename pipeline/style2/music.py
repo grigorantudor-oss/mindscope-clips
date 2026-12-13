@@ -250,3 +250,45 @@ def frost(dur, bpm=72, seed=17, chords=None):
     from scipy.signal import lfilter
     a = np.exp(-2 * np.pi * 9000 / SR)
     return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
+
+def boogie(dur, bpm=128, seed=21, chords=None):
+    """Diner rock'n'roll shuffle: walking boogie bass, piano stabs on the offbeats, brushed backbeat, swing 8ths."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 4 * beat
+    roots = chords or [45, 45, 50, 45, 52, 50, 45, 52]  # A A D A E D A E (12-bar-ish, 8 bars)
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0: x = x[-i:]; i = 0
+        if i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def bass(f, d, v):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2 * f * t)) * np.exp(-t * 5) * np.minimum(1, t / 0.005)
+        return (x * v).astype(np.float32)
+    def stab(fs, v):
+        m = int(0.22 * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for f in fs: x += (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * 2 * f * t) + 0.15 * np.sin(2 * np.pi * 3 * f * t)) * np.exp(-t * 14)
+        return (x * np.minimum(1, t / 0.003) * v).astype(np.float32)
+    def snare(v):
+        m = int(0.18 * SR); t = np.arange(m) / SR
+        return ((rng.standard_normal(m) * 0.7 + np.sin(2 * np.pi * 190 * t) * 0.4) * np.exp(-t * 22) * v).astype(np.float32)
+    def kickd(v):
+        m = int(0.2 * SR); t = np.arange(m) / SR
+        return (np.sin(2 * np.pi * (50 + 60 * np.exp(-t * 35)) * t) * np.exp(-t * 16) * v).astype(np.float32)
+    def hat(v):
+        m = int(0.05 * SR); t = np.arange(m) / SR
+        return (rng.standard_normal(m) * np.exp(-t * 90) * v).astype(np.float32)
+    walk = [0, 4, 7, 9, 10, 9, 7, 4]
+    sw = beat * 2 / 3
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r = roots[b % len(roots)]
+        for q in range(4):
+            for e, off in enumerate((0, sw)):
+                add(int((t0 + q * beat + off) * SR), bass(mtof(r - 12 + walk[q * 2 + e]), beat * 0.5, 0.2))
+                add(int((t0 + q * beat + off) * SR), hat(0.05 if e else 0.03))
+            add(int((t0 + q * beat) * SR), kickd(0.3 if q in (0, 2) else 0.0))
+            if q in (1, 3): add(int((t0 + q * beat) * SR), snare(0.16))
+            add(int((t0 + q * beat + sw) * SR), stab([mtof(r + 12), mtof(r + 16), mtof(r + 19), mtof(r + 22)], 0.035))
+    from scipy.signal import lfilter
+    a = np.exp(-2 * np.pi * 8000 / SR)
+    return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]

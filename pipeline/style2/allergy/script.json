@@ -1,0 +1,84 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "am_puck": 1.0
+   },
+   "speed": 1.04,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "One bite, and your throat can start to swell shut.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait... from food?",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "If you're badly allergic, yes. And it can start within minutes.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Your immune system mistakes the food for an attack.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "It floods your body with histamine.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Blood vessels leak, and your lips, tongue and throat swell.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Your blood pressure can drop fast.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "So what do I do?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "If there's an auto-injector, use it right away, in the outer thigh.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "That's epinephrine. It can work within minutes.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Then call emergency services, even if you feel better.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "A second wave can hit hours later.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "So remember...",
+   "pause": 0.12
+  }
+ ]
+}

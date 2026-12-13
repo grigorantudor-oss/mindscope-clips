@@ -353,3 +353,38 @@ def kick(gain=0.25):               # water kick splash
     return (x * gain).astype(np.float32)
 
 LIB.update(gasp=gasp, pant=pant, wind=wind, icecrack=icecrack, scrape=scrape, kick=kick)
+
+# ---- diner / allergy set ----
+def crunch(gain=0.3):            # cookie bite
+    n, t = _t(0.3); x = np.zeros(n, np.float32)
+    for k in range(18):
+        i = int(rng.random() * 0.2 * SR); m = int(0.01 * SR); tt = np.arange(m) / SR
+        x[i:i + m] += (rng.standard_normal(m) * np.exp(-tt * 400))[: n - i]
+    return (_bp(x, 2500, 1.2) * 2 * gain).astype(np.float32)
+
+def wheeze(dur=1.2, gain=0.18):   # tight airway whistle on the inhale
+    n, t = _t(dur); f = 900 + 250 * np.sin(np.pi * t / dur)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.4 + _bp(noise(n), 1100, 8) * 2
+    return (x * np.sin(np.pi * t / dur) ** 1.5 * gain).astype(np.float32)
+
+def injector(gain=0.3):          # auto-injector: loud click + short hiss
+    n, t = _t(0.6)
+    x = np.zeros(n, np.float32); m = int(0.02 * SR); tt = np.arange(m) / SR
+    x[:m] += np.sin(2 * np.pi * 2800 * tt) * np.exp(-tt * 300) + rng.standard_normal(m) * np.exp(-tt * 250) * 0.6
+    x += hp(noise(n), 3000) * np.exp(-np.maximum(0, t - 0.05) * 6) * (t > 0.04) * 0.25
+    return (x * gain).astype(np.float32)
+
+def phone(gain=0.18):            # dialing beeps + ring
+    n, t = _t(1.6); x = np.zeros(n, np.float32)
+    for k, f in enumerate((1209, 1336, 1209)):
+        i = int(k * 0.14 * SR); m = int(0.09 * SR); tt = np.arange(m) / SR; x[i:i + m] += np.sin(2 * np.pi * f * tt) + np.sin(2 * np.pi * 770 * tt)
+    i = int(0.6 * SR); tt = np.arange(n - i) / SR
+    x[i:] += (np.sin(2 * np.pi * 440 * tt) + np.sin(2 * np.pi * 480 * tt)) * 0.5 * (tt < 0.9) * np.minimum(1, tt / 0.02)
+    return (x * gain * 0.5).astype(np.float32)
+
+def neon(dur=0.5, gain=0.12):    # neon buzz flicker
+    n, t = _t(dur); g = (np.sin(2 * np.pi * 9 * t) > -0.3).astype(np.float32)
+    x = (np.sign(np.sin(2 * np.pi * 120 * t)) * 0.5 + np.sin(2 * np.pi * 240 * t)) * g
+    return (_lp1(x, 3000) * np.minimum(1, (dur - t) / 0.05) * gain).astype(np.float32)
+
+LIB.update(crunch=crunch, wheeze=wheeze, injector=injector, phone=phone, neon=neon)

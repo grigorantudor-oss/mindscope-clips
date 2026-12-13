@@ -51,7 +51,8 @@ function init() {
     night: { hemi: [0x8fa8ff, 0x2a2040, 0.9], key: [0xbfd0ff, 1.6], rim: [0xff9fd0, 1.6] },
     clinic: { hemi: [0xf0fff8, 0x6a8a8a, 1.3], key: [0xffffff, 2.4], rim: [0xffd0b0, 1.0] },
     kitchen: { hemi: [0xfff2e6, 0x7a5a8a, 1.2], key: [0xfff0d8, 2.6], rim: [0xc8b0ff, 1.2] },
-    winter: { hemi: [0xeaf4ff, 0x7f97b8, 1.35], key: [0xfff2e2, 2.1], rim: [0x9fd0ff, 1.3] } };
+    winter: { hemi: [0xeaf4ff, 0x7f97b8, 1.35], key: [0xfff2e2, 2.1], rim: [0x9fd0ff, 1.3] },
+    diner: { hemi: [0xfff0e6, 0x5a3a5a, 1.05], key: [0xfff0dc, 2.2], rim: [0xff7ab8, 1.6] } };
   const MD = MOODS[CFG.mood || 'room'];
   const hemi = new THREE.HemisphereLight(MD.hemi[0], MD.hemi[1], MD.hemi[2]); S.add(hemi);
   const key = new THREE.DirectionalLight(MD.key[0], MD.key[1]); key.position.set(-5, 10, 6); key.castShadow = true;
