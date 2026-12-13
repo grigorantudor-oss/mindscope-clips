@@ -250,4 +250,49 @@ window.KIT_ENVS = function (K) {
     K.lampL = new THREE.PointLight(0xffb060, 0, 6, 1.4); K.lampL.position.set(0, 2.25, 0.72); S.add(K.lampL);
     return W;
   };
+  // ---------- frozen lake in winter: ice sheet with a hole, cracks, footprints, snowy shore, pines, falling snow ----------
+  K.env.lake = function () {
+    const W = new THREE.Group(); S.add(W);
+    const skyT = tex(64, 512, (x, w, h) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#6f8fb8'); g.addColorStop(0.55, '#b9cde6'); g.addColorStop(1, '#e9f1fa'); x.fillStyle = g; x.fillRect(0, 0, w, h); });
+    const skyM = new THREE.Mesh(new THREE.SphereGeometry(60, 32, 16), new THREE.MeshBasicMaterial({ map: skyT, side: THREE.BackSide, fog: false })); W.add(skyM);
+    // distant hills
+    for (let i = 0; i < 7; i++) { const a = -1.2 + i * 0.45, r = 34; const h = new THREE.Mesh(new THREE.SphereGeometry(7 + 3 * hash(i * 2.3), 20, 12), clay(0x8ea6c6, 0.95)); h.scale.set(1.6, 0.6, 1); h.position.set(Math.sin(a) * r, -1, -Math.cos(a) * r); W.add(h);
+      const cap2 = new THREE.Mesh(new THREE.SphereGeometry(7 + 3 * hash(i * 2.3), 20, 12, 0, 6.283, 0, 0.55), clay(0xf4f8ff, 0.9)); cap2.scale.copy(h.scale); cap2.position.copy(h.position); W.add(cap2); }
+    // snowy ground outside the lake
+    const sg = new THREE.Mesh(new THREE.RingGeometry(9, 60, 64), clay(0xf6f9ff, 0.95)); sg.rotation.x = -Math.PI / 2; sg.position.y = 0.06; sg.receiveShadow = true; W.add(sg);
+    for (let i = 0; i < 26; i++) { const a = hash(i * 4.1) * 6.283, r = 9.2 + 1.5 * hash(i * 2.2); const b = new THREE.Mesh(new THREE.SphereGeometry(0.8 + 0.8 * hash(i * 3.3), 16, 10), clay(0xf2f6ff, 0.95)); b.scale.y = 0.35; b.position.set(Math.cos(a) * r, 0.05, Math.sin(a) * r); W.add(b); }
+    // pines
+    const pine = (x, z, s) => { const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(s); W.add(g);
+      const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.16, 0.8, 8), clay(0x6b4a33, 0.8)); tr.position.y = 0.4; g.add(tr);
+      for (let k = 0; k < 4; k++) { const c = new THREE.Mesh(new THREE.ConeGeometry(1.1 - k * 0.22, 1.1, 10), clay(0x2f6b55, 0.8)); c.position.y = 1.1 + k * 0.62; c.castShadow = true; g.add(c);
+        const sn = new THREE.Mesh(new THREE.ConeGeometry((1.1 - k * 0.22) * 0.72, 0.45, 10), clay(0xffffff, 0.9)); sn.position.y = 1.1 + k * 0.62 + 0.36; g.add(sn); } };
+    for (let i = 0; i < 22; i++) { const a = -2.4 + i * 0.23 + 0.1 * hash(i), r = 11 + 4 * hash(i * 1.7); pine(Math.sin(a) * r, -Math.cos(a) * r, 1.1 + 0.8 * hash(i * 3.1)); }
+    // the ice with a hole at the origin (radius 0.72)
+    const sh = new THREE.Shape(); sh.absarc(0, 0, 9.2, 0, Math.PI * 2, false);
+    const hole = new THREE.Path(); for (let i = 0; i <= 40; i++) { const a = i / 40 * 6.283, r = 0.72 + 0.07 * Math.sin(a * 5) + 0.04 * Math.sin(a * 9 + 1); i ? hole.lineTo(Math.cos(a) * r, Math.sin(a) * r) : hole.moveTo(Math.cos(a) * r, Math.sin(a) * r); } sh.holes.push(hole);
+    K.iceM = new THREE.MeshStandardMaterial({ color: 0xcfe8fb, roughness: 0.18, metalness: 0.05, transparent: true, opacity: 1, emissive: 0x2a5a8a, emissiveIntensity: 0.08 });
+    const ice = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.14, bevelEnabled: false, curveSegments: 48 }), K.iceM); ice.rotation.x = -Math.PI / 2; ice.position.y = -0.14; ice.receiveShadow = true; W.add(ice);
+    const crk = tex(1024, 1024, (x, w, h) => { x.strokeStyle = 'rgba(255,255,255,.95)'; x.lineCap = 'round';
+      for (let i = 0; i < 16; i++) { let a = hash(i * 1.7) * 6.283, r = 95, px = w / 2 + Math.cos(a) * r, py = h / 2 + Math.sin(a) * r; x.lineWidth = 5; x.beginPath(); x.moveTo(px, py);
+        for (let k = 0; k < 7; k++) { a += (hash(i * 9 + k) - 0.5) * 0.7; r += 30 + 30 * hash(i * 3 + k); px = w / 2 + Math.cos(a) * r; py = h / 2 + Math.sin(a) * r; x.lineTo(px, py); x.lineWidth = Math.max(1.5, 5 - k * 0.6); }
+        x.stroke(); }
+      x.fillStyle = 'rgba(255,255,255,.55)'; for (let i = 0; i < 40; i++) { const a = hash(i * 5.1) * 6.283, r = 92 + 10 * hash(i); x.beginPath(); x.arc(w / 2 + Math.cos(a) * r, h / 2 + Math.sin(a) * r, 6 + 8 * hash(i * 2), 0, 7); x.fill(); } });
+    K.crackM = new THREE.MeshBasicMaterial({ map: crk, transparent: true, depthWrite: false, opacity: 1 });
+    const cr = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), K.crackM); cr.rotation.x = -Math.PI / 2; cr.position.y = 0.004; W.add(cr);
+    // footprints in a light dusting of snow, leading to the hole from +z ("the way you came")
+    const fpM = new THREE.MeshBasicMaterial({ color: 0x9cb8d6, transparent: true, opacity: 0.7, depthWrite: false });
+    for (let i = 0; i < 9; i++) { const f = new THREE.Mesh(new THREE.CircleGeometry(0.07, 14), fpM); f.scale.set(0.8, 1.6, 1); f.rotation.x = -Math.PI / 2; f.position.set(i % 2 ? 0.12 : -0.12, 0.006, 1.1 + i * 0.42); W.add(f); }
+    const dust = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 4.2), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.35, depthWrite: false })); dust.rotation.x = -Math.PI / 2; dust.position.set(0, 0.003, 2.8); W.add(dust);
+    // water in the hole + the underwater volume (seen in cross-section mode)
+    K.holeW = new THREE.MeshStandardMaterial({ color: 0x1d5a7c, roughness: 0.08, metalness: 0.1, transparent: true, opacity: 0.92, emissive: 0x0a2a44, emissiveIntensity: 0.4 });
+    const hw = new THREE.Mesh(new THREE.CircleGeometry(0.8, 40), K.holeW); hw.rotation.x = -Math.PI / 2; hw.position.y = -0.05; W.add(hw);
+    K.deepM = new THREE.MeshStandardMaterial({ color: 0x2a7fb0, roughness: 0.3, transparent: true, opacity: 0, depthWrite: false, emissive: 0x0a3a5a, emissiveIntensity: 0.3, side: THREE.DoubleSide });
+    const deep = new THREE.Mesh(new THREE.BoxGeometry(5, 2.6, 5), K.deepM); deep.position.y = -1.45; W.add(deep); K.deep = deep;
+    // falling snow (driven by the scene)
+    const N = 500, sp = new Float32Array(N * 3); for (let i = 0; i < N; i++) { sp[i * 3] = (hash(i * 1.1) - 0.5) * 14; sp[i * 3 + 1] = hash(i * 2.3) * 7; sp[i * 3 + 2] = (hash(i * 3.7) - 0.5) * 14 + 1; }
+    const sgeo = new THREE.BufferGeometry(); sgeo.setAttribute('position', new THREE.Float32BufferAttribute(sp.slice(), 3));
+    const snowP = new THREE.Points(sgeo, new THREE.PointsMaterial({ size: 0.05, map: K.dotTex, color: 0xffffff, transparent: true, opacity: 0.9, depthWrite: false })); W.add(snowP);
+    K.snowAt = t => { const a = sgeo.attributes.position.array; for (let i = 0; i < N; i++) { a[i * 3] = sp[i * 3] + 0.25 * Math.sin(t * 0.7 + i); a[i * 3 + 1] = 7 - ((7 - sp[i * 3 + 1] + t * (0.45 + 0.3 * hash(i * 5.5))) % 7); } sgeo.attributes.position.needsUpdate = true; };
+    return W;
+  };
 };

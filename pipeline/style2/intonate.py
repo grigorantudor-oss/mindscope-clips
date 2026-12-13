@@ -19,7 +19,7 @@ for L in W['lines']:
     if m.any():  # replace the falling end with a rising question contour
         idx = np.where(m)[0]; base = np.median(f0[idx[: max(3, len(idx) // 4)]]) * 2 ** (0.8 / 12)
         r = np.clip((t - w0) / max(0.05, w1 - w0), 0, 1)
-        jit = f0[idx] / np.convolve(f0[idx], np.ones(9) / 9, mode='same').clip(1)
+        kk = min(9, len(idx)); jit = f0[idx] / np.convolve(f0[idx], np.ones(kk) / kk, mode="same").clip(1)
         f0n[idx] = base * 2 ** (ST * r[idx] ** 1.3 / 12) * np.clip(jit, 0.97, 1.03)
     y = pw.synthesize(f0n, sp, ap, fs, frame_period=5.0)[:len(seg)]
     y = np.pad(y, (0, len(seg) - len(y)))

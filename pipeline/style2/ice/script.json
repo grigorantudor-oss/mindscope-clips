@@ -1,0 +1,89 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "am_puck": 1.0
+   },
+   "speed": 1.04,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "Fall through the ice, and the cold isn't what gets you first.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait... then what does?",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Your own breathing.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Icy water makes you gasp, hard, the second it hits your skin.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Then you breathe way too fast, for about a minute.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "If your head goes under, that gasp can pull in water.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "So I should swim for it?",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Not yet. Keep your head up and slow your breathing first.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Water pulls heat from you about twenty-five times faster than air.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "In roughly ten minutes, your arms and legs stop working well.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "So turn back the way you came, arms on the ice, and kick.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Slide out flat, then roll away. Don't stand up.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Passing out from the cold usually takes much longer.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Which is why...",
+   "pause": 0.12
+  }
+ ]
+}

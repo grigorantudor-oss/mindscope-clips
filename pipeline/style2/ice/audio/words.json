@@ -1,0 +1,987 @@
+{
+"duration": 37.726,
+"lines": [
+{
+"i": 1,
+"who": "N",
+"text": "Fall through the ice, and the cold isn't what gets you first.",
+"start": 0.0,
+"end": 3.122
+},
+{
+"i": 2,
+"who": "P",
+"text": "Wait... then what does?",
+"start": 3.422,
+"end": 4.481
+},
+{
+"i": 3,
+"who": "N",
+"text": "Your own breathing.",
+"start": 4.731,
+"end": 5.705
+},
+{
+"i": 4,
+"who": "N",
+"text": "Icy water makes you gasp, hard, the second it hits your skin.",
+"start": 6.005,
+"end": 9.643
+},
+{
+"i": 5,
+"who": "N",
+"text": "Then you breathe way too fast, for about a minute.",
+"start": 9.843,
+"end": 12.374
+},
+{
+"i": 6,
+"who": "N",
+"text": "If your head goes under, that gasp can pull in water.",
+"start": 12.574,
+"end": 15.163
+},
+{
+"i": 7,
+"who": "P",
+"text": "So I should swim for it?",
+"start": 15.463,
+"end": 16.568
+},
+{
+"i": 8,
+"who": "N",
+"text": "Not yet. Keep your head up and slow your breathing first.",
+"start": 16.768,
+"end": 19.561
+},
+{
+"i": 9,
+"who": "N",
+"text": "Water pulls heat from you about twenty-five times faster than air.",
+"start": 19.811,
+"end": 23.433
+},
+{
+"i": 10,
+"who": "N",
+"text": "In roughly ten minutes, your arms and legs stop working well.",
+"start": 23.633,
+"end": 26.851
+},
+{
+"i": 11,
+"who": "N",
+"text": "So turn back the way you came, arms on the ice, and kick.",
+"start": 27.151,
+"end": 30.283
+},
+{
+"i": 12,
+"who": "N",
+"text": "Slide out flat, then roll away. Don't stand up.",
+"start": 30.483,
+"end": 33.295
+},
+{
+"i": 13,
+"who": "N",
+"text": "Passing out from the cold usually takes much longer.",
+"start": 33.595,
+"end": 36.56
+},
+{
+"i": 14,
+"who": "N",
+"text": "Which is why...",
+"start": 36.76,
+"end": 37.606
+}
+],
+"words": [
+{
+"w": "Fall",
+"start": 0.0,
+"end": 0.25,
+"line": 1,
+"who": "N"
+},
+{
+"w": "through",
+"start": 0.25,
+"end": 0.46,
+"line": 1,
+"who": "N"
+},
+{
+"w": "the",
+"start": 0.46,
+"end": 0.59,
+"line": 1,
+"who": "N"
+},
+{
+"w": "ice,",
+"start": 0.59,
+"end": 1.0,
+"line": 1,
+"who": "N"
+},
+{
+"w": "and",
+"start": 1.21,
+"end": 1.36,
+"line": 1,
+"who": "N"
+},
+{
+"w": "the",
+"start": 1.36,
+"end": 1.42,
+"line": 1,
+"who": "N"
+},
+{
+"w": "cold",
+"start": 1.42,
+"end": 1.86,
+"line": 1,
+"who": "N"
+},
+{
+"w": "isn't",
+"start": 1.86,
+"end": 2.1,
+"line": 1,
+"who": "N"
+},
+{
+"w": "what",
+"start": 2.1,
+"end": 2.24,
+"line": 1,
+"who": "N"
+},
+{
+"w": "gets",
+"start": 2.24,
+"end": 2.52,
+"line": 1,
+"who": "N"
+},
+{
+"w": "you",
+"start": 2.52,
+"end": 2.6,
+"line": 1,
+"who": "N"
+},
+{
+"w": "first.",
+"start": 2.6,
+"end": 3.07,
+"line": 1,
+"who": "N"
+},
+{
+"w": "Wait...",
+"start": 3.432,
+"end": 3.682,
+"line": 2,
+"who": "P"
+},
+{
+"w": "then",
+"start": 3.682,
+"end": 3.852,
+"line": 2,
+"who": "P"
+},
+{
+"w": "what",
+"start": 3.852,
+"end": 4.012,
+"line": 2,
+"who": "P"
+},
+{
+"w": "does?",
+"start": 4.012,
+"end": 4.442,
+"line": 2,
+"who": "P"
+},
+{
+"w": "Your",
+"start": 4.731,
+"end": 4.901,
+"line": 3,
+"who": "N"
+},
+{
+"w": "own",
+"start": 4.901,
+"end": 5.161,
+"line": 3,
+"who": "N"
+},
+{
+"w": "breathing.",
+"start": 5.161,
+"end": 5.631,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Icy",
+"start": 6.005,
+"end": 6.325,
+"line": 4,
+"who": "N"
+},
+{
+"w": "water",
+"start": 6.325,
+"end": 6.645,
+"line": 4,
+"who": "N"
+},
+{
+"w": "makes",
+"start": 6.645,
+"end": 6.925,
+"line": 4,
+"who": "N"
+},
+{
+"w": "you",
+"start": 6.925,
+"end": 7.005,
+"line": 4,
+"who": "N"
+},
+{
+"w": "gasp,",
+"start": 7.005,
+"end": 7.495,
+"line": 4,
+"who": "N"
+},
+{
+"w": "hard,",
+"start": 7.685,
+"end": 8.125,
+"line": 4,
+"who": "N"
+},
+{
+"w": "the",
+"start": 8.125,
+"end": 8.425,
+"line": 4,
+"who": "N"
+},
+{
+"w": "second",
+"start": 8.425,
+"end": 8.805,
+"line": 4,
+"who": "N"
+},
+{
+"w": "it",
+"start": 8.805,
+"end": 8.895,
+"line": 4,
+"who": "N"
+},
+{
+"w": "hits",
+"start": 8.895,
+"end": 9.105,
+"line": 4,
+"who": "N"
+},
+{
+"w": "your",
+"start": 9.105,
+"end": 9.195,
+"line": 4,
+"who": "N"
+},
+{
+"w": "skin.",
+"start": 9.195,
+"end": 9.615,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Then",
+"start": 9.793,
+"end": 10.033,
+"line": 5,
+"who": "N"
+},
+{
+"w": "you",
+"start": 10.033,
+"end": 10.153,
+"line": 5,
+"who": "N"
+},
+{
+"w": "breathe",
+"start": 10.153,
+"end": 10.473,
+"line": 5,
+"who": "N"
+},
+{
+"w": "way",
+"start": 10.473,
+"end": 10.713,
+"line": 5,
+"who": "N"
+},
+{
+"w": "too",
+"start": 10.713,
+"end": 10.923,
+"line": 5,
+"who": "N"
+},
+{
+"w": "fast,",
+"start": 10.923,
+"end": 11.463,
+"line": 5,
+"who": "N"
+},
+{
+"w": "for",
+"start": 11.573,
+"end": 11.743,
+"line": 5,
+"who": "N"
+},
+{
+"w": "about",
+"start": 11.743,
+"end": 11.943,
+"line": 5,
+"who": "N"
+},
+{
+"w": "a",
+"start": 11.943,
+"end": 11.973,
+"line": 5,
+"who": "N"
+},
+{
+"w": "minute.",
+"start": 11.973,
+"end": 12.323,
+"line": 5,
+"who": "N"
+},
+{
+"w": "If",
+"start": 12.524,
+"end": 12.674,
+"line": 6,
+"who": "N"
+},
+{
+"w": "your",
+"start": 12.674,
+"end": 12.774,
+"line": 6,
+"who": "N"
+},
+{
+"w": "head",
+"start": 12.774,
+"end": 12.974,
+"line": 6,
+"who": "N"
+},
+{
+"w": "goes",
+"start": 12.974,
+"end": 13.234,
+"line": 6,
+"who": "N"
+},
+{
+"w": "under,",
+"start": 13.234,
+"end": 13.564,
+"line": 6,
+"who": "N"
+},
+{
+"w": "that",
+"start": 13.764,
+"end": 13.944,
+"line": 6,
+"who": "N"
+},
+{
+"w": "gasp",
+"start": 13.944,
+"end": 14.284,
+"line": 6,
+"who": "N"
+},
+{
+"w": "can",
+"start": 14.284,
+"end": 14.444,
+"line": 6,
+"who": "N"
+},
+{
+"w": "pull",
+"start": 14.444,
+"end": 14.654,
+"line": 6,
+"who": "N"
+},
+{
+"w": "in",
+"start": 14.654,
+"end": 14.714,
+"line": 6,
+"who": "N"
+},
+{
+"w": "water.",
+"start": 14.714,
+"end": 15.134,
+"line": 6,
+"who": "N"
+},
+{
+"w": "So",
+"start": 15.463,
+"end": 15.543,
+"line": 7,
+"who": "P"
+},
+{
+"w": "I",
+"start": 15.543,
+"end": 15.613,
+"line": 7,
+"who": "P"
+},
+{
+"w": "should",
+"start": 15.613,
+"end": 15.783,
+"line": 7,
+"who": "P"
+},
+{
+"w": "swim",
+"start": 15.783,
+"end": 16.103,
+"line": 7,
+"who": "P"
+},
+{
+"w": "for",
+"start": 16.103,
+"end": 16.303,
+"line": 7,
+"who": "P"
+},
+{
+"w": "it?",
+"start": 16.303,
+"end": 16.503,
+"line": 7,
+"who": "P"
+},
+{
+"w": "Not",
+"start": 16.778,
+"end": 17.068,
+"line": 8,
+"who": "N"
+},
+{
+"w": "yet.",
+"start": 17.068,
+"end": 17.408,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Keep",
+"start": 17.598,
+"end": 17.818,
+"line": 8,
+"who": "N"
+},
+{
+"w": "your",
+"start": 17.818,
+"end": 17.908,
+"line": 8,
+"who": "N"
+},
+{
+"w": "head",
+"start": 17.908,
+"end": 18.068,
+"line": 8,
+"who": "N"
+},
+{
+"w": "up",
+"start": 18.068,
+"end": 18.218,
+"line": 8,
+"who": "N"
+},
+{
+"w": "and",
+"start": 18.218,
+"end": 18.328,
+"line": 8,
+"who": "N"
+},
+{
+"w": "slow",
+"start": 18.328,
+"end": 18.558,
+"line": 8,
+"who": "N"
+},
+{
+"w": "your",
+"start": 18.558,
+"end": 18.708,
+"line": 8,
+"who": "N"
+},
+{
+"w": "breathing",
+"start": 18.708,
+"end": 19.058,
+"line": 8,
+"who": "N"
+},
+{
+"w": "first.",
+"start": 19.058,
+"end": 19.518,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Water",
+"start": 19.821,
+"end": 20.141,
+"line": 9,
+"who": "N"
+},
+{
+"w": "pulls",
+"start": 20.141,
+"end": 20.511,
+"line": 9,
+"who": "N"
+},
+{
+"w": "heat",
+"start": 20.511,
+"end": 20.761,
+"line": 9,
+"who": "N"
+},
+{
+"w": "from",
+"start": 20.761,
+"end": 20.921,
+"line": 9,
+"who": "N"
+},
+{
+"w": "you",
+"start": 20.921,
+"end": 21.131,
+"line": 9,
+"who": "N"
+},
+{
+"w": "about",
+"start": 21.391,
+"end": 21.631,
+"line": 9,
+"who": "N"
+},
+{
+"w": "twenty-",
+"start": 21.631,
+"end": 21.901,
+"line": 9,
+"who": "N"
+},
+{
+"w": "five",
+"start": 21.901,
+"end": 22.201,
+"line": 9,
+"who": "N"
+},
+{
+"w": "times",
+"start": 22.201,
+"end": 22.591,
+"line": 9,
+"who": "N"
+},
+{
+"w": "faster",
+"start": 22.591,
+"end": 22.961,
+"line": 9,
+"who": "N"
+},
+{
+"w": "than",
+"start": 22.961,
+"end": 23.111,
+"line": 9,
+"who": "N"
+},
+{
+"w": "air.",
+"start": 23.111,
+"end": 23.401,
+"line": 9,
+"who": "N"
+},
+{
+"w": "In",
+"start": 23.583,
+"end": 23.743,
+"line": 10,
+"who": "N"
+},
+{
+"w": "roughly",
+"start": 23.743,
+"end": 24.103,
+"line": 10,
+"who": "N"
+},
+{
+"w": "ten",
+"start": 24.103,
+"end": 24.333,
+"line": 10,
+"who": "N"
+},
+{
+"w": "minutes,",
+"start": 24.333,
+"end": 24.753,
+"line": 10,
+"who": "N"
+},
+{
+"w": "your",
+"start": 24.953,
+"end": 25.113,
+"line": 10,
+"who": "N"
+},
+{
+"w": "arms",
+"start": 25.113,
+"end": 25.473,
+"line": 10,
+"who": "N"
+},
+{
+"w": "and",
+"start": 25.473,
+"end": 25.563,
+"line": 10,
+"who": "N"
+},
+{
+"w": "legs",
+"start": 25.563,
+"end": 25.903,
+"line": 10,
+"who": "N"
+},
+{
+"w": "stop",
+"start": 25.903,
+"end": 26.223,
+"line": 10,
+"who": "N"
+},
+{
+"w": "working",
+"start": 26.223,
+"end": 26.553,
+"line": 10,
+"who": "N"
+},
+{
+"w": "well.",
+"start": 26.553,
+"end": 26.813,
+"line": 10,
+"who": "N"
+},
+{
+"w": "So",
+"start": 27.161,
+"end": 27.301,
+"line": 11,
+"who": "N"
+},
+{
+"w": "turn",
+"start": 27.301,
+"end": 27.561,
+"line": 11,
+"who": "N"
+},
+{
+"w": "back",
+"start": 27.561,
+"end": 27.811,
+"line": 11,
+"who": "N"
+},
+{
+"w": "the",
+"start": 27.811,
+"end": 27.891,
+"line": 11,
+"who": "N"
+},
+{
+"w": "way",
+"start": 27.891,
+"end": 27.991,
+"line": 11,
+"who": "N"
+},
+{
+"w": "you",
+"start": 27.991,
+"end": 28.121,
+"line": 11,
+"who": "N"
+},
+{
+"w": "came,",
+"start": 28.121,
+"end": 28.541,
+"line": 11,
+"who": "N"
+},
+{
+"w": "arms",
+"start": 28.851,
+"end": 29.171,
+"line": 11,
+"who": "N"
+},
+{
+"w": "on",
+"start": 29.171,
+"end": 29.271,
+"line": 11,
+"who": "N"
+},
+{
+"w": "the",
+"start": 29.271,
+"end": 29.401,
+"line": 11,
+"who": "N"
+},
+{
+"w": "ice,",
+"start": 29.401,
+"end": 29.721,
+"line": 11,
+"who": "N"
+},
+{
+"w": "and",
+"start": 29.721,
+"end": 29.881,
+"line": 11,
+"who": "N"
+},
+{
+"w": "kick.",
+"start": 29.881,
+"end": 30.261,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Slide",
+"start": 30.493,
+"end": 30.813,
+"line": 12,
+"who": "N"
+},
+{
+"w": "out",
+"start": 30.813,
+"end": 30.953,
+"line": 12,
+"who": "N"
+},
+{
+"w": "flat,",
+"start": 30.953,
+"end": 31.313,
+"line": 12,
+"who": "N"
+},
+{
+"w": "then",
+"start": 31.313,
+"end": 31.503,
+"line": 12,
+"who": "N"
+},
+{
+"w": "roll",
+"start": 31.503,
+"end": 31.733,
+"line": 12,
+"who": "N"
+},
+{
+"w": "away.",
+"start": 31.733,
+"end": 32.143,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Don't",
+"start": 32.423,
+"end": 32.653,
+"line": 12,
+"who": "N"
+},
+{
+"w": "stand",
+"start": 32.653,
+"end": 33.013,
+"line": 12,
+"who": "N"
+},
+{
+"w": "up.",
+"start": 33.013,
+"end": 33.243,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Passing",
+"start": 33.545,
+"end": 33.995,
+"line": 13,
+"who": "N"
+},
+{
+"w": "out",
+"start": 33.995,
+"end": 34.155,
+"line": 13,
+"who": "N"
+},
+{
+"w": "from",
+"start": 34.155,
+"end": 34.325,
+"line": 13,
+"who": "N"
+},
+{
+"w": "the",
+"start": 34.325,
+"end": 34.395,
+"line": 13,
+"who": "N"
+},
+{
+"w": "cold",
+"start": 34.395,
+"end": 34.855,
+"line": 13,
+"who": "N"
+},
+{
+"w": "usually",
+"start": 35.105,
+"end": 35.505,
+"line": 13,
+"who": "N"
+},
+{
+"w": "takes",
+"start": 35.505,
+"end": 35.815,
+"line": 13,
+"who": "N"
+},
+{
+"w": "much",
+"start": 35.815,
+"end": 36.055,
+"line": 13,
+"who": "N"
+},
+{
+"w": "longer.",
+"start": 36.055,
+"end": 36.535,
+"line": 13,
+"who": "N"
+},
+{
+"w": "Which",
+"start": 36.76,
+"end": 36.98,
+"line": 14,
+"who": "N"
+},
+{
+"w": "is",
+"start": 36.98,
+"end": 37.12,
+"line": 14,
+"who": "N"
+},
+{
+"w": "why...",
+"start": 37.12,
+"end": 37.53,
+"line": 14,
+"who": "N"
+}
+]
+}

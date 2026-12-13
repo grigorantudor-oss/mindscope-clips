@@ -316,3 +316,40 @@ def chimeclock(gain=0.2):        # kitchen clock chime: two soft bell tones
     return (x * np.minimum(1, t / 0.003) * gain * 0.4).astype(np.float32)
 
 LIB.update(growl=growl, fridge=fridge, fizz=fizz, ratchet=ratchet, scaledown=scaledown, splash=splash, chimeclock=chimeclock)
+
+# ---- winter / ice set ----
+def gasp(dur=0.55, gain=0.35):     # sharp involuntary inhale
+    n, t = _t(dur); env = np.minimum(1, t / 0.05) * np.exp(-np.maximum(0, t - 0.12) * 7)
+    x = _bp(noise(n), 1400, 1.5) * 1.6 + _bp(noise(n), 3200, 2) * 0.8
+    return (x * env * gain).astype(np.float32)
+
+def pant(dur=2.4, rate=3.2, gain=0.22):  # fast shallow breaths
+    n, t = _t(dur); ph = (t * rate) % 1.0
+    env = np.where(ph < 0.45, np.sin(np.pi * ph / 0.45), 0.6 * np.sin(np.pi * np.clip((ph - 0.45) / 0.55, 0, 1)))
+    x = np.where(ph < 0.45, _bp(noise(n), 1600, 1.8), _bp(noise(n), 900, 1.5))
+    return (x * env * np.minimum(1, np.minimum(t / 0.1, (dur - t) / 0.2)) * gain).astype(np.float32)
+
+def wind(dur=3.0, gain=0.12):
+    n, t = _t(dur); g = 0.6 + 0.4 * np.sin(2 * np.pi * 0.31 * t + 1) * np.sin(2 * np.pi * 0.13 * t)
+    x = _bp(noise(n), 500 + 250 * np.sin(t)[0], 1.2) + 0.4 * _lp1(noise(n), 250)
+    return (x * g * np.minimum(1, np.minimum(t / 0.6, (dur - t) / 0.6)) * gain).astype(np.float32)
+
+def icecrack(gain=0.35):           # ice cracking: bright ping + crackle + low boom
+    n, t = _t(1.0)
+    x = np.sin(2 * np.pi * 2400 * t * (1 - 0.35 * t)) * np.exp(-t * 9) * 0.5 + np.sin(2 * np.pi * 70 * t) * np.exp(-t * 6) * 0.8
+    for k in range(25):
+        i = int(rng.random() * 0.45 * SR); m = int(0.006 * SR); tt = np.arange(m) / SR
+        x[i:i + m] += (np.sin(2 * np.pi * (1500 + 3000 * rng.random()) * tt) * np.exp(-tt * 700))[: n - i]
+    return (x * gain).astype(np.float32)
+
+def scrape(dur=0.8, gain=0.2):     # body sliding on ice
+    n, t = _t(dur)
+    x = _bp(noise(n), 2200, 3) * (0.6 + 0.4 * np.sin(2 * np.pi * 7 * t)) + _lp1(noise(n), 500) * 0.5
+    return (x * np.sin(np.pi * t / dur) * gain).astype(np.float32)
+
+def kick(gain=0.25):               # water kick splash
+    n, t = _t(0.35)
+    x = _lp1(noise(n), 2500) * np.exp(-t * 14) + np.sin(2 * np.pi * 180 * t * (1 - t)) * np.exp(-t * 20) * 0.5
+    return (x * gain).astype(np.float32)
+
+LIB.update(gasp=gasp, pant=pant, wind=wind, icecrack=icecrack, scrape=scrape, kick=kick)

@@ -211,3 +211,42 @@ def musicbox(dur, bpm=84, seed=13, chords=None):
     from scipy.signal import lfilter
     a = np.exp(-2 * np.pi * 7000 / SR)
     return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
+
+def frost(dur, bpm=72, seed=17, chords=None):
+    """Winter tension: airy pad, glassy bell arpeggios, soft low pulse (heartbeat-like), sleigh-bell shimmer on bar starts."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 3, np.float32); beat = 60 / bpm; bar = 4 * beat
+    chords = chords or [[50, 53, 57], [46, 50, 53], [41, 45, 48], [48, 52, 55]]  # Dm Bb F C
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0: x = x[-i:]; i = 0
+        if i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def pad(fs, d, v):
+        m = int(d * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for f in fs:
+            for dt in (-0.004, 0, 0.005): x += np.sin(2 * np.pi * f * (1 + dt) * t + rng.random() * 6) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.25 * t))
+        return (x * np.minimum(1, np.minimum(t / 0.8, (d - t) / 0.8)) * v).astype(np.float32)
+    def glass(f, v):
+        m = int(1.8 * SR); t = np.arange(m) / SR
+        x = (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 5) + 0.25 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 11)) * np.exp(-t * 2.2)
+        return (x * np.minimum(1, t / 0.002) * v).astype(np.float32)
+    def pulse(v):
+        m = int(0.25 * SR); t = np.arange(m) / SR
+        return (np.sin(2 * np.pi * (55 + 30 * np.exp(-t * 30)) * t) * np.exp(-t * 14) * v).astype(np.float32)
+    def bells(v):
+        m = int(0.5 * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for k in range(6): x += np.sin(2 * np.pi * (5200 + 900 * k) * t + k) * np.exp(-t * (20 + 4 * k)) * (rng.random() * 0.5 + 0.5)
+        return (x * v * 0.2).astype(np.float32)
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; ch = chords[b % 4]
+        add(int(t0 * SR), pad([mtof(m) for m in ch], bar + 0.9, 0.03))
+        add(int(t0 * SR), bells(0.35))
+        for q in range(4):
+            add(int((t0 + q * beat) * SR), pulse(0.22 if q in (0, 2) else 0.0))
+            add(int((t0 + q * beat + beat * 0.33) * SR), pulse(0.11 if q in (0, 2) else 0.0))
+        arp = [ch[0] + 24, ch[1] + 24, ch[2] + 24, ch[1] + 24 + 12]
+        for q in range(8): add(int((t0 + q * beat / 2) * SR), glass(mtof(arp[q % 4]), 0.045 if q % 2 == 0 else 0.03))
+    from scipy.signal import lfilter
+    a = np.exp(-2 * np.pi * 9000 / SR)
+    return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
