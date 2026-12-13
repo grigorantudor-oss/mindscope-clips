@@ -356,4 +356,12 @@ window.KIT_ENVS = function (K) {
     K.lampL = new THREE.PointLight(0xffc89a, 3.0, 6, 1.4); K.lampL.position.set(0, 2.1, 0.7); S.add(K.lampL);
     return W;
   };
+  // ---------- plain photo studio: curved backdrop (colour from SCENE_CFG.studio) ----------
+  K.env.studio = function () {
+    const W = new THREE.Group(); S.add(W); const col = (window.SCENE_CFG || {}).studio || 0x7fd6c8;
+    const f = new THREE.Mesh(new THREE.PlaneGeometry(40, 20), clay(col, 0.9)); f.rotation.x = -Math.PI / 2; f.position.z = 4; f.receiveShadow = true; W.add(f);
+    const cyc = new THREE.Mesh(new THREE.CylinderGeometry(3, 3, 40, 32, 1, true, Math.PI, Math.PI / 2), clay(col, 0.9, { side: THREE.BackSide })); cyc.rotation.z = Math.PI / 2; cyc.position.set(0, 3, -3); W.add(cyc);
+    const back = new THREE.Mesh(new THREE.PlaneGeometry(40, 20), clay(col, 0.9)); back.position.set(0, 13, -6); W.add(back);
+    return W;
+  };
 };

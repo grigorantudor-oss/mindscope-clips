@@ -2,7 +2,7 @@
 // Needs (all inline, in this order): window.W3 = { keys }, window.SCENE_CFG, window.SCENE_BUILD(K), window.KIT_ENVS(K) [optional], then this file.
 (function () {
 function init() {
-  const W = 1080, H = 1920, GW = 864, GH = 1536;
+  const SZ = window.KIT_SIZE || {}; const W = SZ.W || 1080, H = SZ.H || 1920, GW = SZ.GW || 864, GH = SZ.GH || 1536;
   const CFG = window.SCENE_CFG || {};
   const cv = document.getElementById('w3'), glow = document.getElementById('w3glow'), gctx = glow.getContext('2d');
   const R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: true });
@@ -86,11 +86,11 @@ function init() {
       const e = new THREE.Mesh(new THREE.SphereGeometry(0.05, 20, 16), M.ink); e.scale.set(0.85, 1.15, 0.5); e.position.set(s * 0.12, 0.03, 0.31); e.userData.bs = e.scale.clone(); head.add(e); P.eyesO.push(e);
       const hl = new THREE.Mesh(new THREE.SphereGeometry(0.014, 10, 8), M.white); hl.position.set(s * 0.12 + 0.015, 0.055, 0.34); head.add(hl); P.eyesO.push(hl);
       const ec = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.011, 8, 20, Math.PI), M.ink); ec.rotation.z = Math.PI; ec.position.set(s * 0.12, 0.04, 0.315); head.add(ec); P.eyesC.push(ec);
-      const br = cap(0.014, 0.07, M.hair); br.rotation.z = Math.PI / 2 + s * 0.15; br.position.set(s * 0.12, 0.15, 0.3); head.add(br);
-      const ck = new THREE.Mesh(new THREE.CircleGeometry(0.055, 24), new THREE.MeshBasicMaterial({ color: 0xff7f7f, transparent: true, opacity: 0.38, depthWrite: false })); ck.position.set(s * 0.2, -0.08, 0.292); ck.rotation.y = s * 0.45; head.add(ck);
-      const ear = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 12), M.face); ear.scale.set(0.5, 1, 0.75); ear.position.set(s * 0.33, -0.01, 0); head.add(ear);
+      if (!o.noBrows) { const br = cap(0.014, 0.07, M.hair); br.rotation.z = Math.PI / 2 + s * 0.15; br.position.set(s * 0.12, 0.15, 0.3); head.add(br); }
+      if (!o.noBlush) { const ck = new THREE.Mesh(new THREE.CircleGeometry(0.055, 24), new THREE.MeshBasicMaterial({ color: 0xff7f7f, transparent: true, opacity: 0.38, depthWrite: false })); ck.position.set(s * 0.2, -0.08, 0.292); ck.rotation.y = s * 0.45; head.add(ck); }
+      if (!o.noEars) { const ear = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 12), M.face); ear.scale.set(0.5, 1, 0.75); ear.position.set(s * 0.33, -0.01, 0); head.add(ear); }
     });
-    const nose = new THREE.Mesh(new THREE.SphereGeometry(0.05, 16, 12), M.face); nose.scale.set(1, 0.85, 0.8); nose.position.set(0, -0.04, 0.33); head.add(nose);
+    const nose = new THREE.Mesh(new THREE.SphereGeometry(0.05, 16, 12), M.face); nose.scale.set(1, 0.85, 0.8); nose.position.set(0, -0.04, 0.33); nose.visible = !o.noNose; head.add(nose);
     const mouth = new THREE.Mesh(new THREE.TorusGeometry(0.06, 0.012, 8, 20, Math.PI), M.ink); mouth.rotation.z = Math.PI; mouth.position.set(0, -0.15, 0.3); head.add(mouth); P.mouth = mouth;
     const mo = new THREE.Mesh(new THREE.SphereGeometry(0.045, 16, 12), M.ink); mo.scale.set(1, 0.6, 0.4); mo.position.set(0, -0.16, 0.305); mo.visible = false; head.add(mo); P.mouthO = mo;
     // body parts (oriented each frame by P.pose)
