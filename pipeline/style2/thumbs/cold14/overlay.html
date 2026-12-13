@@ -1,11 +1,23 @@
 <style>
-#frost{position:absolute;inset:0;background:radial-gradient(ellipse 75% 70% at 40% 50%,transparent 55%,rgba(200,235,255,.85) 100%);pointer-events:none}
-#t1{position:absolute;right:70px;top:120px;font-weight:900;font-size:300px;line-height:1;color:#fff;letter-spacing:-6px;transform:rotate(-4deg);
-  -webkit-text-stroke:14px #123a6a;paint-order:stroke fill;text-shadow:0 14px 0 #123a6a,0 0 60px rgba(120,200,255,.9)}
-#t2{position:absolute;right:120px;top:520px;font-weight:900;font-size:120px;color:#2b2140;background:#ffd23f;border:10px solid #2b2140;border-radius:28px;padding:6px 36px;transform:rotate(3deg);box-shadow:0 14px 0 #2b2140}
-#t3{position:absolute;right:150px;top:735px;font-weight:900;font-size:58px;color:#fff;-webkit-text-stroke:8px #123a6a;paint-order:stroke fill;transform:rotate(3deg)}
-#th{position:absolute;left:1010px;top:150px;width:90px;height:560px}
+#frost{position:absolute;inset:0;background:radial-gradient(ellipse 75% 70% at 35% 50%,transparent 55%,rgba(200,235,255,.8) 100%);pointer-events:none}
+#shade{position:absolute;inset:0;background:radial-gradient(ellipse 48% 62% at 78% 46%,rgba(8,28,70,.62) 0%,rgba(8,28,70,.25) 60%,transparent 85%)}
+.tx{position:absolute;font-weight:900;line-height:.9;white-space:nowrap}
+#tagw{position:absolute;left:1010px;top:60px;transform:rotate(-3deg)}
+#tag{display:inline-block;font-weight:900;font-size:58px;color:#fff;background:linear-gradient(#ff4d4d,#d61f2c);border:8px solid #2b0a14;border-radius:999px;padding:10px 38px;box-shadow:0 10px 0 #2b0a14,0 0 30px rgba(255,60,60,.6);letter-spacing:1px}
+#bigw{position:absolute;left:905px;top:165px;transform:rotate(-4deg)}
+#big0,#big1{font-weight:900;font-size:290px;line-height:1;letter-spacing:-8px;white-space:nowrap}
+#big0{position:absolute;left:0;top:0;color:#0b2a5a;-webkit-text-stroke:30px #0b2a5a;text-shadow:0 18px 0 #0b2a5a,0 0 80px rgba(120,210,255,.95)}
+#big1{position:relative;background:linear-gradient(180deg,#ffffff 0%,#ffffff 38%,#bfeaff 62%,#57c1ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+#daysw{position:absolute;left:1095px;top:560px;transform:rotate(3deg)}
+#days{display:flex;align-items:center;gap:22px;font-weight:900;font-size:120px;white-space:nowrap;color:#2b2140;background:linear-gradient(#ffe46b,#ffbf1f);border:12px solid #2b2140;border-radius:34px;padding:4px 44px 10px 30px;box-shadow:0 16px 0 #2b2140}
+#days svg{width:110px;height:110px}
+#arr{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none}
+#q{position:absolute;left:1065px;top:815px;transform:rotate(3deg);font-weight:900;font-size:84px;color:#fff;-webkit-text-stroke:16px #0b2a5a;paint-order:stroke fill;text-shadow:0 10px 0 #0b2a5a;white-space:nowrap}
 </style>
-<div id="frost"></div>
-<svg id="th" style="display:none" viewBox="0 0 90 560"><rect x="22" y="10" width="46" height="460" rx="23" fill="#fff" stroke="#123a6a" stroke-width="10"/><rect x="35" y="300" width="20" height="170" rx="10" fill="#3fa9ff"/><circle cx="45" cy="500" r="42" fill="#3fa9ff" stroke="#123a6a" stroke-width="10"/></svg>
-<div id="t1">-30°C</div><div id="t2">14 DAYS</div><div id="t3">CAN I SURVIVE?</div>
+<div id="frost"></div><div id="shade"></div>
+
+<div id="tagw"><div id="tag">NO HEAT • NO POWER</div></div>
+<div id="bigw"><div id="big0">-30°C</div><div id="big1">-30°C</div></div>
+<div id="daysw"><div id="days"><svg viewBox="0 0 100 100"><rect x="8" y="16" width="84" height="76" rx="12" fill="#fff" stroke="#2b2140" stroke-width="8"/><rect x="8" y="16" width="84" height="24" rx="10" fill="#ff4d4d" stroke="#2b2140" stroke-width="8"/><rect x="26" y="6" width="10" height="20" rx="4" fill="#2b2140"/><rect x="64" y="6" width="10" height="20" rx="4" fill="#2b2140"/><text x="50" y="82" text-anchor="middle" font-size="40" font-weight="900" fill="#2b2140" font-family="Rubik">14</text></svg>14 DAYS</div></div>
+
+<div id="q">CAN HE SURVIVE?</div>
