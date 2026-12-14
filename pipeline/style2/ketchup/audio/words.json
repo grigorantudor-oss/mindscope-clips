@@ -1,0 +1,749 @@
+{
+ "duration": 33.72,
+ "lines": [
+  {
+   "i": 1,
+   "who": "N",
+   "text": "Ketchup was once sold as medicine.",
+   "start": 0.0,
+   "end": 1.983
+  },
+  {
+   "i": 2,
+   "who": "P",
+   "text": "Wait... ketchup?",
+   "start": 2.283,
+   "end": 3.255
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "text": "In eighteen thirty-four, an Ohio doctor said tomatoes could treat diarrhea and indigestion.",
+   "start": 3.505,
+   "end": 9.08
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "He even pushed tomato ketchup as a cure.",
+   "start": 9.28,
+   "end": 11.543
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "text": "He had no real proof.",
+   "start": 11.743,
+   "end": 13.068
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Then pill sellers jumped in.",
+   "start": 13.368,
+   "end": 14.882
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "text": "By eighteen thirty-seven, tomato pills were sold from the Gulf Coast to Canada.",
+   "start": 15.082,
+   "end": 19.577
+  },
+  {
+   "i": 8,
+   "who": "P",
+   "text": "Did they work?",
+   "start": 19.877,
+   "end": 20.619
+  },
+  {
+   "i": 9,
+   "who": "N",
+   "text": "When the pills were tested...",
+   "start": 20.869,
+   "end": 22.141
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "not one had any tomato in it.",
+   "start": 22.291,
+   "end": 24.004
+  },
+  {
+   "i": 11,
+   "who": "N",
+   "text": "The sellers fought in the newspapers, and the craze faded away.",
+   "start": 24.354,
+   "end": 27.62
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "The pills disappeared. The sauce stayed... on your fries.",
+   "start": 27.92,
+   "end": 31.112
+  },
+  {
+   "i": 13,
+   "who": "N",
+   "text": "So next time you grab the bottle, remember...",
+   "start": 31.412,
+   "end": 33.6
+  }
+ ],
+ "words": [
+  {
+   "w": "Ketchup",
+   "start": 0.0,
+   "end": 0.49,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "was",
+   "start": 0.49,
+   "end": 0.69,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "once",
+   "start": 0.69,
+   "end": 0.94,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "sold",
+   "start": 0.94,
+   "end": 1.23,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "as",
+   "start": 1.23,
+   "end": 1.41,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "medicine.",
+   "start": 1.41,
+   "end": 1.95,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "Wait...",
+   "start": 2.293,
+   "end": 2.603,
+   "line": 2,
+   "who": "P"
+  },
+  {
+   "w": "ketchup?",
+   "start": 2.603,
+   "end": 3.143,
+   "line": 2,
+   "who": "P"
+  },
+  {
+   "w": "In",
+   "start": 3.455,
+   "end": 3.605,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "1834,",
+   "start": 3.605,
+   "end": 4.755,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "an",
+   "start": 5.065,
+   "end": 5.185,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "Ohio",
+   "start": 5.185,
+   "end": 5.665,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "doctor",
+   "start": 5.665,
+   "end": 6.085,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "said",
+   "start": 6.085,
+   "end": 6.295,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "tomatoes",
+   "start": 6.295,
+   "end": 6.955,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "could",
+   "start": 6.955,
+   "end": 7.125,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "treat",
+   "start": 7.125,
+   "end": 7.395,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "diarrhea",
+   "start": 7.395,
+   "end": 8.115,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "and",
+   "start": 8.115,
+   "end": 8.325,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "indigestion.",
+   "start": 8.325,
+   "end": 9.035,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "He",
+   "start": 9.23,
+   "end": 9.37,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "even",
+   "start": 9.37,
+   "end": 9.59,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "pushed",
+   "start": 9.59,
+   "end": 9.88,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "tomato",
+   "start": 9.88,
+   "end": 10.35,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "ketchup",
+   "start": 10.35,
+   "end": 10.84,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "as",
+   "start": 10.84,
+   "end": 11.03,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "a",
+   "start": 11.03,
+   "end": 11.06,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "cure.",
+   "start": 11.06,
+   "end": 11.51,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "He",
+   "start": 11.753,
+   "end": 11.843,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "had",
+   "start": 11.843,
+   "end": 12.023,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "no",
+   "start": 12.023,
+   "end": 12.303,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "real",
+   "start": 12.303,
+   "end": 12.573,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "proof.",
+   "start": 12.573,
+   "end": 13.013,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "Then",
+   "start": 13.318,
+   "end": 13.538,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "pill",
+   "start": 13.538,
+   "end": 13.808,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "sellers",
+   "start": 13.808,
+   "end": 14.248,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "jumped",
+   "start": 14.248,
+   "end": 14.558,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "in.",
+   "start": 14.558,
+   "end": 14.838,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "By",
+   "start": 15.032,
+   "end": 15.182,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "1837,",
+   "start": 15.182,
+   "end": 16.302,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "tomato",
+   "start": 16.602,
+   "end": 17.112,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "pills",
+   "start": 17.112,
+   "end": 17.502,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "were",
+   "start": 17.502,
+   "end": 17.592,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "sold",
+   "start": 17.592,
+   "end": 17.942,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "from",
+   "start": 17.942,
+   "end": 18.102,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "the",
+   "start": 18.102,
+   "end": 18.172,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "Gulf",
+   "start": 18.172,
+   "end": 18.432,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "Coast",
+   "start": 18.432,
+   "end": 18.912,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "to",
+   "start": 18.912,
+   "end": 19.052,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "Canada.",
+   "start": 19.052,
+   "end": 19.522,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "Did",
+   "start": 19.827,
+   "end": 19.977,
+   "line": 8,
+   "who": "P"
+  },
+  {
+   "w": "they",
+   "start": 19.977,
+   "end": 20.077,
+   "line": 8,
+   "who": "P"
+  },
+  {
+   "w": "work?",
+   "start": 20.077,
+   "end": 20.467,
+   "line": 8,
+   "who": "P"
+  },
+  {
+   "w": "When",
+   "start": 20.819,
+   "end": 20.999,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "the",
+   "start": 20.999,
+   "end": 21.069,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "pills",
+   "start": 21.069,
+   "end": 21.439,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "were",
+   "start": 21.439,
+   "end": 21.539,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "tested...",
+   "start": 21.539,
+   "end": 22.089,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "not",
+   "start": 22.301,
+   "end": 22.521,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "one",
+   "start": 22.521,
+   "end": 22.711,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "had",
+   "start": 22.711,
+   "end": 22.911,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "any",
+   "start": 22.911,
+   "end": 23.061,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "tomato",
+   "start": 23.061,
+   "end": 23.641,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "in",
+   "start": 23.641,
+   "end": 23.781,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "it.",
+   "start": 23.781,
+   "end": 23.961,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "The",
+   "start": 24.304,
+   "end": 24.414,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "sellers",
+   "start": 24.414,
+   "end": 24.894,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "fought",
+   "start": 24.894,
+   "end": 25.104,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "in",
+   "start": 25.104,
+   "end": 25.174,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "the",
+   "start": 25.174,
+   "end": 25.244,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "newspapers,",
+   "start": 25.244,
+   "end": 26.014,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "and",
+   "start": 26.264,
+   "end": 26.394,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "the",
+   "start": 26.394,
+   "end": 26.454,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "craze",
+   "start": 26.454,
+   "end": 26.854,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "faded",
+   "start": 26.854,
+   "end": 27.174,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "away.",
+   "start": 27.174,
+   "end": 27.594,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "The",
+   "start": 27.87,
+   "end": 27.98,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "pills",
+   "start": 27.98,
+   "end": 28.33,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "disappeared.",
+   "start": 28.33,
+   "end": 29.02,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "The",
+   "start": 29.02,
+   "end": 29.31,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "sauce",
+   "start": 29.31,
+   "end": 29.65,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "stayed...",
+   "start": 29.65,
+   "end": 30.16,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "on",
+   "start": 30.29,
+   "end": 30.4,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "your",
+   "start": 30.4,
+   "end": 30.5,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "fries.",
+   "start": 30.5,
+   "end": 31.06,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "So",
+   "start": 31.422,
+   "end": 31.552,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "next",
+   "start": 31.552,
+   "end": 31.842,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "time",
+   "start": 31.842,
+   "end": 32.022,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "you",
+   "start": 32.022,
+   "end": 32.122,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "grab",
+   "start": 32.122,
+   "end": 32.412,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "the",
+   "start": 32.412,
+   "end": 32.502,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "bottle,",
+   "start": 32.502,
+   "end": 32.972,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "remember...",
+   "start": 33.032,
+   "end": 33.562,
+   "line": 13,
+   "who": "N"
+  }
+ ]
+}

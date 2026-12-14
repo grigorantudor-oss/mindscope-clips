@@ -292,3 +292,46 @@ def boogie(dur, bpm=128, seed=21, chords=None):
     from scipy.signal import lfilter
     a = np.exp(-2 * np.pi * 8000 / SR)
     return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
+
+
+def ragtime(dur, bpm=104, seed=31, chords=None):
+    """Old-time apothecary ragtime: stride piano (bass note / chord oom-pah), a bouncy syncopated melody, slightly detuned honky-tonk strings, banjo plucks."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(48, [0, 4, 7]), (48, [0, 4, 7]), (53, [0, 4, 9]), (48, [0, 4, 7]), (50, [0, 3, 7, 10]), (55, [0, 4, 7, 10]), (48, [0, 4, 7]), (55, [0, 4, 7, 10])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0: x = x[-i:]; i = 0
+        if i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def piano(fs, d, v, bright=0.5):
+        m = int(d * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for f in fs:
+            for det in (0.997, 1.003):  # honky-tonk detune
+                ff = f * det; x += (np.sin(2 * np.pi * ff * t) + bright * 0.5 * np.sin(2 * np.pi * 2 * ff * t) + bright * 0.2 * np.sin(2 * np.pi * 3 * ff * t)) * np.exp(-t * (3 + ff / 600))
+        return (x * np.minimum(1, t / 0.004) * v * 0.5).astype(np.float32)
+    def banjo(f, v):
+        m = int(0.35 * SR); t = np.arange(m) / SR
+        x = np.sign(np.sin(2 * np.pi * f * t)) * 0.3 + np.sin(2 * np.pi * f * t)
+        return (x * np.exp(-t * 18) * v).astype(np.float32)
+    def tap(v):
+        m = int(0.04 * SR); t = np.arange(m) / SR
+        return (rng.standard_normal(m) * np.exp(-t * 120) * v).astype(np.float32)
+    mel = [12, 16, 19, 16, 21, 19, 16, 14]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        for q in range(4):
+            tq = t0 + q * beat
+            if q % 2 == 0: add(int(tq * SR), piano([mtof(r - 12 + (7 if q == 2 else 0))], beat * 0.9, 0.22, 0.3))
+            else: add(int(tq * SR), piano([mtof(r + i) for i in iv], beat * 0.6, 0.09, 0.6))
+            add(int(tq * SR), tap(0.03))
+            # syncopated right hand: on the "and" of 1 and 3, plus beat 4
+            if q in (0, 2):
+                k = (b * 2 + q // 2) % len(mel); add(int((tq + beat * 0.5) * SR), piano([mtof(r + 12 + (mel[k] - 12) + 12 * 0)], beat * 0.7, 0.06, 0.8))
+            if q == 3 and rng.random() < 0.7: add(int(tq * SR), banjo(mtof(r + 12 + iv[(b + q) % len(iv)]), 0.05))
+    from scipy.signal import lfilter
+    a = np.exp(-2 * np.pi * 6500 / SR)
+    y = lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
+    # warm old-record crackle, very low
+    cr = (rng.random(n) < 0.0006).astype(np.float32) * rng.standard_normal(n).astype(np.float32) * 0.05
+    return y + cr

@@ -1,0 +1,84 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "am_puck": 1.0
+   },
+   "speed": 1.04,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "Ketchup was once sold as medicine.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Wait... ketchup?",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "In eighteen thirty-four, an Ohio doctor said tomatoes could treat diarrhea and indigestion.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "He even pushed tomato ketchup as a cure.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "He had no real proof.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Then pill sellers jumped in.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "By eighteen thirty-seven, tomato pills were sold from the Gulf Coast to Canada.",
+   "pause": 0.3
+  },
+  {
+   "who": "P",
+   "text": "Did they work?",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "When the pills were tested...",
+   "pause": 0.15
+  },
+  {
+   "who": "N",
+   "text": "not one had any tomato in it.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "The sellers fought in the newspapers, and the craze faded away.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "The pills disappeared. The sauce stayed... on your fries.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "So next time you grab the bottle, remember...",
+   "pause": 0.12
+  }
+ ]
+}

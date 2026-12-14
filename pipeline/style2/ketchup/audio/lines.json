@@ -1,0 +1,96 @@
+{
+ "duration": 33.72,
+ "lines": [
+  {
+   "i": 1,
+   "who": "N",
+   "text": "Ketchup was once sold as medicine.",
+   "start": 0.0,
+   "end": 1.983
+  },
+  {
+   "i": 2,
+   "who": "P",
+   "text": "Wait... ketchup?",
+   "start": 2.283,
+   "end": 3.255
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "text": "In eighteen thirty-four, an Ohio doctor said tomatoes could treat diarrhea and indigestion.",
+   "start": 3.505,
+   "end": 9.08
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "He even pushed tomato ketchup as a cure.",
+   "start": 9.28,
+   "end": 11.543
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "text": "He had no real proof.",
+   "start": 11.743,
+   "end": 13.068
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Then pill sellers jumped in.",
+   "start": 13.368,
+   "end": 14.882
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "text": "By eighteen thirty-seven, tomato pills were sold from the Gulf Coast to Canada.",
+   "start": 15.082,
+   "end": 19.577
+  },
+  {
+   "i": 8,
+   "who": "P",
+   "text": "Did they work?",
+   "start": 19.877,
+   "end": 20.619
+  },
+  {
+   "i": 9,
+   "who": "N",
+   "text": "When the pills were tested...",
+   "start": 20.869,
+   "end": 22.141
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "not one had any tomato in it.",
+   "start": 22.291,
+   "end": 24.004
+  },
+  {
+   "i": 11,
+   "who": "N",
+   "text": "The sellers fought in the newspapers, and the craze faded away.",
+   "start": 24.354,
+   "end": 27.62
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "The pills disappeared. The sauce stayed... on your fries.",
+   "start": 27.92,
+   "end": 31.112
+  },
+  {
+   "i": 13,
+   "who": "N",
+   "text": "So next time you grab the bottle, remember...",
+   "start": 31.412,
+   "end": 33.6
+  }
+ ]
+}

@@ -388,3 +388,38 @@ def neon(dur=0.5, gain=0.12):    # neon buzz flicker
     return (_lp1(x, 3000) * np.minimum(1, (dur - t) / 0.05) * gain).astype(np.float32)
 
 LIB.update(crunch=crunch, wheeze=wheeze, injector=injector, phone=phone, neon=neon)
+
+
+# ---- apothecary set (ketchup): bottle cork pop, pill rattle, rubber stamp, paper flap, register bell, ketchup squirt ----
+def cork(gain=0.22):              # cork pulled from a glass bottle
+    n, t = _t(0.18); x = np.sin(2 * np.pi * (900 - 2500 * t) * t) * np.exp(-t * 40) + np.random.default_rng(3).standard_normal(n) * np.exp(-t * 90) * 0.3
+    return (x * gain).astype(np.float32)
+
+def rattle(dur=0.6, gain=0.18):   # pills shaken in a bottle
+    n, t = _t(dur); r = np.random.default_rng(5); x = np.zeros(n, np.float32)
+    for k in range(int(dur * 40)):
+        i = int(r.random() * (n - 800)); m = 600; tt = np.arange(m) / SR
+        x[i:i + m] += (np.sin(2 * np.pi * (2400 + 1500 * r.random()) * tt) * np.exp(-tt * 260) * (0.4 + 0.6 * r.random())).astype(np.float32)
+    env = np.sin(np.pi * np.minimum(1, t / dur)) ** 0.5
+    return (x * env * gain).astype(np.float32)
+
+def stamp(gain=0.28):             # rubber stamp slam on paper
+    n, t = _t(0.3); r = np.random.default_rng(9)
+    x = np.sin(2 * np.pi * (70 + 90 * np.exp(-t * 40)) * t) * np.exp(-t * 22) + _lp1(r.standard_normal(n), 1800) * np.exp(-t * 35) * 0.8
+    return (x * gain).astype(np.float32)
+
+def paperflap(dur=0.35, gain=0.2):  # newspaper page flipping past
+    n, t = _t(dur); r = np.random.default_rng(13)
+    x = _lp1(r.standard_normal(n), 4000) * np.sin(np.pi * t / dur) ** 2 * (1 + 0.6 * np.sin(2 * np.pi * 23 * t))
+    return (x * gain).astype(np.float32)
+
+def register(gain=0.2):           # shop-counter bell, ding with a bright partial
+    n, t = _t(1.0); x = (np.sin(2 * np.pi * 1975 * t) + 0.5 * np.sin(2 * np.pi * 2963 * t) + 0.3 * np.sin(2 * np.pi * 5270 * t)) * np.exp(-t * 4.5)
+    return (x * np.minimum(1, t / 0.002) * gain).astype(np.float32)
+
+def squirt(gain=0.22):            # squeeze-bottle ketchup splurt
+    n, t = _t(0.45); r = np.random.default_rng(17)
+    x = _lp1(r.standard_normal(n), 900) * (0.5 + 0.5 * np.sin(2 * np.pi * 14 * t)) * np.exp(-t * 6) + np.sin(2 * np.pi * (120 + 60 * np.sin(2 * np.pi * 9 * t)) * t) * np.exp(-t * 8) * 0.5
+    return (x * gain).astype(np.float32)
+
+LIB.update(cork=cork, rattle=rattle, stamp=stamp, paperflap=paperflap, register=register, squirt=squirt)
