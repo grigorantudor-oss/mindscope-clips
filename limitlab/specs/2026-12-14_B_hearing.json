@@ -1,0 +1,33 @@
+{
+ "format": "hearing",
+ "theme": "space",
+ "seed": 6625,
+ "title": [
+  [
+   [
+    "HOW YOUNG ARE",
+    false
+   ]
+  ],
+  [
+   [
+    "YOUR ",
+    false
+   ],
+   [
+    "EARS",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Put headphones on and keep the volume low.",
+  "rule": "The tone rises slowly. When it disappears, read the age beside it.",
+  "go": "Listen.",
+  "outro": "How young did your ears turn out? Comment your number!"
+ }
+}

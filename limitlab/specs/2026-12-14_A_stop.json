@@ -1,0 +1,16 @@
+{
+ "format": "stop",
+ "theme": "lab",
+ "seed": 8742,
+ "target": 5.0,
+ "title": [
+  [["ONLY 5 SECONDS:", false]],
+  [["STOP IT ON ", false], ["5.00", true]]
+ ],
+ "lines": {
+  "intro": "You get five seconds. Pause the video at exactly five point zero zero.",
+  "ready": "Steady now.",
+  "go": "Timer's on!",
+  "outro": "Were you early or late? Type your time in the comments!"
+ }
+}

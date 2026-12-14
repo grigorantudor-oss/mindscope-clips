@@ -1,0 +1,16 @@
+{
+ "format": "stop",
+ "theme": "sunset",
+ "seed": 3672,
+ "target": 11.11,
+ "title": [
+  [["MAKE A WISH:", false]],
+  [["STOP AT ", false], ["11.11", true]]
+ ],
+ "lines": {
+  "intro": "Stop the clock at exactly eleven point one one, and make a wish.",
+  "ready": "Focus up.",
+  "go": "It's running!",
+  "outro": "Did your wish land on eleven point one one? Tell me your time below!"
+ }
+}

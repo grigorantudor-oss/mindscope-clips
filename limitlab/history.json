@@ -262,7 +262,7 @@
  {
   "date": "2026-12-09",
   "slot": "C",
-  "publish_at": "2026-12-09T23:00:00+02:00",
+  "publish_at": "2026-12-14T11:25:00+02:00",
   "format": "hearing",
   "layout": null,
   "theme": "forest",
@@ -280,9 +280,9 @@
    "can you hear this",
    "limit lab"
   ],
-  "video_id": null,
-  "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-13; resets at midnight Pacific"
+  "video_id": "j-dfJGn3EkY",
+  "status": "scheduled",
+  "note": "Uploaded 2026-12-14 (was pending: daily upload limit); publish time moved to 2026-12-14 11:25 Bucharest"
  },
  {
   "date": "2026-12-10",
@@ -307,7 +307,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-13; resets at midnight Pacific"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
  },
  {
   "date": "2026-12-10",
@@ -332,7 +332,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-13; resets at midnight Pacific"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
  },
  {
   "date": "2026-12-10",
@@ -357,7 +357,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-13; resets at midnight Pacific"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
  },
  {
   "date": "2026-12-13",
@@ -382,7 +382,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-13 by an older pending clip"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
  },
  {
   "date": "2026-12-13",
@@ -407,7 +407,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-13 by an older pending clip"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
  },
  {
   "date": "2026-12-13",
@@ -432,6 +432,81 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-13 by an older pending clip"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "A",
+  "publish_at": "2026-12-14T15:00:00+02:00",
+  "format": "stop",
+  "layout": null,
+  "theme": "lab",
+  "target": 5.0,
+  "seed": 8742,
+  "spec": "specs/2026-12-14_A_stop.json",
+  "file": "clips/2026-12-14_A_stop.mp4",
+  "title": "Only 5 Seconds: Stop It On 5.00 ⏱️ #shorts",
+  "description": "You get five seconds. Pause the video at exactly 5.00: one try, no rewinding!\nWere you early or late? Comment your time below!\n\n#stopwatchchallenge #pausechallenge #reactiontest #5secondchallenge #shorts",
+  "tags": [
+   "stopwatch challenge",
+   "stop at 5 seconds",
+   "pause the video challenge",
+   "reaction time test",
+   "5 second challenge",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending",
+  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-14 by an older pending clip"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "B",
+  "publish_at": "2026-12-14T19:00:00+02:00",
+  "format": "hearing",
+  "layout": null,
+  "theme": "space",
+  "target": null,
+  "seed": 6625,
+  "spec": "specs/2026-12-14_B_hearing.json",
+  "file": "clips/2026-12-14_B_hearing.mp4",
+  "title": "How Young Are Your Ears? 🎧 Quick Hearing Test #shorts",
+  "description": "Put headphones on and keep the volume low. The tone rises from 8,000 to 17,000 Hz; when it disappears, read the age beside it.\n8,000 Hz: all ages · 12,000 Hz: under 50 · 15,000 Hz: under 40 · 16,000 Hz: under 30 · 17,000 Hz: under 24.\nHow young did your ears turn out? Comment your number!\nFor fun only, not a medical test.\n\n#hearingtest #earage #howyoungareyourears #challenge #shorts",
+  "tags": [
+   "hearing test",
+   "how young are your ears",
+   "hearing age test",
+   "high frequency sound test",
+   "ear age test",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending",
+  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-14 by an older pending clip"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "C",
+  "publish_at": "2026-12-14T23:00:00+02:00",
+  "format": "stop",
+  "layout": null,
+  "theme": "sunset",
+  "target": 11.11,
+  "seed": 3672,
+  "spec": "specs/2026-12-14_C_stop.json",
+  "file": "clips/2026-12-14_C_stop.mp4",
+  "title": "Make A Wish: Stop The Clock At 11.11 ✨ #shorts",
+  "description": "Stop the clock at exactly 11.11 and make a wish. One try, no slow-mo!\nDid your wish land on 11.11? Comment your time below!\n\n#stopwatchchallenge #1111 #makeawish #pausechallenge #shorts",
+  "tags": [
+   "stopwatch challenge",
+   "stop at 11.11",
+   "make a wish 11 11",
+   "pause the video challenge",
+   "reaction time test",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending",
+  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-14 by an older pending clip"
  }
 ]
