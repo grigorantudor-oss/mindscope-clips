@@ -423,3 +423,23 @@ def squirt(gain=0.22):            # squeeze-bottle ketchup splurt
     return (x * gain).astype(np.float32)
 
 LIB.update(cork=cork, rattle=rattle, stamp=stamp, paperflap=paperflap, register=register, squirt=squirt)
+
+
+# ---- whiteboard set (Bursel 3D): marker squeak, eraser rub, coin clink ----
+def marker(dur=0.45, gain=0.12):   # felt marker writing: squeaky band-passed noise with strokes
+    n, t = _t(dur); r = np.random.default_rng(21)
+    x = _lp1(r.standard_normal(n), 5000) - _lp1(r.standard_normal(n), 1500)
+    strokes = 0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 6 * t + 0.5))
+    sq = np.sin(2 * np.pi * (1400 + 300 * np.sin(2 * np.pi * 6 * t)) * t) * 0.15
+    return ((x + sq) * strokes * np.minimum(1, t / 0.02) * np.minimum(1, (dur - t) / 0.03) * gain).astype(np.float32)
+
+def eraser(dur=0.45, gain=0.16):   # felt eraser sweep across the board
+    n, t = _t(dur); r = np.random.default_rng(23)
+    x = _lp1(r.standard_normal(n), 2200) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t)) * np.sin(np.pi * t / dur)
+    return (x * gain).astype(np.float32)
+
+def coin(gain=0.16):               # single coin clink
+    n, t = _t(0.5); x = (np.sin(2 * np.pi * 3150 * t) + 0.6 * np.sin(2 * np.pi * 4720 * t) + 0.4 * np.sin(2 * np.pi * 6900 * t)) * np.exp(-t * 11)
+    return (x * np.minimum(1, t / 0.001) * gain).astype(np.float32)
+
+LIB.update(marker=marker, eraser=eraser, coin=coin)

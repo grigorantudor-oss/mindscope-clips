@@ -335,3 +335,47 @@ def ragtime(dur, bpm=104, seed=31, chords=None):
     # warm old-record crackle, very low
     cr = (rng.random(n) < 0.0006).astype(np.float32) * rng.standard_normal(n).astype(np.float32) * 0.05
     return y + cr
+
+
+def jingle(dur, bpm=118, seed=41, chords=None):
+    """Original festive bed: glockenspiel melody on a major pentatonic, sleigh-bell shaker on 8ths, pizzicato bass, soft pad. No borrowed tune."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(60, [0, 4, 7]), (57, [0, 3, 7]), (65, [0, 4, 7]), (67, [0, 4, 7])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def glock(f, v):
+        m = int(1.2 * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 8) + 0.15 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 16)
+        return (x * np.exp(-t * 3.2) * np.minimum(1, t / 0.002) * v).astype(np.float32)
+    def bells(v):
+        m = int(0.12 * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for f in (5200, 6900, 8300, 9700): x += np.sin(2 * np.pi * f * (1 + 0.01 * rng.standard_normal()) * t)
+        x = x * 0.25 + rng.standard_normal(m) * 0.5
+        return (x * np.exp(-t * 45) * v).astype(np.float32)
+    def pizz(f, v):
+        m = int(0.4 * SR); t = np.arange(m) / SR
+        return ((np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 9) * v).astype(np.float32)
+    def pad(fs, d, v):
+        m = int(d * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for f in fs: x += np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * f * 1.003 * t)
+        env = np.minimum(1, t / 0.4) * np.minimum(1, (d - t) / 0.4)
+        return (x * env * v).astype(np.float32)
+    penta = [0, 2, 4, 7, 9]
+    motif = [int(rng.integers(0, 5)) for _ in range(8)]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        add(int(t0 * SR), pad([mtof(r + i - 12) for i in iv], bar, 0.018))
+        for q in range(4):
+            add(int((t0 + q * beat) * SR), pizz(mtof(r - 24 + (0 if q % 2 == 0 else 7)), 0.11))
+        for e in range(8):
+            add(int((t0 + e * beat / 2) * SR), bells(0.022 if e % 2 else 0.035))
+        if b % 4 != 3:
+            for k in range(4 if b % 2 == 0 else 3):
+                st = motif[(k + b) % 8]; nt = 72 + penta[st] + (0 if r == 60 else -3 if r == 57 else 5 if r == 65 else 7)
+                add(int((t0 + k * beat * (1 if b % 2 == 0 else 1.333)) * SR), glock(mtof(nt), 0.07))
+    from scipy.signal import lfilter
+    a = np.exp(-2 * np.pi * 9000 / SR)
+    return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]

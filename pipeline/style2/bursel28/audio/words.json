@@ -1,0 +1,1666 @@
+{
+ "duration": 82.94591666666666,
+ "lines": [
+  {
+   "i": 1,
+   "who": "N",
+   "text": "Stai așa! Nu da scroll!",
+   "start": 0.0,
+   "end": 1.406
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "Aceeași masă de Crăciun, pentru 6 oameni, poate costa 482 de lei… sau 351.",
+   "start": 1.556,
+   "end": 8.435
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "text": "Diferența de 131 de lei nu vine din ce mănânci, ci din ce iei de pe raft.",
+   "start": 8.785,
+   "end": 13.647
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Financiarul a pus în coș 30 de produse pentru o masă de sărbători și a verificat prețurile pe 21 noiembrie.",
+   "start": 13.997,
+   "end": 21.072
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "text": "Cu produsele obișnuite, nota a ieșit 482 de lei. Cu variantele cele mai ieftine, doar 351.",
+   "start": 21.372,
+   "end": 29.097
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Și stai, că acum vine partea ciudată.",
+   "start": 29.497,
+   "end": 31.678
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "text": "Pe o listă de 10 produse, carnea de porc a ieșit chiar mai ieftină decât anul trecut.",
+   "start": 32.078,
+   "end": 36.653
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "Vinovatul e cozonacul.",
+   "start": 36.953,
+   "end": 38.348
+  },
+  {
+   "i": 9,
+   "who": "N",
+   "text": "Doi cozonaci au ajuns la aproape 59 de lei, cam dublu față de calculul de anul trecut.",
+   "start": 38.748,
+   "end": 44.215
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "Dacă alegi altă variantă, de 33 de lei, rămân aproape 26 de lei în buzunarul tău. Dintr-un singur produs.",
+   "start": 44.515,
+   "end": 51.858
+  },
+  {
+   "i": 11,
+   "who": "N",
+   "text": "Atenție, prețurile de anul trecut sunt din alt magazin, deci nu e o scumpire exactă.",
+   "start": 52.208,
+   "end": 57.076
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "Dar lecția rămâne: același Crăciun costă foarte diferit, după marca și magazinul pe care le alegi.",
+   "start": 57.326,
+   "end": 63.072
+  },
+  {
+   "i": 13,
+   "who": "N",
+   "text": "Fă lista acasă, cu cantități exacte pentru câți oameni vin.",
+   "start": 63.472,
+   "end": 67.058
+  },
+  {
+   "i": 14,
+   "who": "N",
+   "text": "Compară prețul pe kilogram, nu prețul de pe ambalaj.",
+   "start": 67.308,
+   "end": 70.586
+  },
+  {
+   "i": 15,
+   "who": "N",
+   "text": "Taie întâi din ce e scump: cozonac, carne și băuturi.",
+   "start": 70.836,
+   "end": 73.952
+  },
+  {
+   "i": 16,
+   "who": "N",
+   "text": "Și nu cumpăra din panică, în ultima zi.",
+   "start": 74.202,
+   "end": 76.559
+  },
+  {
+   "i": 17,
+   "who": "N",
+   "text": "Trimite asta cuiva care face cumpărăturile de Crăciun și urmărește Bursel TV.",
+   "start": 76.959,
+   "end": 81.418
+  },
+  {
+   "i": 18,
+   "who": "N",
+   "text": "Pentru că, nu uita…",
+   "start": 81.668,
+   "end": 82.866
+  }
+ ],
+ "words": [
+  {
+   "w": "Stai",
+   "start": 0.03,
+   "end": 0.309,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "așa!",
+   "start": 0.309,
+   "end": 0.589,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "Nu",
+   "start": 0.589,
+   "end": 0.767,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "da",
+   "start": 0.767,
+   "end": 0.945,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "scroll!",
+   "start": 0.945,
+   "end": 1.376,
+   "line": 1,
+   "who": "N"
+  },
+  {
+   "w": "Aceeași",
+   "start": 1.586,
+   "end": 2.16,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "masă",
+   "start": 2.16,
+   "end": 2.531,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 2.531,
+   "end": 2.768,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "Crăciun,",
+   "start": 2.768,
+   "end": 3.409,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "pentru",
+   "start": 3.409,
+   "end": 3.915,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "6",
+   "start": 3.915,
+   "end": 4.219,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "oameni,",
+   "start": 4.219,
+   "end": 4.793,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "poate",
+   "start": 4.793,
+   "end": 5.232,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "costa",
+   "start": 5.232,
+   "end": 5.671,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "482",
+   "start": 5.671,
+   "end": 6.582,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 6.582,
+   "end": 6.818,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "lei…",
+   "start": 6.818,
+   "end": 7.189,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "sau",
+   "start": 7.189,
+   "end": 7.493,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "351.",
+   "start": 7.493,
+   "end": 8.405,
+   "line": 2,
+   "who": "N"
+  },
+  {
+   "w": "Diferența",
+   "start": 8.815,
+   "end": 9.366,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 9.366,
+   "end": 9.549,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "131",
+   "start": 9.549,
+   "end": 10.258,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 10.258,
+   "end": 10.442,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "lei",
+   "start": 10.442,
+   "end": 10.678,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "nu",
+   "start": 10.678,
+   "end": 10.861,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "vine",
+   "start": 10.861,
+   "end": 11.15,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "din",
+   "start": 11.15,
+   "end": 11.386,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "ce",
+   "start": 11.386,
+   "end": 11.57,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "mănânci,",
+   "start": 11.57,
+   "end": 12.068,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "ci",
+   "start": 12.068,
+   "end": 12.252,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "din",
+   "start": 12.252,
+   "end": 12.488,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "ce",
+   "start": 12.488,
+   "end": 12.672,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "iei",
+   "start": 12.672,
+   "end": 12.908,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 12.908,
+   "end": 13.092,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "pe",
+   "start": 13.092,
+   "end": 13.275,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "raft.",
+   "start": 13.275,
+   "end": 13.617,
+   "line": 3,
+   "who": "N"
+  },
+  {
+   "w": "Financiarul",
+   "start": 14.027,
+   "end": 14.706,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "a",
+   "start": 14.706,
+   "end": 14.842,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "pus",
+   "start": 14.842,
+   "end": 15.087,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "în",
+   "start": 15.087,
+   "end": 15.277,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "coș",
+   "start": 15.277,
+   "end": 15.522,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "30",
+   "start": 15.522,
+   "end": 16.012,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 16.012,
+   "end": 16.202,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "produse",
+   "start": 16.202,
+   "end": 16.664,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "pentru",
+   "start": 16.664,
+   "end": 17.072,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "o",
+   "start": 17.072,
+   "end": 17.208,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "masă",
+   "start": 17.208,
+   "end": 17.507,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 17.507,
+   "end": 17.697,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "sărbători",
+   "start": 17.697,
+   "end": 18.268,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "și",
+   "start": 18.268,
+   "end": 18.459,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "a",
+   "start": 18.459,
+   "end": 18.595,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "verificat",
+   "start": 18.595,
+   "end": 19.166,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "prețurile",
+   "start": 19.166,
+   "end": 19.737,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "pe",
+   "start": 19.737,
+   "end": 19.927,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "21",
+   "start": 19.927,
+   "end": 20.417,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "noiembrie.",
+   "start": 20.417,
+   "end": 21.042,
+   "line": 4,
+   "who": "N"
+  },
+  {
+   "w": "Cu",
+   "start": 21.402,
+   "end": 21.633,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "produsele",
+   "start": 21.633,
+   "end": 22.327,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "obișnuite,",
+   "start": 22.327,
+   "end": 23.087,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "nota",
+   "start": 23.087,
+   "end": 23.45,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "a",
+   "start": 23.45,
+   "end": 23.615,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "ieșit",
+   "start": 23.615,
+   "end": 24.045,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "482",
+   "start": 24.045,
+   "end": 24.937,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 24.937,
+   "end": 25.168,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "lei.",
+   "start": 25.168,
+   "end": 25.532,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "Cu",
+   "start": 25.532,
+   "end": 25.763,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "variantele",
+   "start": 25.763,
+   "end": 26.523,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "cele",
+   "start": 26.523,
+   "end": 26.886,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "mai",
+   "start": 26.886,
+   "end": 27.183,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "ieftine,",
+   "start": 27.183,
+   "end": 27.811,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "doar",
+   "start": 27.811,
+   "end": 28.175,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "351.",
+   "start": 28.175,
+   "end": 29.067,
+   "line": 5,
+   "who": "N"
+  },
+  {
+   "w": "Și",
+   "start": 29.527,
+   "end": 29.706,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "stai,",
+   "start": 29.706,
+   "end": 30.038,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "că",
+   "start": 30.038,
+   "end": 30.217,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "acum",
+   "start": 30.217,
+   "end": 30.498,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "vine",
+   "start": 30.498,
+   "end": 30.779,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "partea",
+   "start": 30.779,
+   "end": 31.163,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "ciudată.",
+   "start": 31.163,
+   "end": 31.648,
+   "line": 6,
+   "who": "N"
+  },
+  {
+   "w": "Pe",
+   "start": 32.108,
+   "end": 32.266,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "o",
+   "start": 32.266,
+   "end": 32.379,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "listă",
+   "start": 32.379,
+   "end": 32.673,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 32.673,
+   "end": 32.831,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "10",
+   "start": 32.831,
+   "end": 33.237,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "produse,",
+   "start": 33.237,
+   "end": 33.666,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "carnea",
+   "start": 33.666,
+   "end": 34.004,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 34.004,
+   "end": 34.162,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "porc",
+   "start": 34.162,
+   "end": 34.411,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "a",
+   "start": 34.411,
+   "end": 34.524,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "ieșit",
+   "start": 34.524,
+   "end": 34.817,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "chiar",
+   "start": 34.817,
+   "end": 35.111,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "mai",
+   "start": 35.111,
+   "end": 35.314,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "ieftină",
+   "start": 35.314,
+   "end": 35.697,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "decât",
+   "start": 35.697,
+   "end": 35.991,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "anul",
+   "start": 35.991,
+   "end": 36.239,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "trecut.",
+   "start": 36.239,
+   "end": 36.623,
+   "line": 7,
+   "who": "N"
+  },
+  {
+   "w": "Vinovatul",
+   "start": 36.983,
+   "end": 37.555,
+   "line": 8,
+   "who": "N"
+  },
+  {
+   "w": "e",
+   "start": 37.555,
+   "end": 37.691,
+   "line": 8,
+   "who": "N"
+  },
+  {
+   "w": "cozonacul.",
+   "start": 37.691,
+   "end": 38.318,
+   "line": 8,
+   "who": "N"
+  },
+  {
+   "w": "Doi",
+   "start": 38.778,
+   "end": 39.019,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "cozonaci",
+   "start": 39.019,
+   "end": 39.527,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "au",
+   "start": 39.527,
+   "end": 39.715,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "ajuns",
+   "start": 39.715,
+   "end": 40.063,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "la",
+   "start": 40.063,
+   "end": 40.25,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "aproape",
+   "start": 40.25,
+   "end": 40.705,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "59",
+   "start": 40.705,
+   "end": 41.187,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 41.187,
+   "end": 41.374,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "lei,",
+   "start": 41.374,
+   "end": 41.669,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "cam",
+   "start": 41.669,
+   "end": 41.91,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "dublu",
+   "start": 41.91,
+   "end": 42.258,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "față",
+   "start": 42.258,
+   "end": 42.552,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 42.552,
+   "end": 42.739,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "calculul",
+   "start": 42.739,
+   "end": 43.248,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 43.248,
+   "end": 43.435,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "anul",
+   "start": 43.435,
+   "end": 43.73,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "trecut.",
+   "start": 43.73,
+   "end": 44.185,
+   "line": 9,
+   "who": "N"
+  },
+  {
+   "w": "Dacă",
+   "start": 44.545,
+   "end": 44.862,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "alegi",
+   "start": 44.862,
+   "end": 45.236,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "altă",
+   "start": 45.236,
+   "end": 45.552,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "variantă,",
+   "start": 45.552,
+   "end": 46.157,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 46.157,
+   "end": 46.359,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "33",
+   "start": 46.359,
+   "end": 46.877,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 46.877,
+   "end": 47.078,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "lei,",
+   "start": 47.078,
+   "end": 47.395,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "rămân",
+   "start": 47.395,
+   "end": 47.769,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "aproape",
+   "start": 47.769,
+   "end": 48.259,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "26",
+   "start": 48.259,
+   "end": 48.777,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 48.777,
+   "end": 48.978,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "lei",
+   "start": 48.978,
+   "end": 49.237,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "în",
+   "start": 49.237,
+   "end": 49.439,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "buzunarul",
+   "start": 49.439,
+   "end": 50.044,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "tău.",
+   "start": 50.044,
+   "end": 50.36,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "Dintr-un",
+   "start": 50.36,
+   "end": 50.907,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "singur",
+   "start": 50.907,
+   "end": 51.339,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "produs.",
+   "start": 51.339,
+   "end": 51.828,
+   "line": 10,
+   "who": "N"
+  },
+  {
+   "w": "Atenție,",
+   "start": 52.238,
+   "end": 52.732,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "prețurile",
+   "start": 52.732,
+   "end": 53.278,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 53.278,
+   "end": 53.46,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "anul",
+   "start": 53.46,
+   "end": 53.746,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "trecut",
+   "start": 53.746,
+   "end": 54.136,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "sunt",
+   "start": 54.136,
+   "end": 54.421,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "din",
+   "start": 54.421,
+   "end": 54.655,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "alt",
+   "start": 54.655,
+   "end": 54.889,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "magazin,",
+   "start": 54.889,
+   "end": 55.383,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "deci",
+   "start": 55.383,
+   "end": 55.669,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "nu",
+   "start": 55.669,
+   "end": 55.851,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "e",
+   "start": 55.851,
+   "end": 55.981,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "o",
+   "start": 55.981,
+   "end": 56.111,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "scumpire",
+   "start": 56.111,
+   "end": 56.604,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "exactă.",
+   "start": 56.604,
+   "end": 57.046,
+   "line": 11,
+   "who": "N"
+  },
+  {
+   "w": "Dar",
+   "start": 57.356,
+   "end": 57.595,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "lecția",
+   "start": 57.595,
+   "end": 57.994,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "rămâne:",
+   "start": 57.994,
+   "end": 58.446,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "același",
+   "start": 58.446,
+   "end": 58.897,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "Crăciun",
+   "start": 58.897,
+   "end": 59.349,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "costă",
+   "start": 59.349,
+   "end": 59.694,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "foarte",
+   "start": 59.694,
+   "end": 60.093,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "diferit,",
+   "start": 60.093,
+   "end": 60.598,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "după",
+   "start": 60.598,
+   "end": 60.89,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "marca",
+   "start": 60.89,
+   "end": 61.235,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "și",
+   "start": 61.235,
+   "end": 61.421,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "magazinul",
+   "start": 61.421,
+   "end": 61.979,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "pe",
+   "start": 61.979,
+   "end": 62.165,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "care",
+   "start": 62.165,
+   "end": 62.458,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "le",
+   "start": 62.458,
+   "end": 62.644,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "alegi.",
+   "start": 62.644,
+   "end": 63.042,
+   "line": 12,
+   "who": "N"
+  },
+  {
+   "w": "Fă",
+   "start": 63.502,
+   "end": 63.692,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "lista",
+   "start": 63.692,
+   "end": 64.045,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "acasă,",
+   "start": 64.045,
+   "end": 64.451,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "cu",
+   "start": 64.451,
+   "end": 64.641,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "cantități",
+   "start": 64.641,
+   "end": 65.211,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "exacte",
+   "start": 65.211,
+   "end": 65.617,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "pentru",
+   "start": 65.617,
+   "end": 66.024,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "câți",
+   "start": 66.024,
+   "end": 66.323,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "oameni",
+   "start": 66.323,
+   "end": 66.729,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "vin.",
+   "start": 66.729,
+   "end": 67.028,
+   "line": 13,
+   "who": "N"
+  },
+  {
+   "w": "Compară",
+   "start": 67.338,
+   "end": 67.813,
+   "line": 14,
+   "who": "N"
+  },
+  {
+   "w": "prețul",
+   "start": 67.813,
+   "end": 68.233,
+   "line": 14,
+   "who": "N"
+  },
+  {
+   "w": "pe",
+   "start": 68.233,
+   "end": 68.429,
+   "line": 14,
+   "who": "N"
+  },
+  {
+   "w": "kilogram,",
+   "start": 68.429,
+   "end": 69.017,
+   "line": 14,
+   "who": "N"
+  },
+  {
+   "w": "nu",
+   "start": 69.017,
+   "end": 69.213,
+   "line": 14,
+   "who": "N"
+  },
+  {
+   "w": "prețul",
+   "start": 69.213,
+   "end": 69.632,
+   "line": 14,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 69.632,
+   "end": 69.828,
+   "line": 14,
+   "who": "N"
+  },
+  {
+   "w": "pe",
+   "start": 69.828,
+   "end": 70.024,
+   "line": 14,
+   "who": "N"
+  },
+  {
+   "w": "ambalaj.",
+   "start": 70.024,
+   "end": 70.556,
+   "line": 14,
+   "who": "N"
+  },
+  {
+   "w": "Taie",
+   "start": 70.866,
+   "end": 71.151,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "întâi",
+   "start": 71.151,
+   "end": 71.487,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "din",
+   "start": 71.487,
+   "end": 71.721,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "ce",
+   "start": 71.721,
+   "end": 71.902,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "e",
+   "start": 71.902,
+   "end": 72.031,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "scump:",
+   "start": 72.031,
+   "end": 72.42,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "cozonac,",
+   "start": 72.42,
+   "end": 72.912,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "carne",
+   "start": 72.912,
+   "end": 73.249,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "și",
+   "start": 73.249,
+   "end": 73.43,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "băuturi.",
+   "start": 73.43,
+   "end": 73.922,
+   "line": 15,
+   "who": "N"
+  },
+  {
+   "w": "Și",
+   "start": 74.232,
+   "end": 74.415,
+   "line": 16,
+   "who": "N"
+  },
+  {
+   "w": "nu",
+   "start": 74.415,
+   "end": 74.598,
+   "line": 16,
+   "who": "N"
+  },
+  {
+   "w": "cumpăra",
+   "start": 74.598,
+   "end": 75.041,
+   "line": 16,
+   "who": "N"
+  },
+  {
+   "w": "din",
+   "start": 75.041,
+   "end": 75.276,
+   "line": 16,
+   "who": "N"
+  },
+  {
+   "w": "panică,",
+   "start": 75.276,
+   "end": 75.72,
+   "line": 16,
+   "who": "N"
+  },
+  {
+   "w": "în",
+   "start": 75.72,
+   "end": 75.903,
+   "line": 16,
+   "who": "N"
+  },
+  {
+   "w": "ultima",
+   "start": 75.903,
+   "end": 76.294,
+   "line": 16,
+   "who": "N"
+  },
+  {
+   "w": "zi.",
+   "start": 76.294,
+   "end": 76.529,
+   "line": 16,
+   "who": "N"
+  },
+  {
+   "w": "Trimite",
+   "start": 76.989,
+   "end": 77.434,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "asta",
+   "start": 77.434,
+   "end": 77.722,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "cuiva",
+   "start": 77.722,
+   "end": 78.063,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "care",
+   "start": 78.063,
+   "end": 78.351,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "face",
+   "start": 78.351,
+   "end": 78.638,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "cumpărăturile",
+   "start": 78.638,
+   "end": 79.398,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "de",
+   "start": 79.398,
+   "end": 79.581,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "Crăciun",
+   "start": 79.581,
+   "end": 80.026,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "și",
+   "start": 80.026,
+   "end": 80.209,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "urmărește",
+   "start": 80.209,
+   "end": 80.759,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "Bursel",
+   "start": 80.759,
+   "end": 81.152,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "TV.",
+   "start": 81.152,
+   "end": 81.388,
+   "line": 17,
+   "who": "N"
+  },
+  {
+   "w": "Pentru",
+   "start": 81.698,
+   "end": 82.086,
+   "line": 18,
+   "who": "N"
+  },
+  {
+   "w": "că,",
+   "start": 82.086,
+   "end": 82.319,
+   "line": 18,
+   "who": "N"
+  },
+  {
+   "w": "nu",
+   "start": 82.319,
+   "end": 82.5,
+   "line": 18,
+   "who": "N"
+  },
+  {
+   "w": "uita…",
+   "start": 82.5,
+   "end": 82.836,
+   "line": 18,
+   "who": "N"
+  }
+ ]
+}

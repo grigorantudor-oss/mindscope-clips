@@ -1,0 +1,21 @@
+# (display, spoken, rate, pitch, pause_after)
+S = [
+ ("Stai așa! Nu da scroll!", "Stai așa! Nu da scroll!", 185, 62, 0.15),
+ ("Aceeași masă de Crăciun, pentru 6 oameni, poate costa 482 de lei… sau 351.", "Aceeași masă de Crăciun, pentru șase oameni, poate costa patru sute optzeci și doi de lei, sau trei sute cincizeci și unu.", 165, 48, 0.35),
+ ("Diferența de 131 de lei nu vine din ce mănânci, ci din ce iei de pe raft.", "Diferența de o sută treizeci și unu de lei nu vine din ce mănânci, ci din ce iei de pe raft.", 165, 44, 0.35),
+ ("Financiarul a pus în coș 30 de produse pentru o masă de sărbători și a verificat prețurile pe 21 noiembrie.", "Financiarul a pus în coș treizeci de produse pentru o masă de sărbători, și a verificat prețurile pe douăzeci și unu noiembrie.", 165, 42, 0.3),
+ ("Cu produsele obișnuite, nota a ieșit 482 de lei. Cu variantele cele mai ieftine, doar 351.", "Cu produsele obișnuite, nota a ieșit patru sute optzeci și doi de lei. Cu variantele cele mai ieftine, doar trei sute cincizeci și unu.", 165, 44, 0.4),
+ ("Și stai, că acum vine partea ciudată.", "Și stai, că acum vine partea ciudată.", 160, 50, 0.4),
+ ("Pe o listă de 10 produse, carnea de porc a ieșit chiar mai ieftină decât anul trecut.", "Pe o listă de zece produse, carnea de porc a ieșit chiar mai ieftină decât anul trecut.", 165, 44, 0.3),
+ ("Vinovatul e cozonacul.", "Vinovatul e cozonacul.", 150, 52, 0.4),
+ ("Doi cozonaci au ajuns la aproape 59 de lei, cam dublu față de calculul de anul trecut.", "Doi cozonaci au ajuns la aproape cincizeci și nouă de lei, cam dublu față de calculul de anul trecut.", 165, 44, 0.3),
+ ("Dacă alegi altă variantă, de 33 de lei, rămân aproape 26 de lei în buzunarul tău. Dintr-un singur produs.", "Dacă alegi altă variantă, de treizeci și trei de lei, rămân aproape douăzeci și șase de lei în buzunarul tău. Dintr-un singur produs.", 165, 44, 0.35),
+ ("Atenție, prețurile de anul trecut sunt din alt magazin, deci nu e o scumpire exactă.", "Atenție, prețurile de anul trecut sunt din alt magazin, deci nu e o scumpire exactă.", 170, 40, 0.25),
+ ("Dar lecția rămâne: același Crăciun costă foarte diferit, după marca și magazinul pe care le alegi.", "Dar lecția rămâne: același Crăciun costă foarte diferit, după marca și magazinul pe care le alegi.", 165, 44, 0.4),
+ ("Fă lista acasă, cu cantități exacte pentru câți oameni vin.", "Fă lista acasă, cu cantități exacte pentru câți oameni vin.", 165, 44, 0.25),
+ ("Compară prețul pe kilogram, nu prețul de pe ambalaj.", "Compară prețul pe kilogram, nu prețul de pe ambalaj.", 165, 44, 0.25),
+ ("Taie întâi din ce e scump: cozonac, carne și băuturi.", "Taie întâi din ce e scump: cozonac, carne și băuturi.", 165, 44, 0.25),
+ ("Și nu cumpăra din panică, în ultima zi.", "Și nu cumpăra din panică, în ultima zi.", 160, 46, 0.4),
+ ("Trimite asta cuiva care face cumpărăturile de Crăciun și urmărește Bursel TV.", "Trimite asta cuiva care face cumpărăturile de Crăciun, și urmărește Bursel Tivi.", 165, 46, 0.25),
+ ("Pentru că, nu uita…", "Pentru că, nu uita,", 160, 46, 0.05),
+]

@@ -44,7 +44,7 @@ def build(D, look=False):
            '__CTA1__': S.get('cta1', 'FOLLOW'), '<i></i>YOU</div>': f"<i></i>{S.get('you', 'YOU')}</div>", '__CTA2__': S.get('cta2', 'for more'), '__KEYS__': S['keys'], '__TL__': S.get('tl', '')}
     for a, b in rep.items(): html = html.replace(a, b)
     if S.get('scene'):  # kit mode: clip scene -> extra worlds -> kit, all inline and in this order
-        eng = open(f"{D}/{S['scene']}").read() + '\n' + open(f'{LIB}/mascot.js').read() + '\n' + open(f'{LIB}/envs.js').read() + '\n' + open(f'{LIB}/kit3d.js').read()
+        eng = open(f"{D}/{S['scene']}").read() + '\n' + open(f'{LIB}/mascot.js').read() + '\n' + open(f'{LIB}/bear.js').read() + '\n' + open(f'{LIB}/envs.js').read() + '\n' + open(f'{LIB}/kit3d.js').read()
     else:
         eng = open(f'{LIB}/warm3d.js').read()
     # inline: the render compiler hoists external scripts, so the engine must sit after the keys script
