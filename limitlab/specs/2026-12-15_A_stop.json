@@ -1,0 +1,30 @@
+{
+ "format": "stop",
+ "theme": "ocean",
+ "seed": 9193,
+ "target": 3.14,
+ "title": [
+  [
+   [
+    "CAN YOU HIT PI?",
+    false
+   ]
+  ],
+  [
+   [
+    "EXACTLY ",
+    false
+   ],
+   [
+    "3.14",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Math fans, this one's for you. Pause the video at exactly three point one four.",
+  "ready": "Eyes on the numbers.",
+  "go": "Go go go!",
+  "outro": "Did you land on pi, or blow right past it? Drop your number below!"
+ }
+}

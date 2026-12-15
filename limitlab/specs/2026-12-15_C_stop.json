@@ -1,0 +1,30 @@
+{
+ "format": "stop",
+ "theme": "space",
+ "seed": 4501,
+ "target": 12.25,
+ "title": [
+  [
+   [
+    "CHRISTMAS CLOCK:",
+    false
+   ]
+  ],
+  [
+   [
+    "LAND ON ",
+    false
+   ],
+   [
+    "12.25",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Christmas is almost here. Stop the clock on twelve point two five, like December twenty-fifth.",
+  "ready": "Steady hands, holiday focus.",
+  "go": "Here it goes!",
+  "outro": "Did you hit Christmas Day, or miss it? Comment your number!"
+ }
+}

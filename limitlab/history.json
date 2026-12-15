@@ -287,7 +287,7 @@
  {
   "date": "2026-12-10",
   "slot": "A",
-  "publish_at": "2026-12-10T15:00:00+02:00",
+  "publish_at": "2026-12-15T11:25:00+02:00",
   "format": "hearing",
   "layout": null,
   "theme": "space",
@@ -305,9 +305,9 @@
    "high frequency sound test",
    "limit lab"
   ],
-  "video_id": null,
-  "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
+  "video_id": "zaVZiW_bolQ",
+  "status": "scheduled",
+  "note": "Uploaded 2026-12-15 (was pending: daily upload limit); publish time moved to 2026-12-15 11:25 Bucharest"
  },
  {
   "date": "2026-12-10",
@@ -332,7 +332,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-15; resets at midnight Pacific"
  },
  {
   "date": "2026-12-10",
@@ -357,7 +357,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-15; resets at midnight Pacific"
  },
  {
   "date": "2026-12-13",
@@ -382,7 +382,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-15; resets at midnight Pacific"
  },
  {
   "date": "2026-12-13",
@@ -407,7 +407,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-15; resets at midnight Pacific"
  },
  {
   "date": "2026-12-13",
@@ -432,7 +432,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-14; resets at midnight Pacific"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-15; resets at midnight Pacific"
  },
  {
   "date": "2026-12-14",
@@ -457,7 +457,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-14 by an older pending clip"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-15; resets at midnight Pacific"
  },
  {
   "date": "2026-12-14",
@@ -482,7 +482,7 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-14 by an older pending clip"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-15; resets at midnight Pacific"
  },
  {
   "date": "2026-12-14",
@@ -507,6 +507,81 @@
   ],
   "video_id": null,
   "status": "pending",
-  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-14 by an older pending clip"
+  "note": "Not uploaded yet: Windsor daily YouTube upload limit (1/day on the free team plan) used again on 2026-12-15; resets at midnight Pacific"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "A",
+  "publish_at": "2026-12-15T15:00:00+02:00",
+  "format": "stop",
+  "layout": null,
+  "theme": "ocean",
+  "target": 3.14,
+  "seed": 9193,
+  "spec": "specs/2026-12-15_A_stop.json",
+  "file": "clips/2026-12-15_A_stop.mp4",
+  "title": "Can You Hit Pi? Stop At Exactly 3.14 🥧 #shorts",
+  "description": "Pause the video at exactly 3.14 seconds, like the first digits of pi. One try, no rewinding!\nDid you hit pi or blow right past it? Comment your time below!\n\n#stopwatchchallenge #pichallenge #reactiontest #pausechallenge #shorts",
+  "tags": [
+   "stopwatch challenge",
+   "stop at 3.14",
+   "pi challenge",
+   "reaction time test",
+   "pause the video challenge",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending",
+  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-15 by an older pending clip"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "B",
+  "publish_at": "2026-12-15T19:00:00+02:00",
+  "format": "breath",
+  "layout": "line",
+  "theme": "sunset",
+  "target": null,
+  "seed": 8301,
+  "spec": "specs/2026-12-15_B_breath-line.json",
+  "file": "clips/2026-12-15_B_breath-line.mp4",
+  "title": "Pawn To King In One Breath? 👑 #shorts",
+  "description": "Take one deep breath and hold it while the ball drops: Pawn, Knight, Queen, King.\nWhich piece did you become? Tell me in the comments!\nFor fun only, not a medical test. Stop if you feel dizzy, and never practice breath holding in water.\n\n#holdyourbreath #breathchallenge #chess #challenge #shorts",
+  "tags": [
+   "hold your breath challenge",
+   "breath holding test",
+   "pawn to king",
+   "chess challenge",
+   "breath challenge",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending",
+  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-15 by an older pending clip"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "C",
+  "publish_at": "2026-12-15T23:00:00+02:00",
+  "format": "stop",
+  "layout": null,
+  "theme": "space",
+  "target": 12.25,
+  "seed": 4501,
+  "spec": "specs/2026-12-15_C_stop.json",
+  "file": "clips/2026-12-15_C_stop.mp4",
+  "title": "Christmas Clock: Land On 12.25 🎄 #shorts",
+  "description": "Stop the clock at exactly 12.25, like December 25th. One shot, no slow-mo!\nDid you land on Christmas Day or miss it? Comment your time below!\n\n#stopwatchchallenge #christmaschallenge #pausechallenge #reactiontest #shorts",
+  "tags": [
+   "stopwatch challenge",
+   "stop at 12.25",
+   "christmas challenge",
+   "pause the video challenge",
+   "reaction time test",
+   "limit lab"
+  ],
+  "video_id": null,
+  "status": "pending",
+  "note": "Not uploaded: Windsor daily YouTube upload limit (1/day) already used on 2026-12-15 by an older pending clip"
  }
 ]

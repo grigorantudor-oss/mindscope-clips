@@ -1,0 +1,47 @@
+{
+ "format": "breath",
+ "layout": "line",
+ "theme": "sunset",
+ "seed": 8301,
+ "title": [
+  [
+   [
+    "PAWN TO ",
+    false
+   ],
+   [
+    "KING",
+    true
+   ]
+  ],
+  [
+   [
+    "IN ONE BREATH?",
+    false
+   ]
+  ]
+ ],
+ "labels": [
+  "PAWN",
+  "KNIGHT",
+  "QUEEN",
+  "KING"
+ ],
+ "top_label": "YOUR MOVE",
+ "lines": {
+  "intro": "Pawn to king. How far can one breath take you?",
+  "deep": "Slow, deep breath in...",
+  "countdown": [
+   "Your move. Three!",
+   "Two!",
+   "One!"
+  ],
+  "hold": "Hold it. The board is yours.",
+  "stages": [
+   "Pawn! Every king starts here. Stay calm.",
+   "Knight! Nice moves, keep it relaxed.",
+   "Queen! Strong hold. Only keep going if you feel good.",
+   "King! Checkmate. Now breathe out and relax."
+  ]
+ }
+}
