@@ -60,6 +60,7 @@ window.SCENE_BUILD = function (K) {
   // longitudes are chosen so the town faces the camera when the Earth stops
   const front = -spinAt(T_STOP);
   const items = [];
+  const TS = 0.6;
   const put = (kind, dl, lat, batch, args) => { const o = mk[kind](...(args || [])); planet.add(o); items.push({ o, kind, lon: front + dl, lat, batch, seed: items.length }); };
   [[-0.55, 0.02, 0xf2e3c4, 0xb8452e], [-0.18, -0.04, 0xffd6a5, 0x3f6fd8], [0.22, 0.03, 0xe8f0ff, 0xd9363e], [0.6, -0.02, 0xfff0d0, 0x2f8a46]].forEach(([dl, la, c, rc]) => put('house', dl, la, 0, [c, rc]));
   [[-0.38, 0.08, 0xd9363e], [0.05, -0.09, 0x2d7ff9], [0.42, 0.09, 0xffb43b]].forEach(([dl, la, c]) => put('car', dl, la, 1, [c]));
@@ -68,19 +69,20 @@ window.SCENE_BUILD = function (K) {
   [[-0.62, 0.1], [0.68, -0.1]].forEach(([dl, la]) => put('lamp', dl, la, 2));
   // ocean waves along the coasts (world space, built at the stopped orientation)
   const waveM = clay(0x2f8fd8, 0.25, { transparent: true, opacity: 0.92 }), foamM = clay(0xffffff, 0.6);
-  const waves = [-0.95, -0.82, 0.86, 1.0, -1.1, 1.15].map((dl, i) => { const g = new THREE.Group(); S.add(g);
-    const crest = new THREE.Mesh(new THREE.TorusGeometry(0.26, 0.1, 10, 24, Math.PI), waveM); crest.rotation.y = Math.PI / 2; crest.castShadow = true; g.add(crest);
-    for (let k = 0; k < 6; k++) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.045, 8, 6), foamM); const a = (k / 5) * Math.PI; f.position.set(0, Math.sin(a) * 0.3, Math.cos(a) * 0.26); g.add(f); }
-    g.userData = { lon: dl, lat: (i % 2 ? 0.16 : -0.14) }; return g; });
+  const waves = [-0.5, -0.18, 0.14, 0.46, -0.34, 0.3].map((dl, i) => { const g = new THREE.Group(); planet.add(g);
+    const body = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.34, 0.62), waveM); body.position.y = 0.17; body.castShadow = true; g.add(body);
+    const crest = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.62, 18), waveM); crest.rotation.x = Math.PI / 2; crest.position.set(0.05, 0.36, 0); g.add(crest);
+    for (let k = 0; k < 7; k++) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), foamM); f.position.set(0.12 + 0.03 * Math.sin(k * 2.1), 0.43 + 0.03 * Math.cos(k * 1.7), -0.28 + k * 0.093); g.add(f); }
+    g.userData = { lon: dl, lat: (i < 4 ? (i % 2 ? 0.3 : -0.28) : (i % 2 ? -0.42 : 0.42)) }; return g; });
   // wind streaks racing east around the planet
-  const windG = new THREE.BufferGeometry(); const wn = 260; windG.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(wn * 3), 3));
-  const wind = new THREE.Points(windG, new THREE.PointsMaterial({ size: 0.09, map: dotTex, color: 0xe8f4ff, transparent: true, opacity: 0, depthWrite: false })); S.add(wind);
+  const windG = new THREE.BufferGeometry(); const wn = 520; windG.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(wn * 3), 3));
+  const wind = new THREE.Points(windG, new THREE.PointsMaterial({ size: 0.17, map: dotTex, color: 0xe8f4ff, transparent: true, opacity: 0, depthWrite: false })); S.add(wind);
   // dust when things are torn loose
   const dustG = new THREE.BufferGeometry(); const dn = 90; dustG.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(dn * 3), 3));
-  const dust = new THREE.Points(dustG, new THREE.PointsMaterial({ size: 0.12, map: dotTex, color: 0xd8c0a0, transparent: true, opacity: 0, depthWrite: false })); S.add(dust);
+  const dust = new THREE.Points(dustG, new THREE.PointsMaterial({ size: 0.12, map: dotTex, color: 0xd8c0a0, transparent: true, opacity: 0, depthWrite: false })); planet.add(dust);
   // ---------------- the North Pole: ice floe, the sign, Leo and Ava ----------------
-  const ice = new THREE.Mesh(new THREE.CylinderGeometry(1.15, 1.25, 0.12, 40), clay(0xf4fbff, 0.5)); ice.position.y = R - 0.02; ice.receiveShadow = true; S.add(ice);
-  const signG = new THREE.Group(); signG.position.set(0.98, R + 0.04, -0.35); S.add(signG);
+  const ice = new THREE.Mesh(new THREE.SphereGeometry(R * 1.012, 96, 24, 0, Math.PI * 2, 0, 0.5), clay(0xf4fbff, 0.45)); ice.receiveShadow = true; S.add(ice);
+  const signG = new THREE.Group(); signG.position.set(0.62, Math.sqrt((R * 1.012) ** 2 - 0.62 ** 2 - 0.3 ** 2) - 0.02, -0.3); signG.scale.setScalar(0.62); S.add(signG);
   const poleT = K.tex(64, 256, (x, w, h) => { for (let i = 0; i < 8; i++) { x.fillStyle = i % 2 ? '#ffffff' : '#e8353e'; x.fillRect(0, i * 32, w, 32); } });
   const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 1.3, 16), new THREE.MeshStandardMaterial({ map: poleT, roughness: 0.4 })); pole.position.y = 0.65; pole.castShadow = true; signG.add(pole);
   const ball = new THREE.Mesh(new THREE.SphereGeometry(0.08, 16, 12), clay(0xffd24a, 0.3)); ball.position.y = 1.33; signG.add(ball);
@@ -99,8 +101,8 @@ window.SCENE_BUILD = function (K) {
     update(t) {
       const ang = spinAt(t); planet.rotation.y = ang;
       const windK = val('wind', t, 0);
-      clouds.rotation.y = ang * 1.03 + t * 0.012 + windK * (t - 12) * 0.9 * 0; // clouds keep going when the ground stops
-      clouds.rotation.y = ang + (t > T_STOP ? (t - T_STOP) * W0 * 0.9 : 0) - (t > T_RS ? (t - T_RS) * W0 * 0.9 : 0) + windK * 0.0;
+      const off = (t > T_STOP ? Math.min(t, T_RS) - T_STOP : 0) * W0 * 0.9 * (t > T_RS ? 1 - Math.min(1, (t - T_RS) / 4) : 1);
+      clouds.rotation.y = ang + off;
       atm.position.set(0, 0, 0);
       eqRing.material.opacity = val('equator', t, 0); eqRing.visible = eqRing.material.opacity > 0.01;
       eqRing.scale.setScalar(1);
@@ -116,13 +118,12 @@ window.SCENE_BUILD = function (K) {
         if (t < flyT || respawn > 0.5) {
           if (o.parent !== planet) planet.add(o);
           o.position.copy(surf(it.lon, it.lat)); orientAt(o, it.lon, it.lat); o.visible = true;
-          const sc = respawn > 0.5 ? Math.max(0.001, Math.min(1, (val('respawnT', t, 0) - it.seed * 0.03) * 3)) : 1; o.scale.setScalar(sc);
+          const sc = respawn > 0.5 && it.batch > 0 ? Math.max(0.001, Math.min(1, (val('respawnT', t, 0) - it.seed * 0.03) * 3)) : 1; o.scale.setScalar(sc * TS);
           if (roof) { roof.position.set(0, 0.36, 0); roof.rotation.set(0, Math.PI / 4, 0); roof.visible = true; if (roof.parent !== o) o.add(roof); }
           if (roof && t > T_RS && respawn < 0.5) {   // hit a second time: the roof stays behind as the ground starts again
             const s2 = t - T_RS; const lonW = it.lon + spinAt(T_RS); // world longitude at the restart
-            const base = surf(lonW, it.lat, 0.36 + 0.9 * s2 + 0.4 * s2 * s2);
-            const local = planet.worldToLocal(base.clone());
-            roof.position.copy(o.worldToLocal(planet.localToWorld(local.clone())));
+            const base = surf(lonW, it.lat, 0.22 + 0.9 * s2 + 0.4 * s2 * s2);
+            o.updateMatrixWorld(true); roof.position.copy(o.worldToLocal(base.clone()));
             roof.rotation.set(s2 * 3 + it.seed, Math.PI / 4 + s2 * 5, s2 * 2);
             roof.visible = s2 < 2.2;
           }
@@ -132,20 +133,17 @@ window.SCENE_BUILD = function (K) {
         const s = t - flyT, lonW = it.lon + spinAt(flyT);
         const e = V3(Math.cos(lonW), 0, -Math.sin(lonW)), n = surf(lonW, it.lat).normalize();
         const p0 = surf(lonW, it.lat);
-        const pos = p0.clone().addScaledVector(e, (2.2 + hash(it.seed) * 1.2) * s).addScaledVector(n, (0.25 + 0.5 * hash(it.seed + 9)) * s + 0.4 * s * s);
+        const pos = p0.clone().addScaledVector(e, (2.0 + hash(it.seed) * 1.0) * s).addScaledVector(n, (0.06 + 0.1 * hash(it.seed + 9)) * s + 0.12 * s * s);
         if (o.parent === planet) { planet.remove(o); S.add(o); }
-        o.position.copy(pos); o.rotation.set(s * (3 + it.seed % 3), s * (2 + it.seed % 2), s * 4 * (it.seed % 2 ? 1 : -1)); o.visible = s < 2.4; o.scale.setScalar(1);
+        o.position.copy(pos); o.rotation.set(s * (3 + it.seed % 3), s * (2 + it.seed % 2), s * 4 * (it.seed % 2 ? 1 : -1)); o.visible = s < 2.4; o.scale.setScalar(TS);
       });
       // ---- waves on the coasts
       const wv = val('waves', t, 0);
-      waves.forEach((g, i) => { const lonW = g.userData.lon + spinAt(T_STOP) + (front + spinAt(T_STOP)) * 0, lat = g.userData.lat;
-        const k = Math.max(0, Math.min(1, wv * 1.4 - i * 0.07)), crash = val('crash', t, 0);
-        const lw = front + g.userData.lon + spinAt(Math.min(t, T_STOP));
-        const e = V3(Math.cos(lw + ang - spinAt(Math.min(t, T_STOP)) ), 0, 0);
-        const p = surf(lw + (ang - spinAt(Math.min(t, T_STOP))) + 0.18 * k, lat, 0.02);
-        g.position.copy(p); orientAt(g, lw + (ang - spinAt(Math.min(t, T_STOP))), lat);
-        g.scale.set(1, Math.max(0.001, k * (1 - 0.6 * crash)), Math.max(0.001, k));
-        g.rotateOnAxis(V3(0, 0, 1), -crash * 1.1);
+      waves.forEach((g, i) => {
+        const k = Math.max(0, Math.min(1, wv * 1.4 - i * 0.07)), crash = val('crash', t, 0), lon = front + g.userData.lon, lat = g.userData.lat;
+        g.position.copy(surf(lon + 0.16 * k, lat, 0.02)); orientAt(g, lon + 0.16 * k, lat);
+        g.scale.set(1, Math.max(0.001, k * (1 - 0.55 * crash)), Math.max(0.001, k));
+        g.rotateOnAxis(V3(0, 0, 1), -crash * 1.0);
         g.visible = k > 0.01; });
       // ---- wind streaks
       { const a = windG.attributes.position.array;
@@ -154,22 +152,21 @@ window.SCENE_BUILD = function (K) {
         windG.attributes.position.needsUpdate = true; wind.material.opacity = 0.85 * windK; wind.visible = windK > 0.01; }
       // ---- dust bursts when things tear loose (stop, second batch, restart)
       { const a = dustG.attributes.position.array; let op = 0;
-        [T_STOP, T_FLY2, T_RS].forEach((T0, b) => { const s = t - T0; if (s < 0 || s > 1.6) return; op = Math.max(op, 1 - s / 1.6);
-          for (let i = b * 30; i < b * 30 + 30; i++) { const lonW = front + (hash(i) - 0.5) * 1.6 + spinAt(Math.min(t, T0)) + (b === 2 ? spinAt(t) - spinAt(T_RS) : 0) * 0;
-            const lw = front + (hash(i) - 0.5) * 1.6 + spinAt(T_STOP); const n = surf(lw, (hash(i + 5) - 0.5) * 0.3).normalize();
-            const p = surf(lw, (hash(i + 5) - 0.5) * 0.3).addScaledVector(n, 0.05 + s * (0.3 + 0.4 * hash(i + 9))).addScaledVector(V3(Math.cos(lw), 0, -Math.sin(lw)), s * 0.6);
+        [T_STOP, T_FLY2, T_RS].forEach((T0, b) => { const sd = t - T0; if (sd < 0 || sd > 1.6) return; op = Math.max(op, 1 - sd / 1.6);
+          for (let i = b * 30; i < b * 30 + 30; i++) { const lw = front + (hash(i) - 0.5) * 1.6, la = (hash(i + 5) - 0.5) * 0.3;
+            const n = surf(lw, la).normalize(), p = surf(lw, la).addScaledVector(n, 0.05 + sd * (0.3 + 0.4 * hash(i + 9))).addScaledVector(V3(Math.cos(lw), 0, -Math.sin(lw)), sd * 0.6);
             a[i * 3] = p.x; a[i * 3 + 1] = p.y; a[i * 3 + 2] = p.z; } });
         dustG.attributes.position.needsUpdate = true; dust.material.opacity = 0.8 * op; dust.visible = op > 0.01; }
       // ---- Leo and Ava on the pole
-      const yTop = R + 0.04;
+      const HS = 0.5, HX = 0.3, yTop = Math.sqrt((R * 1.012) ** 2 - HX * HX) - 0.01;
       const wob = 0.09 * jolt * Math.sin(t * 40);
       const lg = D.blend(null, val('l_ask', t, 0) > 0.01 ? D.G.explain(t) : null, val('l_ask', t, 0));
       const lg2 = val('l_head', t, 0) > 0.01 ? D.blend(lg, D.G.head(), val('l_head', t, 0)) : lg;
-      D.pose(D.leo, t, { x: -0.42, y: yTop, z: 0.05, ry: 0.32 + val('l_turn', t, 0), look: val('l_look', t, 0), tilt: wob + val('l_tilt', t, 0), lean: 0.05 * val('l_lean', t, 0), mood: val('l_wow', t, 0) > 0.5 ? 'wow' : undefined, hand: lg2.hand, pole: lg2.pole });
+      D.pose(D.leo, t, { x: -HX, y: yTop, z: 0.05, scale: HS, ry: 0.32 + val('l_turn', t, 0), look: val('l_look', t, 0), tilt: wob + val('l_tilt', t, 0), lean: 0.05 * val('l_lean', t, 0), mood: val('l_wow', t, 0) > 0.5 ? 'wow' : undefined, hand: lg2.hand, pole: lg2.pole });
       const ag = D.blend(null, val('a_point', t, 0) > 0.01 ? D.G.point(1, -0.55) : (val('a_exp', t, 0) > 0.01 ? D.G.explain(t) : null), Math.max(val('a_point', t, 0), val('a_exp', t, 0)));
-      D.pose(D.ava, t, { x: 0.42, y: yTop, z: 0.05, ry: -0.32 + val('a_turn', t, 0), look: val('a_look', t, 0), tilt: -wob, mood: undefined, hand: ag.hand, pole: ag.pole });
+      D.pose(D.ava, t, { x: HX, y: yTop, z: 0.05, scale: HS, ry: -0.32 + val('a_turn', t, 0), look: val('a_look', t, 0), tilt: -wob, mood: undefined, hand: ag.hand, pole: ag.pole });
       // anchors for labels
-      A.equator.copy(surf(0, 0)); A.pole.copy(T2W(signG, V3(0, 1.0, 0))); A.leo.copy(V3(-0.42, yTop + 1.7, 0.3)); A.ava.copy(V3(0.42, yTop + 1.7, 0.3)); A.wave.copy(surf(0.9, 0.1));
+      A.equator.copy(surf(0, 0)); signG.updateMatrixWorld(true); A.pole.copy(T2W(signG, V3(0, 1.0, 0))); A.leo.copy(V3(-HX, yTop + 0.95, 0.15)); A.ava.copy(V3(HX, yTop + 0.95, 0.15)); A.wave.copy(surf(0.9, 0.1));
     }
   };
 };

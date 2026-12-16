@@ -1,0 +1,96 @@
+{
+ "duration": 31.268,
+ "lines": [
+  {
+   "i": 1,
+   "who": "P",
+   "text": "What if all of Earth's history fit into a single day?",
+   "start": 0.0,
+   "end": 2.585
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "Earth forms at midnight. Today is the next midnight.",
+   "start": 2.935,
+   "end": 5.883
+  },
+  {
+   "i": 3,
+   "who": "P",
+   "text": "So when does life show up?",
+   "start": 6.183,
+   "end": 7.422
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Before four in the morning. Just tiny cells.",
+   "start": 7.722,
+   "end": 10.181
+  },
+  {
+   "i": 5,
+   "who": "P",
+   "text": "And oxygen?",
+   "start": 10.531,
+   "end": 11.355
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Around noon. But animals don't arrive until after eight at night.",
+   "start": 11.655,
+   "end": 15.326
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "When do the dinosaurs come in?",
+   "start": 15.676,
+   "end": 17.116
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "About a quarter to eleven. They're gone by twenty to twelve.",
+   "start": 17.416,
+   "end": 20.581
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "Wait, so where are we?",
+   "start": 20.931,
+   "end": 21.947
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "Humans show up six seconds before midnight.",
+   "start": 22.247,
+   "end": 24.464
+  },
+  {
+   "i": 11,
+   "who": "P",
+   "text": "Six seconds?",
+   "start": 24.864,
+   "end": 25.678
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "And everything we ever wrote down fits in the last tenth of a second.",
+   "start": 25.978,
+   "end": 29.576
+  },
+  {
+   "i": 13,
+   "who": "P",
+   "text": "Okay. Run it again...",
+   "start": 29.976,
+   "end": 31.118
+  }
+ ]
+}

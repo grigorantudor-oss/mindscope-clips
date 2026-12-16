@@ -1,0 +1,96 @@
+{
+ "duration": 36.573,
+ "lines": [
+  {
+   "i": 1,
+   "who": "P",
+   "text": "What if it didn't stop raining for ten years?",
+   "start": 0.0,
+   "end": 2.109
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "The sky would run dry first. All the water in the air is only about an inch of rain.",
+   "start": 2.459,
+   "end": 7.374
+  },
+  {
+   "i": 3,
+   "who": "P",
+   "text": "An inch? That's it?",
+   "start": 7.724,
+   "end": 8.652
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "That's it. And it only stays up there for about nine days.",
+   "start": 8.952,
+   "end": 11.919
+  },
+  {
+   "i": 5,
+   "who": "P",
+   "text": "So how could it rain for ten years?",
+   "start": 12.269,
+   "end": 13.938
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "The oceans would have to keep refilling the clouds. And Earth has done something like this before.",
+   "start": 14.238,
+   "end": 19.369
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "Wait, when?",
+   "start": 19.719,
+   "end": 20.407
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "About two hundred thirty-four million years ago. It got much rainier for one to two million years.",
+   "start": 20.707,
+   "end": 26.355
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "And what happened?",
+   "start": 26.705,
+   "end": 27.591
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "That's when the dinosaurs started taking over.",
+   "start": 27.891,
+   "end": 30.08
+  },
+  {
+   "i": 11,
+   "who": "P",
+   "text": "So rain made the dinosaurs?",
+   "start": 30.43,
+   "end": 31.868
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "It helped. Compared to that, ten years is nothing.",
+   "start": 32.168,
+   "end": 34.801
+  },
+  {
+   "i": 13,
+   "who": "P",
+   "text": "Okay, but picture it...",
+   "start": 35.201,
+   "end": 36.423
+  }
+ ]
+}

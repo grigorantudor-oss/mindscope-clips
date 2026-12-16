@@ -1,0 +1,770 @@
+{
+"duration": 31.268,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if all of Earth's history fit into a single day?",
+"start": 0.0,
+"end": 2.585
+},
+{
+"i": 2,
+"who": "N",
+"text": "Earth forms at midnight. Today is the next midnight.",
+"start": 2.935,
+"end": 5.883
+},
+{
+"i": 3,
+"who": "P",
+"text": "So when does life show up?",
+"start": 6.183,
+"end": 7.422
+},
+{
+"i": 4,
+"who": "N",
+"text": "Before four in the morning. Just tiny cells.",
+"start": 7.722,
+"end": 10.181
+},
+{
+"i": 5,
+"who": "P",
+"text": "And oxygen?",
+"start": 10.531,
+"end": 11.355
+},
+{
+"i": 6,
+"who": "N",
+"text": "Around noon. But animals don't arrive until after eight at night.",
+"start": 11.655,
+"end": 15.326
+},
+{
+"i": 7,
+"who": "P",
+"text": "When do the dinosaurs come in?",
+"start": 15.676,
+"end": 17.116
+},
+{
+"i": 8,
+"who": "N",
+"text": "About a quarter to eleven. They're gone by twenty to twelve.",
+"start": 17.416,
+"end": 20.581
+},
+{
+"i": 9,
+"who": "P",
+"text": "Wait, so where are we?",
+"start": 20.931,
+"end": 21.947
+},
+{
+"i": 10,
+"who": "N",
+"text": "Humans show up six seconds before midnight.",
+"start": 22.247,
+"end": 24.464
+},
+{
+"i": 11,
+"who": "P",
+"text": "Six seconds?",
+"start": 24.864,
+"end": 25.678
+},
+{
+"i": 12,
+"who": "N",
+"text": "And everything we ever wrote down fits in the last tenth of a second.",
+"start": 25.978,
+"end": 29.576
+},
+{
+"i": 13,
+"who": "P",
+"text": "Okay. Run it again...",
+"start": 29.976,
+"end": 31.118
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.12,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.12,
+"end": 0.24,
+"line": 1,
+"who": "P"
+},
+{
+"w": "all",
+"start": 0.24,
+"end": 0.46,
+"line": 1,
+"who": "P"
+},
+{
+"w": "of",
+"start": 0.46,
+"end": 0.55,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Earth's",
+"start": 0.55,
+"end": 0.83,
+"line": 1,
+"who": "P"
+},
+{
+"w": "history",
+"start": 0.83,
+"end": 1.21,
+"line": 1,
+"who": "P"
+},
+{
+"w": "fit",
+"start": 1.21,
+"end": 1.48,
+"line": 1,
+"who": "P"
+},
+{
+"w": "into",
+"start": 1.48,
+"end": 1.7,
+"line": 1,
+"who": "P"
+},
+{
+"w": "a",
+"start": 1.7,
+"end": 1.73,
+"line": 1,
+"who": "P"
+},
+{
+"w": "single",
+"start": 1.73,
+"end": 2.15,
+"line": 1,
+"who": "P"
+},
+{
+"w": "day?",
+"start": 2.15,
+"end": 2.55,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Earth",
+"start": 2.935,
+"end": 3.195,
+"line": 2,
+"who": "N"
+},
+{
+"w": "forms",
+"start": 3.195,
+"end": 3.525,
+"line": 2,
+"who": "N"
+},
+{
+"w": "at",
+"start": 3.525,
+"end": 3.585,
+"line": 2,
+"who": "N"
+},
+{
+"w": "midnight.",
+"start": 3.585,
+"end": 4.095,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Today",
+"start": 4.355,
+"end": 4.805,
+"line": 2,
+"who": "N"
+},
+{
+"w": "is",
+"start": 4.805,
+"end": 4.955,
+"line": 2,
+"who": "N"
+},
+{
+"w": "the",
+"start": 4.955,
+"end": 5.035,
+"line": 2,
+"who": "N"
+},
+{
+"w": "next",
+"start": 5.035,
+"end": 5.335,
+"line": 2,
+"who": "N"
+},
+{
+"w": "midnight.",
+"start": 5.335,
+"end": 5.835,
+"line": 2,
+"who": "N"
+},
+{
+"w": "So",
+"start": 6.193,
+"end": 6.303,
+"line": 3,
+"who": "P"
+},
+{
+"w": "when",
+"start": 6.303,
+"end": 6.413,
+"line": 3,
+"who": "P"
+},
+{
+"w": "does",
+"start": 6.413,
+"end": 6.543,
+"line": 3,
+"who": "P"
+},
+{
+"w": "life",
+"start": 6.543,
+"end": 6.783,
+"line": 3,
+"who": "P"
+},
+{
+"w": "show",
+"start": 6.783,
+"end": 7.053,
+"line": 3,
+"who": "P"
+},
+{
+"w": "up?",
+"start": 7.053,
+"end": 7.303,
+"line": 3,
+"who": "P"
+},
+{
+"w": "Before",
+"start": 7.672,
+"end": 8.002,
+"line": 4,
+"who": "N"
+},
+{
+"w": "four",
+"start": 8.002,
+"end": 8.262,
+"line": 4,
+"who": "N"
+},
+{
+"w": "in",
+"start": 8.262,
+"end": 8.352,
+"line": 4,
+"who": "N"
+},
+{
+"w": "the",
+"start": 8.352,
+"end": 8.412,
+"line": 4,
+"who": "N"
+},
+{
+"w": "morning.",
+"start": 8.412,
+"end": 8.872,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Just",
+"start": 9.092,
+"end": 9.292,
+"line": 4,
+"who": "N"
+},
+{
+"w": "tiny",
+"start": 9.292,
+"end": 9.622,
+"line": 4,
+"who": "N"
+},
+{
+"w": "cells.",
+"start": 9.622,
+"end": 10.132,
+"line": 4,
+"who": "N"
+},
+{
+"w": "And",
+"start": 10.481,
+"end": 10.631,
+"line": 5,
+"who": "P"
+},
+{
+"w": "oxygen?",
+"start": 10.631,
+"end": 11.281,
+"line": 5,
+"who": "P"
+},
+{
+"w": "Around",
+"start": 11.665,
+"end": 11.975,
+"line": 6,
+"who": "N"
+},
+{
+"w": "noon.",
+"start": 11.975,
+"end": 12.375,
+"line": 6,
+"who": "N"
+},
+{
+"w": "But",
+"start": 12.745,
+"end": 12.885,
+"line": 6,
+"who": "N"
+},
+{
+"w": "animals",
+"start": 12.885,
+"end": 13.345,
+"line": 6,
+"who": "N"
+},
+{
+"w": "don't",
+"start": 13.345,
+"end": 13.555,
+"line": 6,
+"who": "N"
+},
+{
+"w": "arrive",
+"start": 13.555,
+"end": 13.985,
+"line": 6,
+"who": "N"
+},
+{
+"w": "until",
+"start": 13.985,
+"end": 14.285,
+"line": 6,
+"who": "N"
+},
+{
+"w": "after",
+"start": 14.285,
+"end": 14.635,
+"line": 6,
+"who": "N"
+},
+{
+"w": "eight",
+"start": 14.635,
+"end": 14.815,
+"line": 6,
+"who": "N"
+},
+{
+"w": "at",
+"start": 14.815,
+"end": 14.885,
+"line": 6,
+"who": "N"
+},
+{
+"w": "night.",
+"start": 14.885,
+"end": 15.285,
+"line": 6,
+"who": "N"
+},
+{
+"w": "When",
+"start": 15.676,
+"end": 15.786,
+"line": 7,
+"who": "P"
+},
+{
+"w": "do",
+"start": 15.786,
+"end": 15.896,
+"line": 7,
+"who": "P"
+},
+{
+"w": "the",
+"start": 15.896,
+"end": 15.986,
+"line": 7,
+"who": "P"
+},
+{
+"w": "dinosaurs",
+"start": 15.986,
+"end": 16.536,
+"line": 7,
+"who": "P"
+},
+{
+"w": "come",
+"start": 16.536,
+"end": 16.776,
+"line": 7,
+"who": "P"
+},
+{
+"w": "in?",
+"start": 16.776,
+"end": 17.016,
+"line": 7,
+"who": "P"
+},
+{
+"w": "About",
+"start": 17.436,
+"end": 17.636,
+"line": 8,
+"who": "N"
+},
+{
+"w": "a",
+"start": 17.636,
+"end": 17.676,
+"line": 8,
+"who": "N"
+},
+{
+"w": "quarter",
+"start": 17.676,
+"end": 18.016,
+"line": 8,
+"who": "N"
+},
+{
+"w": "to",
+"start": 18.016,
+"end": 18.166,
+"line": 8,
+"who": "N"
+},
+{
+"w": "eleven.",
+"start": 18.166,
+"end": 18.676,
+"line": 8,
+"who": "N"
+},
+{
+"w": "They're",
+"start": 18.956,
+"end": 19.126,
+"line": 8,
+"who": "N"
+},
+{
+"w": "gone",
+"start": 19.126,
+"end": 19.436,
+"line": 8,
+"who": "N"
+},
+{
+"w": "by",
+"start": 19.436,
+"end": 19.606,
+"line": 8,
+"who": "N"
+},
+{
+"w": "twenty",
+"start": 19.606,
+"end": 19.946,
+"line": 8,
+"who": "N"
+},
+{
+"w": "to",
+"start": 19.946,
+"end": 20.026,
+"line": 8,
+"who": "N"
+},
+{
+"w": "twelve.",
+"start": 20.026,
+"end": 20.526,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Wait,",
+"start": 20.941,
+"end": 21.161,
+"line": 9,
+"who": "P"
+},
+{
+"w": "so",
+"start": 21.161,
+"end": 21.311,
+"line": 9,
+"who": "P"
+},
+{
+"w": "where",
+"start": 21.311,
+"end": 21.491,
+"line": 9,
+"who": "P"
+},
+{
+"w": "are",
+"start": 21.491,
+"end": 21.521,
+"line": 9,
+"who": "P"
+},
+{
+"w": "we?",
+"start": 21.521,
+"end": 21.831,
+"line": 9,
+"who": "P"
+},
+{
+"w": "Humans",
+"start": 22.257,
+"end": 22.667,
+"line": 10,
+"who": "N"
+},
+{
+"w": "show",
+"start": 22.667,
+"end": 22.897,
+"line": 10,
+"who": "N"
+},
+{
+"w": "up",
+"start": 22.897,
+"end": 23.017,
+"line": 10,
+"who": "N"
+},
+{
+"w": "six",
+"start": 23.017,
+"end": 23.347,
+"line": 10,
+"who": "N"
+},
+{
+"w": "seconds",
+"start": 23.347,
+"end": 23.697,
+"line": 10,
+"who": "N"
+},
+{
+"w": "before",
+"start": 23.697,
+"end": 23.937,
+"line": 10,
+"who": "N"
+},
+{
+"w": "midnight.",
+"start": 23.937,
+"end": 24.427,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Six",
+"start": 24.874,
+"end": 25.104,
+"line": 11,
+"who": "P"
+},
+{
+"w": "seconds?",
+"start": 25.104,
+"end": 25.604,
+"line": 11,
+"who": "P"
+},
+{
+"w": "And",
+"start": 25.928,
+"end": 26.098,
+"line": 12,
+"who": "N"
+},
+{
+"w": "everything",
+"start": 26.098,
+"end": 26.648,
+"line": 12,
+"who": "N"
+},
+{
+"w": "we",
+"start": 26.648,
+"end": 26.788,
+"line": 12,
+"who": "N"
+},
+{
+"w": "ever",
+"start": 26.788,
+"end": 27.008,
+"line": 12,
+"who": "N"
+},
+{
+"w": "wrote",
+"start": 27.008,
+"end": 27.218,
+"line": 12,
+"who": "N"
+},
+{
+"w": "down",
+"start": 27.218,
+"end": 27.498,
+"line": 12,
+"who": "N"
+},
+{
+"w": "fits",
+"start": 27.498,
+"end": 28.008,
+"line": 12,
+"who": "N"
+},
+{
+"w": "in",
+"start": 28.128,
+"end": 28.228,
+"line": 12,
+"who": "N"
+},
+{
+"w": "the",
+"start": 28.228,
+"end": 28.298,
+"line": 12,
+"who": "N"
+},
+{
+"w": "last",
+"start": 28.298,
+"end": 28.658,
+"line": 12,
+"who": "N"
+},
+{
+"w": "tenth",
+"start": 28.658,
+"end": 28.918,
+"line": 12,
+"who": "N"
+},
+{
+"w": "of",
+"start": 28.918,
+"end": 28.998,
+"line": 12,
+"who": "N"
+},
+{
+"w": "a",
+"start": 28.998,
+"end": 29.028,
+"line": 12,
+"who": "N"
+},
+{
+"w": "second.",
+"start": 29.028,
+"end": 29.528,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Okay.",
+"start": 29.986,
+"end": 30.286,
+"line": 13,
+"who": "P"
+},
+{
+"w": "Run",
+"start": 30.286,
+"end": 30.536,
+"line": 13,
+"who": "P"
+},
+{
+"w": "it",
+"start": 30.536,
+"end": 30.616,
+"line": 13,
+"who": "P"
+},
+{
+"w": "again...",
+"start": 30.616,
+"end": 31.016,
+"line": 13,
+"who": "P"
+}
+]
+}

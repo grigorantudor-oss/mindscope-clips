@@ -1,0 +1,16 @@
+{"voices": {"N": {"mix": {"af_heart": 1.0}, "speed": 1.0}, "P": {"mix": {"am_puck": 1.0}, "speed": 1.0, "gain": 0.95}},
+ "lines": [
+  {"who": "P", "text": "What if all of Earth's history fit into a single day?", "pause": 0.35},
+  {"who": "N", "text": "Earth forms at midnight. Today is the next midnight.", "pause": 0.3},
+  {"who": "P", "text": "So when does life show up?", "pause": 0.3},
+  {"who": "N", "text": "Before four in the morning. Just tiny cells.", "pause": 0.35},
+  {"who": "P", "text": "And oxygen?", "pause": 0.3},
+  {"who": "N", "text": "Around noon. But animals don't arrive until after eight at night.", "pause": 0.35},
+  {"who": "P", "text": "When do the dinosaurs come in?", "pause": 0.3},
+  {"who": "N", "text": "About a quarter to eleven. They're gone by twenty to twelve.", "pause": 0.35},
+  {"who": "P", "text": "Wait, so where are we?", "pause": 0.3},
+  {"who": "N", "text": "Humans show up six seconds before midnight.", "pause": 0.4},
+  {"who": "P", "text": "Six seconds?", "pause": 0.3},
+  {"who": "N", "text": "And everything we ever wrote down fits in the last tenth of a second.", "pause": 0.4},
+  {"who": "P", "text": "Okay. Run it again...", "pause": 0.15}
+ ]}

@@ -1,0 +1,16 @@
+{"voices": {"N": {"mix": {"af_heart": 1.0}, "speed": 1.0}, "P": {"mix": {"am_puck": 1.0}, "speed": 1.0, "gain": 0.95}},
+ "lines": [
+  {"who": "P", "text": "What if it didn't stop raining for ten years?", "pause": 0.35},
+  {"who": "N", "text": "The sky would run dry first. All the water in the air is only about an inch of rain.", "pause": 0.35},
+  {"who": "P", "text": "An inch? That's it?", "pause": 0.3},
+  {"who": "N", "text": "That's it. And it only stays up there for about nine days.", "pause": 0.35},
+  {"who": "P", "text": "So how could it rain for ten years?", "pause": 0.3},
+  {"who": "N", "text": "The oceans would have to keep refilling the clouds. And Earth has done something like this before.", "pause": 0.35},
+  {"who": "P", "text": "Wait, when?", "pause": 0.3},
+  {"who": "N", "text": "About two hundred thirty-four million years ago. It got much rainier for one to two million years.", "pause": 0.35},
+  {"who": "P", "text": "And what happened?", "pause": 0.3},
+  {"who": "N", "text": "That's when the dinosaurs started taking over.", "pause": 0.35},
+  {"who": "P", "text": "So rain made the dinosaurs?", "pause": 0.3},
+  {"who": "N", "text": "It helped. Compared to that, ten years is nothing.", "pause": 0.4},
+  {"who": "P", "text": "Okay, but picture it...", "pause": 0.15}
+ ]}

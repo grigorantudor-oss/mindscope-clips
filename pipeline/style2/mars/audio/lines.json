@@ -1,0 +1,96 @@
+{
+ "duration": 34.408,
+ "lines": [
+  {
+   "i": 1,
+   "who": "P",
+   "text": "What if all eight billion of us moved to Mars?",
+   "start": 0.0,
+   "end": 2.223
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "First, the ride. At a hundred people per rocket, that's eighty million launches.",
+   "start": 2.573,
+   "end": 6.983
+  },
+  {
+   "i": 3,
+   "who": "P",
+   "text": "And how long is the flight?",
+   "start": 7.333,
+   "end": 8.485
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "About seven months. And you can only leave every twenty-six months.",
+   "start": 8.785,
+   "end": 12.409
+  },
+  {
+   "i": 5,
+   "who": "P",
+   "text": "Okay, we land. Then what?",
+   "start": 12.759,
+   "end": 14.049
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "You'd weigh a bit more than a third of what you do now.",
+   "start": 14.349,
+   "end": 16.65
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "That sounds fun.",
+   "start": 16.95,
+   "end": 17.842
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "Until you take off your helmet. The air is less than one percent as thick as ours.",
+   "start": 18.142,
+   "end": 22.766
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "So I couldn't breathe?",
+   "start": 23.116,
+   "end": 24.135
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "Worse. The water on your tongue and in your eyes would start to boil.",
+   "start": 24.435,
+   "end": 27.906
+  },
+  {
+   "i": 11,
+   "who": "P",
+   "text": "And the weather?",
+   "start": 28.256,
+   "end": 28.969
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "Around minus sixty degrees Celsius, on an average day.",
+   "start": 29.269,
+   "end": 32.635
+  },
+  {
+   "i": 13,
+   "who": "P",
+   "text": "So, who's packing first?",
+   "start": 33.035,
+   "end": 34.258
+  }
+ ]
+}

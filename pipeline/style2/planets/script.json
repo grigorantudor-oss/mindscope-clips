@@ -1,0 +1,16 @@
+{"voices": {"N": {"mix": {"af_heart": 1.0}, "speed": 1.0}, "P": {"mix": {"am_puck": 1.0}, "speed": 1.0, "gain": 0.95}},
+ "lines": [
+  {"who": "P", "text": "What would happen if all the planets crashed together at once?", "pause": 0.35},
+  {"who": "N", "text": "You'd get one giant planet.", "pause": 0.3},
+  {"who": "P", "text": "Big enough to be a star?", "pause": 0.3},
+  {"who": "N", "text": "Not even close. All the planets together are less than one and a half Jupiters.", "pause": 0.35},
+  {"who": "P", "text": "And a star needs how many?", "pause": 0.3},
+  {"who": "N", "text": "About eighty.", "pause": 0.4},
+  {"who": "P", "text": "So how big would it be?", "pause": 0.3},
+  {"who": "N", "text": "Almost exactly the size of Jupiter.", "pause": 0.35},
+  {"who": "P", "text": "Wait, why not bigger?", "pause": 0.3},
+  {"who": "N", "text": "Gas giants that heavy just squeeze themselves tighter.", "pause": 0.35},
+  {"who": "P", "text": "And the Sun?", "pause": 0.3},
+  {"who": "N", "text": "It wouldn't even notice. It's still over seven hundred times heavier.", "pause": 0.4},
+  {"who": "P", "text": "Okay, but seriously...", "pause": 0.15}
+ ]}

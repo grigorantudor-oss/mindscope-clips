@@ -1,0 +1,96 @@
+{
+ "duration": 28.597,
+ "lines": [
+  {
+   "i": 1,
+   "who": "P",
+   "text": "What would happen if all the planets crashed together at once?",
+   "start": 0.0,
+   "end": 2.798
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "You'd get one giant planet.",
+   "start": 3.148,
+   "end": 4.625
+  },
+  {
+   "i": 3,
+   "who": "P",
+   "text": "Big enough to be a star?",
+   "start": 4.925,
+   "end": 6.117
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Not even close. All the planets together are less than one and a half Jupiters.",
+   "start": 6.417,
+   "end": 10.761
+  },
+  {
+   "i": 5,
+   "who": "P",
+   "text": "And a star needs how many?",
+   "start": 11.111,
+   "end": 12.414
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "About eighty.",
+   "start": 12.714,
+   "end": 13.448
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "So how big would it be?",
+   "start": 13.848,
+   "end": 14.952
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "Almost exactly the size of Jupiter.",
+   "start": 15.252,
+   "end": 17.381
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "Wait, why not bigger?",
+   "start": 17.731,
+   "end": 18.764
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "Gas giants that heavy just squeeze themselves tighter.",
+   "start": 19.064,
+   "end": 21.799
+  },
+  {
+   "i": 11,
+   "who": "P",
+   "text": "And the Sun?",
+   "start": 22.149,
+   "end": 22.825
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "It wouldn't even notice. It's still over seven hundred times heavier.",
+   "start": 23.125,
+   "end": 26.819
+  },
+  {
+   "i": 13,
+   "who": "P",
+   "text": "Okay, but seriously...",
+   "start": 27.219,
+   "end": 28.447
+  }
+ ]
+}

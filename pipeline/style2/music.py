@@ -463,3 +463,137 @@ def void(dur, bpm=92, seed=61, chords=None):
         for q in (1, 3): add(int((t0 + q * beat) * SR), tick(0.05))
         if b % 4 == 3: add(int((t0 + 2 * beat) * SR), swell(2 * beat, 0.05))
     return out[:n].astype(np.float32)
+
+
+def arcade(dur, bpm=118, seed=73, chords=None):
+    """Bouncy 8-bit space arcade (original): square-wave arpeggios, a pulse bass, a noise snare, little coin blips."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(60, [0, 4, 7, 12]), (57, [0, 3, 7, 12]), (53, [0, 4, 7, 12]), (55, [0, 4, 7, 10])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def sq(f, d, v, duty=0.5):
+        m = int(d * SR); t = np.arange(m) / SR; ph = (f * t) % 1.0
+        x = np.where(ph < duty, 1.0, -1.0); x = np.convolve(x, np.ones(6) / 6, mode='same')
+        return (x * np.exp(-t * 6) * np.minimum(1, t / 0.002) * v).astype(np.float32)
+    def tri(f, d, v):
+        m = int(d * SR); t = np.arange(m) / SR; ph = (f * t) % 1.0
+        return ((2 * np.abs(2 * ph - 1) - 1) * np.minimum(1, (d - t) / 0.02) * v).astype(np.float32)
+    def snare(v):
+        m = int(0.12 * SR); t = np.arange(m) / SR; x = rng.standard_normal(m)
+        return (x * np.exp(-t * 30) * v).astype(np.float32)
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        for e in range(16):
+            k = [0, 1, 2, 3, 2, 1, 2, 3][e % 8]
+            add(int((t0 + e * beat / 4) * SR), sq(mtof(r + 12 + iv[k]), beat / 4 * 0.9, 0.03, 0.25 if b % 2 else 0.5))
+        for q in range(4):
+            add(int((t0 + q * beat) * SR), tri(mtof(r - 12 + (7 if q % 2 else 0)), beat * 0.45, 0.14))
+            if q % 2: add(int((t0 + q * beat) * SR), snare(0.05))
+        if b % 2 == 1: add(int((t0 + 3.5 * beat) * SR), sq(mtof(r + 31), 0.12, 0.025, 0.125))
+    return out[:n].astype(np.float32)
+
+
+def dawn(dur, bpm=96, seed=81, chords=None):
+    """Warm 'time-lapse' bed (original): a soft FM-piano arpeggio climbing through each chord, a woody clock tick on every
+    beat, a low pad, and a bell on each bar's first beat."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 3, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(62, [0, 4, 7, 11, 14]), (59, [0, 3, 7, 10, 14]), (55, [0, 4, 7, 11, 14]), (57, [0, 4, 7, 9, 14])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def piano(f, v, d=1.2):
+        m = int(d * SR); t = np.arange(m) / SR
+        mod = np.sin(2 * np.pi * f * 2 * t) * 1.1 * np.exp(-t * 5)
+        x = np.sin(2 * np.pi * f * t + mod) * np.exp(-t * 2.6) + 0.2 * np.sin(2 * np.pi * 3 * f * t) * np.exp(-t * 7)
+        return (x * np.minimum(1, t / 0.004) * v).astype(np.float32)
+    def wood(v, f=900):
+        m = int(0.06 * SR); t = np.arange(m) / SR
+        return ((np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * 2.7 * f * t)) * np.exp(-t * 90) * v).astype(np.float32)
+    def pad(fs, d, v):
+        m = int(d * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for f in fs: x += np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * 2 * f * t + 1)
+        return (x * np.minimum(1, t / 0.5) * np.minimum(1, (d - t) / 0.5) * v).astype(np.float32)
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        add(int(t0 * SR), pad([mtof(r - 12), mtof(r - 5)], bar, 0.02))
+        add(int(t0 * SR), piano(mtof(r + 24), 0.025, 2.0))
+        for e in range(8):
+            add(int((t0 + e * beat / 2) * SR), piano(mtof(r + iv[e % len(iv)] + (12 if e >= 5 else 0)), 0.045))
+        for q in range(4): add(int((t0 + q * beat) * SR), wood(0.05 if q % 2 else 0.07, 900 if q % 2 else 1200))
+    return out[:n].astype(np.float32)
+
+
+def desert(dur, bpm=88, seed=97, chords=None):
+    """Lonely 'Mars western' bed (original): plucked Karplus-Strong guitar picking, a slow tom heartbeat, a wind-like
+    pad. Sparse and dusty, a little funny."""
+    from scipy.signal import lfilter
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 3, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(52, [0, 7, 12, 15, 19]), (50, [0, 7, 12, 15, 19]), (48, [0, 7, 12, 16, 19]), (47, [0, 7, 12, 15, 18])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def pluck(f, v, d=1.6):
+        N = max(2, int(SR / f)); m = int(d * SR)
+        x = np.zeros(m); x[:N] = rng.uniform(-1, 1, N)
+        a = np.zeros(N + 2); a[0] = 1; a[N] = -0.497; a[N + 1] = -0.497
+        y = lfilter([1.0], a, x)
+        return (y * v).astype(np.float32)
+    def tom(v):
+        m = int(0.4 * SR); t = np.arange(m) / SR
+        return (np.sin(2 * np.pi * (90 * np.exp(-t * 6) + 55) * t) * np.exp(-t * 7) * v).astype(np.float32)
+    def air(d, v):
+        m = int(d * SR); x = rng.standard_normal(m); x = np.convolve(x, np.ones(60) / 60, mode='same')
+        t = np.arange(m) / SR
+        return (x * np.minimum(1, t / 1.0) * np.minimum(1, (d - t) / 1.0) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.2 * t)) * v).astype(np.float32)
+    pat = [0, 2, 1, 3, 2, 4, 3, 2]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        add(int(t0 * SR), air(bar, 0.25))
+        for e in range(8):
+            if e in (5,) and b % 2: continue
+            add(int((t0 + e * beat / 2) * SR), pluck(mtof(r + iv[pat[e]]), 0.12 if e % 2 == 0 else 0.08))
+        for q in (0, 2): add(int((t0 + q * beat) * SR), tom(0.14 if q == 0 else 0.09))
+    return out[:n].astype(np.float32)
+
+
+def puddle(dur, bpm=78, seed=123, chords=None):
+    """Rainy-window bed (original): soft kalimba tines in a lazy syncopated pattern, a round upright-bass pulse,
+    brushed rim clicks and a faint rain hiss underneath. Cosy, a little wistful."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 3, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(57, [0, 3, 7, 10, 12]), (53, [0, 4, 7, 11, 12]), (55, [0, 4, 7, 9, 14]), (52, [0, 3, 7, 10, 12])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def kal(f, v, d=1.1):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 30) + 0.12 * np.sin(2 * np.pi * f * 2.01 * t)
+        return (x * np.exp(-t * 3.2) * np.minimum(1, t / 0.002) * v).astype(np.float32)
+    def bass(f, v, d=0.6):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) + 0.25 * np.sin(4 * np.pi * f * t)
+        return (x * np.exp(-t * 4.5) * np.minimum(1, t / 0.01) * v).astype(np.float32)
+    def rim(v):
+        m = int(0.05 * SR); t = np.arange(m) / SR
+        x = rng.standard_normal(m) * np.exp(-t * 120) + 0.5 * np.sin(2 * np.pi * 1700 * t) * np.exp(-t * 90)
+        return (x * v).astype(np.float32)
+    # faint rain hiss for the whole bed
+    h = rng.standard_normal(len(out)).astype(np.float32); h = np.convolve(h, np.ones(6) / 6, mode='same') - np.convolve(h, np.ones(80) / 80, mode='same')
+    out += h * 0.05
+    pat = [(0, 0), (0.75, 2), (1.5, 1), (2, 3), (2.75, 4), (3.5, 2)]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        for (q, k) in pat:
+            if b % 4 == 3 and q == 3.5: continue
+            add(int((t0 + q * beat) * SR), kal(mtof(r + 12 + iv[k]), 0.10 if q in (0, 2) else 0.07))
+        add(int(t0 * SR), bass(mtof(r - 12), 0.22)); add(int((t0 + 2.5 * beat) * SR), bass(mtof(r - 12 + 7), 0.15))
+        for q in (1, 3): add(int((t0 + q * beat) * SR), rim(0.05))
+    return out[:n].astype(np.float32)

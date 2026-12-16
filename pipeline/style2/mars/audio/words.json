@@ -1,0 +1,889 @@
+{
+"duration": 34.408,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if all eight billion of us moved to Mars?",
+"start": 0.0,
+"end": 2.223
+},
+{
+"i": 2,
+"who": "N",
+"text": "First, the ride. At a hundred people per rocket, that's eighty million launches.",
+"start": 2.573,
+"end": 6.983
+},
+{
+"i": 3,
+"who": "P",
+"text": "And how long is the flight?",
+"start": 7.333,
+"end": 8.485
+},
+{
+"i": 4,
+"who": "N",
+"text": "About seven months. And you can only leave every twenty-six months.",
+"start": 8.785,
+"end": 12.409
+},
+{
+"i": 5,
+"who": "P",
+"text": "Okay, we land. Then what?",
+"start": 12.759,
+"end": 14.049
+},
+{
+"i": 6,
+"who": "N",
+"text": "You'd weigh a bit more than a third of what you do now.",
+"start": 14.349,
+"end": 16.65
+},
+{
+"i": 7,
+"who": "P",
+"text": "That sounds fun.",
+"start": 16.95,
+"end": 17.842
+},
+{
+"i": 8,
+"who": "N",
+"text": "Until you take off your helmet. The air is less than one percent as thick as ours.",
+"start": 18.142,
+"end": 22.766
+},
+{
+"i": 9,
+"who": "P",
+"text": "So I couldn't breathe?",
+"start": 23.116,
+"end": 24.135
+},
+{
+"i": 10,
+"who": "N",
+"text": "Worse. The water on your tongue and in your eyes would start to boil.",
+"start": 24.435,
+"end": 27.906
+},
+{
+"i": 11,
+"who": "P",
+"text": "And the weather?",
+"start": 28.256,
+"end": 28.969
+},
+{
+"i": 12,
+"who": "N",
+"text": "Around minus sixty degrees Celsius, on an average day.",
+"start": 29.269,
+"end": 32.635
+},
+{
+"i": 13,
+"who": "P",
+"text": "So, who's packing first?",
+"start": 33.035,
+"end": 34.258
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.11,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.11,
+"end": 0.22,
+"line": 1,
+"who": "P"
+},
+{
+"w": "all",
+"start": 0.22,
+"end": 0.43,
+"line": 1,
+"who": "P"
+},
+{
+"w": "eight",
+"start": 0.48,
+"end": 0.69,
+"line": 1,
+"who": "P"
+},
+{
+"w": "billion",
+"start": 0.69,
+"end": 1.03,
+"line": 1,
+"who": "P"
+},
+{
+"w": "of",
+"start": 1.03,
+"end": 1.12,
+"line": 1,
+"who": "P"
+},
+{
+"w": "us",
+"start": 1.12,
+"end": 1.26,
+"line": 1,
+"who": "P"
+},
+{
+"w": "moved",
+"start": 1.26,
+"end": 1.52,
+"line": 1,
+"who": "P"
+},
+{
+"w": "to",
+"start": 1.52,
+"end": 1.61,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Mars?",
+"start": 1.61,
+"end": 2.18,
+"line": 1,
+"who": "P"
+},
+{
+"w": "First,",
+"start": 2.573,
+"end": 2.943,
+"line": 2,
+"who": "N"
+},
+{
+"w": "the",
+"start": 2.943,
+"end": 3.043,
+"line": 2,
+"who": "N"
+},
+{
+"w": "ride.",
+"start": 3.043,
+"end": 3.453,
+"line": 2,
+"who": "N"
+},
+{
+"w": "At",
+"start": 3.453,
+"end": 3.543,
+"line": 2,
+"who": "N"
+},
+{
+"w": "a",
+"start": 3.903,
+"end": 3.973,
+"line": 2,
+"who": "N"
+},
+{
+"w": "hundred",
+"start": 3.973,
+"end": 4.323,
+"line": 2,
+"who": "N"
+},
+{
+"w": "people",
+"start": 4.323,
+"end": 4.653,
+"line": 2,
+"who": "N"
+},
+{
+"w": "per",
+"start": 4.653,
+"end": 4.813,
+"line": 2,
+"who": "N"
+},
+{
+"w": "rocket,",
+"start": 4.813,
+"end": 5.333,
+"line": 2,
+"who": "N"
+},
+{
+"w": "that's",
+"start": 5.333,
+"end": 5.683,
+"line": 2,
+"who": "N"
+},
+{
+"w": "eighty",
+"start": 5.683,
+"end": 5.973,
+"line": 2,
+"who": "N"
+},
+{
+"w": "million",
+"start": 5.973,
+"end": 6.333,
+"line": 2,
+"who": "N"
+},
+{
+"w": "launches.",
+"start": 6.333,
+"end": 6.943,
+"line": 2,
+"who": "N"
+},
+{
+"w": "And",
+"start": 7.283,
+"end": 7.423,
+"line": 3,
+"who": "P"
+},
+{
+"w": "how",
+"start": 7.423,
+"end": 7.523,
+"line": 3,
+"who": "P"
+},
+{
+"w": "long",
+"start": 7.523,
+"end": 7.783,
+"line": 3,
+"who": "P"
+},
+{
+"w": "is",
+"start": 7.783,
+"end": 7.863,
+"line": 3,
+"who": "P"
+},
+{
+"w": "the",
+"start": 7.863,
+"end": 7.933,
+"line": 3,
+"who": "P"
+},
+{
+"w": "flight?",
+"start": 7.933,
+"end": 8.443,
+"line": 3,
+"who": "P"
+},
+{
+"w": "About",
+"start": 8.795,
+"end": 9.095,
+"line": 4,
+"who": "N"
+},
+{
+"w": "seven",
+"start": 9.095,
+"end": 9.455,
+"line": 4,
+"who": "N"
+},
+{
+"w": "months.",
+"start": 9.455,
+"end": 9.885,
+"line": 4,
+"who": "N"
+},
+{
+"w": "And",
+"start": 10.195,
+"end": 10.315,
+"line": 4,
+"who": "N"
+},
+{
+"w": "you",
+"start": 10.315,
+"end": 10.395,
+"line": 4,
+"who": "N"
+},
+{
+"w": "can",
+"start": 10.395,
+"end": 10.525,
+"line": 4,
+"who": "N"
+},
+{
+"w": "only",
+"start": 10.525,
+"end": 10.815,
+"line": 4,
+"who": "N"
+},
+{
+"w": "leave",
+"start": 10.815,
+"end": 11.065,
+"line": 4,
+"who": "N"
+},
+{
+"w": "every",
+"start": 11.065,
+"end": 11.405,
+"line": 4,
+"who": "N"
+},
+{
+"w": "twenty-",
+"start": 11.405,
+"end": 11.705,
+"line": 4,
+"who": "N"
+},
+{
+"w": "six",
+"start": 11.705,
+"end": 11.955,
+"line": 4,
+"who": "N"
+},
+{
+"w": "months.",
+"start": 11.955,
+"end": 12.365,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Okay,",
+"start": 12.769,
+"end": 13.039,
+"line": 5,
+"who": "P"
+},
+{
+"w": "we",
+"start": 13.039,
+"end": 13.149,
+"line": 5,
+"who": "P"
+},
+{
+"w": "land.",
+"start": 13.149,
+"end": 13.449,
+"line": 5,
+"who": "P"
+},
+{
+"w": "Then",
+"start": 13.449,
+"end": 13.589,
+"line": 5,
+"who": "P"
+},
+{
+"w": "what?",
+"start": 13.589,
+"end": 14.009,
+"line": 5,
+"who": "P"
+},
+{
+"w": "You'd",
+"start": 14.299,
+"end": 14.499,
+"line": 6,
+"who": "N"
+},
+{
+"w": "weigh",
+"start": 14.499,
+"end": 14.739,
+"line": 6,
+"who": "N"
+},
+{
+"w": "a",
+"start": 14.739,
+"end": 14.779,
+"line": 6,
+"who": "N"
+},
+{
+"w": "bit",
+"start": 14.779,
+"end": 14.999,
+"line": 6,
+"who": "N"
+},
+{
+"w": "more",
+"start": 14.999,
+"end": 15.199,
+"line": 6,
+"who": "N"
+},
+{
+"w": "than",
+"start": 15.199,
+"end": 15.339,
+"line": 6,
+"who": "N"
+},
+{
+"w": "a",
+"start": 15.339,
+"end": 15.369,
+"line": 6,
+"who": "N"
+},
+{
+"w": "third",
+"start": 15.369,
+"end": 15.779,
+"line": 6,
+"who": "N"
+},
+{
+"w": "of",
+"start": 15.779,
+"end": 15.899,
+"line": 6,
+"who": "N"
+},
+{
+"w": "what",
+"start": 15.899,
+"end": 16.099,
+"line": 6,
+"who": "N"
+},
+{
+"w": "you",
+"start": 16.099,
+"end": 16.159,
+"line": 6,
+"who": "N"
+},
+{
+"w": "do",
+"start": 16.159,
+"end": 16.299,
+"line": 6,
+"who": "N"
+},
+{
+"w": "now.",
+"start": 16.299,
+"end": 16.599,
+"line": 6,
+"who": "N"
+},
+{
+"w": "That",
+"start": 16.9,
+"end": 17.1,
+"line": 7,
+"who": "P"
+},
+{
+"w": "sounds",
+"start": 17.1,
+"end": 17.42,
+"line": 7,
+"who": "P"
+},
+{
+"w": "fun.",
+"start": 17.42,
+"end": 17.78,
+"line": 7,
+"who": "P"
+},
+{
+"w": "Until",
+"start": 18.152,
+"end": 18.352,
+"line": 8,
+"who": "N"
+},
+{
+"w": "you",
+"start": 18.352,
+"end": 18.502,
+"line": 8,
+"who": "N"
+},
+{
+"w": "take",
+"start": 18.502,
+"end": 18.762,
+"line": 8,
+"who": "N"
+},
+{
+"w": "off",
+"start": 18.762,
+"end": 18.972,
+"line": 8,
+"who": "N"
+},
+{
+"w": "your",
+"start": 18.972,
+"end": 19.072,
+"line": 8,
+"who": "N"
+},
+{
+"w": "helmet.",
+"start": 19.072,
+"end": 19.552,
+"line": 8,
+"who": "N"
+},
+{
+"w": "The",
+"start": 19.942,
+"end": 20.072,
+"line": 8,
+"who": "N"
+},
+{
+"w": "air",
+"start": 20.072,
+"end": 20.372,
+"line": 8,
+"who": "N"
+},
+{
+"w": "is",
+"start": 20.372,
+"end": 20.532,
+"line": 8,
+"who": "N"
+},
+{
+"w": "less",
+"start": 20.532,
+"end": 20.812,
+"line": 8,
+"who": "N"
+},
+{
+"w": "than",
+"start": 20.812,
+"end": 20.972,
+"line": 8,
+"who": "N"
+},
+{
+"w": "one",
+"start": 20.972,
+"end": 21.212,
+"line": 8,
+"who": "N"
+},
+{
+"w": "percent",
+"start": 21.212,
+"end": 21.682,
+"line": 8,
+"who": "N"
+},
+{
+"w": "as",
+"start": 21.682,
+"end": 21.862,
+"line": 8,
+"who": "N"
+},
+{
+"w": "thick",
+"start": 21.862,
+"end": 22.082,
+"line": 8,
+"who": "N"
+},
+{
+"w": "as",
+"start": 22.082,
+"end": 22.232,
+"line": 8,
+"who": "N"
+},
+{
+"w": "ours.",
+"start": 22.232,
+"end": 22.722,
+"line": 8,
+"who": "N"
+},
+{
+"w": "So",
+"start": 23.126,
+"end": 23.226,
+"line": 9,
+"who": "P"
+},
+{
+"w": "I",
+"start": 23.226,
+"end": 23.306,
+"line": 9,
+"who": "P"
+},
+{
+"w": "couldn't",
+"start": 23.306,
+"end": 23.546,
+"line": 9,
+"who": "P"
+},
+{
+"w": "breathe?",
+"start": 23.546,
+"end": 24.036,
+"line": 9,
+"who": "P"
+},
+{
+"w": "Worse.",
+"start": 24.435,
+"end": 24.895,
+"line": 10,
+"who": "N"
+},
+{
+"w": "The",
+"start": 24.895,
+"end": 25.175,
+"line": 10,
+"who": "N"
+},
+{
+"w": "water",
+"start": 25.175,
+"end": 25.555,
+"line": 10,
+"who": "N"
+},
+{
+"w": "on",
+"start": 25.555,
+"end": 25.635,
+"line": 10,
+"who": "N"
+},
+{
+"w": "your",
+"start": 25.635,
+"end": 25.745,
+"line": 10,
+"who": "N"
+},
+{
+"w": "tongue",
+"start": 25.745,
+"end": 26.205,
+"line": 10,
+"who": "N"
+},
+{
+"w": "and",
+"start": 26.205,
+"end": 26.385,
+"line": 10,
+"who": "N"
+},
+{
+"w": "in",
+"start": 26.385,
+"end": 26.455,
+"line": 10,
+"who": "N"
+},
+{
+"w": "your",
+"start": 26.455,
+"end": 26.615,
+"line": 10,
+"who": "N"
+},
+{
+"w": "eyes",
+"start": 26.615,
+"end": 26.975,
+"line": 10,
+"who": "N"
+},
+{
+"w": "would",
+"start": 26.975,
+"end": 27.085,
+"line": 10,
+"who": "N"
+},
+{
+"w": "start",
+"start": 27.085,
+"end": 27.375,
+"line": 10,
+"who": "N"
+},
+{
+"w": "to",
+"start": 27.375,
+"end": 27.475,
+"line": 10,
+"who": "N"
+},
+{
+"w": "boil.",
+"start": 27.475,
+"end": 27.865,
+"line": 10,
+"who": "N"
+},
+{
+"w": "And",
+"start": 28.206,
+"end": 28.346,
+"line": 11,
+"who": "P"
+},
+{
+"w": "the",
+"start": 28.346,
+"end": 28.406,
+"line": 11,
+"who": "P"
+},
+{
+"w": "weather?",
+"start": 28.406,
+"end": 28.806,
+"line": 11,
+"who": "P"
+},
+{
+"w": "Around",
+"start": 29.279,
+"end": 29.659,
+"line": 12,
+"who": "N"
+},
+{
+"w": "minus",
+"start": 29.659,
+"end": 29.999,
+"line": 12,
+"who": "N"
+},
+{
+"w": "sixty",
+"start": 29.999,
+"end": 30.339,
+"line": 12,
+"who": "N"
+},
+{
+"w": "degrees",
+"start": 30.339,
+"end": 30.689,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Celsius,",
+"start": 30.689,
+"end": 31.339,
+"line": 12,
+"who": "N"
+},
+{
+"w": "on",
+"start": 31.619,
+"end": 31.729,
+"line": 12,
+"who": "N"
+},
+{
+"w": "an",
+"start": 31.729,
+"end": 31.799,
+"line": 12,
+"who": "N"
+},
+{
+"w": "average",
+"start": 31.799,
+"end": 32.259,
+"line": 12,
+"who": "N"
+},
+{
+"w": "day.",
+"start": 32.259,
+"end": 32.599,
+"line": 12,
+"who": "N"
+},
+{
+"w": "So,",
+"start": 33.045,
+"end": 33.245,
+"line": 13,
+"who": "P"
+},
+{
+"w": "who's",
+"start": 33.245,
+"end": 33.405,
+"line": 13,
+"who": "P"
+},
+{
+"w": "packing",
+"start": 33.405,
+"end": 33.745,
+"line": 13,
+"who": "P"
+},
+{
+"w": "first?",
+"start": 33.745,
+"end": 34.215,
+"line": 13,
+"who": "P"
+}
+]
+}

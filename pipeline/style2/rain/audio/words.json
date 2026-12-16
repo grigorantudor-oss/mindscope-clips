@@ -1,0 +1,917 @@
+{
+"duration": 36.573,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if it didn't stop raining for ten years?",
+"start": 0.0,
+"end": 2.109
+},
+{
+"i": 2,
+"who": "N",
+"text": "The sky would run dry first. All the water in the air is only about an inch of rain.",
+"start": 2.459,
+"end": 7.374
+},
+{
+"i": 3,
+"who": "P",
+"text": "An inch? That's it?",
+"start": 7.724,
+"end": 8.652
+},
+{
+"i": 4,
+"who": "N",
+"text": "That's it. And it only stays up there for about nine days.",
+"start": 8.952,
+"end": 11.919
+},
+{
+"i": 5,
+"who": "P",
+"text": "So how could it rain for ten years?",
+"start": 12.269,
+"end": 13.938
+},
+{
+"i": 6,
+"who": "N",
+"text": "The oceans would have to keep refilling the clouds. And Earth has done something like this before.",
+"start": 14.238,
+"end": 19.369
+},
+{
+"i": 7,
+"who": "P",
+"text": "Wait, when?",
+"start": 19.719,
+"end": 20.407
+},
+{
+"i": 8,
+"who": "N",
+"text": "About two hundred thirty-four million years ago. It got much rainier for one to two million years.",
+"start": 20.707,
+"end": 26.355
+},
+{
+"i": 9,
+"who": "P",
+"text": "And what happened?",
+"start": 26.705,
+"end": 27.591
+},
+{
+"i": 10,
+"who": "N",
+"text": "That's when the dinosaurs started taking over.",
+"start": 27.891,
+"end": 30.08
+},
+{
+"i": 11,
+"who": "P",
+"text": "So rain made the dinosaurs?",
+"start": 30.43,
+"end": 31.868
+},
+{
+"i": 12,
+"who": "N",
+"text": "It helped. Compared to that, ten years is nothing.",
+"start": 32.168,
+"end": 34.801
+},
+{
+"i": 13,
+"who": "P",
+"text": "Okay, but picture it...",
+"start": 35.201,
+"end": 36.423
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.12,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.12,
+"end": 0.21,
+"line": 1,
+"who": "P"
+},
+{
+"w": "it",
+"start": 0.21,
+"end": 0.28,
+"line": 1,
+"who": "P"
+},
+{
+"w": "didn't",
+"start": 0.28,
+"end": 0.46,
+"line": 1,
+"who": "P"
+},
+{
+"w": "stop",
+"start": 0.46,
+"end": 0.84,
+"line": 1,
+"who": "P"
+},
+{
+"w": "raining",
+"start": 0.84,
+"end": 1.23,
+"line": 1,
+"who": "P"
+},
+{
+"w": "for",
+"start": 1.23,
+"end": 1.37,
+"line": 1,
+"who": "P"
+},
+{
+"w": "ten",
+"start": 1.37,
+"end": 1.63,
+"line": 1,
+"who": "P"
+},
+{
+"w": "years?",
+"start": 1.63,
+"end": 2.07,
+"line": 1,
+"who": "P"
+},
+{
+"w": "The",
+"start": 2.409,
+"end": 2.519,
+"line": 2,
+"who": "N"
+},
+{
+"w": "sky",
+"start": 2.519,
+"end": 2.929,
+"line": 2,
+"who": "N"
+},
+{
+"w": "would",
+"start": 2.929,
+"end": 3.099,
+"line": 2,
+"who": "N"
+},
+{
+"w": "run",
+"start": 3.099,
+"end": 3.369,
+"line": 2,
+"who": "N"
+},
+{
+"w": "dry",
+"start": 3.369,
+"end": 3.639,
+"line": 2,
+"who": "N"
+},
+{
+"w": "first.",
+"start": 3.639,
+"end": 4.159,
+"line": 2,
+"who": "N"
+},
+{
+"w": "All",
+"start": 4.549,
+"end": 4.769,
+"line": 2,
+"who": "N"
+},
+{
+"w": "the",
+"start": 4.769,
+"end": 4.839,
+"line": 2,
+"who": "N"
+},
+{
+"w": "water",
+"start": 4.839,
+"end": 5.139,
+"line": 2,
+"who": "N"
+},
+{
+"w": "in",
+"start": 5.139,
+"end": 5.259,
+"line": 2,
+"who": "N"
+},
+{
+"w": "the",
+"start": 5.259,
+"end": 5.419,
+"line": 2,
+"who": "N"
+},
+{
+"w": "air",
+"start": 5.419,
+"end": 5.759,
+"line": 2,
+"who": "N"
+},
+{
+"w": "is",
+"start": 5.839,
+"end": 5.999,
+"line": 2,
+"who": "N"
+},
+{
+"w": "only",
+"start": 5.999,
+"end": 6.319,
+"line": 2,
+"who": "N"
+},
+{
+"w": "about",
+"start": 6.319,
+"end": 6.539,
+"line": 2,
+"who": "N"
+},
+{
+"w": "an",
+"start": 6.539,
+"end": 6.629,
+"line": 2,
+"who": "N"
+},
+{
+"w": "inch",
+"start": 6.629,
+"end": 6.839,
+"line": 2,
+"who": "N"
+},
+{
+"w": "of",
+"start": 6.839,
+"end": 6.959,
+"line": 2,
+"who": "N"
+},
+{
+"w": "rain.",
+"start": 6.959,
+"end": 7.339,
+"line": 2,
+"who": "N"
+},
+{
+"w": "An",
+"start": 7.674,
+"end": 7.814,
+"line": 3,
+"who": "P"
+},
+{
+"w": "inch?",
+"start": 7.814,
+"end": 8.034,
+"line": 3,
+"who": "P"
+},
+{
+"w": "That's",
+"start": 8.034,
+"end": 8.334,
+"line": 3,
+"who": "P"
+},
+{
+"w": "it?",
+"start": 8.334,
+"end": 8.574,
+"line": 3,
+"who": "P"
+},
+{
+"w": "That's",
+"start": 8.902,
+"end": 9.292,
+"line": 4,
+"who": "N"
+},
+{
+"w": "it.",
+"start": 9.292,
+"end": 9.592,
+"line": 4,
+"who": "N"
+},
+{
+"w": "And",
+"start": 9.712,
+"end": 9.842,
+"line": 4,
+"who": "N"
+},
+{
+"w": "it",
+"start": 9.842,
+"end": 9.912,
+"line": 4,
+"who": "N"
+},
+{
+"w": "only",
+"start": 9.912,
+"end": 10.182,
+"line": 4,
+"who": "N"
+},
+{
+"w": "stays",
+"start": 10.182,
+"end": 10.502,
+"line": 4,
+"who": "N"
+},
+{
+"w": "up",
+"start": 10.502,
+"end": 10.662,
+"line": 4,
+"who": "N"
+},
+{
+"w": "there",
+"start": 10.662,
+"end": 10.822,
+"line": 4,
+"who": "N"
+},
+{
+"w": "for",
+"start": 10.822,
+"end": 10.972,
+"line": 4,
+"who": "N"
+},
+{
+"w": "about",
+"start": 10.972,
+"end": 11.182,
+"line": 4,
+"who": "N"
+},
+{
+"w": "nine",
+"start": 11.182,
+"end": 11.462,
+"line": 4,
+"who": "N"
+},
+{
+"w": "days.",
+"start": 11.462,
+"end": 11.872,
+"line": 4,
+"who": "N"
+},
+{
+"w": "So",
+"start": 12.279,
+"end": 12.389,
+"line": 5,
+"who": "P"
+},
+{
+"w": "how",
+"start": 12.389,
+"end": 12.519,
+"line": 5,
+"who": "P"
+},
+{
+"w": "could",
+"start": 12.519,
+"end": 12.659,
+"line": 5,
+"who": "P"
+},
+{
+"w": "it",
+"start": 12.659,
+"end": 12.719,
+"line": 5,
+"who": "P"
+},
+{
+"w": "rain",
+"start": 12.719,
+"end": 13.039,
+"line": 5,
+"who": "P"
+},
+{
+"w": "for",
+"start": 13.039,
+"end": 13.179,
+"line": 5,
+"who": "P"
+},
+{
+"w": "ten",
+"start": 13.179,
+"end": 13.439,
+"line": 5,
+"who": "P"
+},
+{
+"w": "years?",
+"start": 13.439,
+"end": 13.899,
+"line": 5,
+"who": "P"
+},
+{
+"w": "The",
+"start": 14.188,
+"end": 14.378,
+"line": 6,
+"who": "N"
+},
+{
+"w": "oceans",
+"start": 14.378,
+"end": 14.898,
+"line": 6,
+"who": "N"
+},
+{
+"w": "would",
+"start": 14.898,
+"end": 15.018,
+"line": 6,
+"who": "N"
+},
+{
+"w": "have",
+"start": 15.018,
+"end": 15.208,
+"line": 6,
+"who": "N"
+},
+{
+"w": "to",
+"start": 15.208,
+"end": 15.308,
+"line": 6,
+"who": "N"
+},
+{
+"w": "keep",
+"start": 15.308,
+"end": 15.678,
+"line": 6,
+"who": "N"
+},
+{
+"w": "refilling",
+"start": 15.678,
+"end": 16.168,
+"line": 6,
+"who": "N"
+},
+{
+"w": "the",
+"start": 16.168,
+"end": 16.228,
+"line": 6,
+"who": "N"
+},
+{
+"w": "clouds.",
+"start": 16.228,
+"end": 16.838,
+"line": 6,
+"who": "N"
+},
+{
+"w": "And",
+"start": 17.208,
+"end": 17.388,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Earth",
+"start": 17.388,
+"end": 17.708,
+"line": 6,
+"who": "N"
+},
+{
+"w": "has",
+"start": 17.708,
+"end": 17.888,
+"line": 6,
+"who": "N"
+},
+{
+"w": "done",
+"start": 17.888,
+"end": 18.098,
+"line": 6,
+"who": "N"
+},
+{
+"w": "something",
+"start": 18.098,
+"end": 18.428,
+"line": 6,
+"who": "N"
+},
+{
+"w": "like",
+"start": 18.428,
+"end": 18.618,
+"line": 6,
+"who": "N"
+},
+{
+"w": "this",
+"start": 18.618,
+"end": 18.818,
+"line": 6,
+"who": "N"
+},
+{
+"w": "before.",
+"start": 18.818,
+"end": 19.338,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Wait,",
+"start": 19.729,
+"end": 19.969,
+"line": 7,
+"who": "P"
+},
+{
+"w": "when?",
+"start": 19.969,
+"end": 20.289,
+"line": 7,
+"who": "P"
+},
+{
+"w": "About",
+"start": 20.737,
+"end": 21.027,
+"line": 8,
+"who": "N"
+},
+{
+"w": "two",
+"start": 21.027,
+"end": 21.267,
+"line": 8,
+"who": "N"
+},
+{
+"w": "hundred",
+"start": 21.267,
+"end": 21.687,
+"line": 8,
+"who": "N"
+},
+{
+"w": "thirty-",
+"start": 21.687,
+"end": 21.987,
+"line": 8,
+"who": "N"
+},
+{
+"w": "four",
+"start": 21.987,
+"end": 22.277,
+"line": 8,
+"who": "N"
+},
+{
+"w": "million",
+"start": 22.277,
+"end": 22.677,
+"line": 8,
+"who": "N"
+},
+{
+"w": "years",
+"start": 22.677,
+"end": 22.897,
+"line": 8,
+"who": "N"
+},
+{
+"w": "ago.",
+"start": 22.897,
+"end": 23.227,
+"line": 8,
+"who": "N"
+},
+{
+"w": "It",
+"start": 23.677,
+"end": 23.757,
+"line": 8,
+"who": "N"
+},
+{
+"w": "got",
+"start": 23.757,
+"end": 23.957,
+"line": 8,
+"who": "N"
+},
+{
+"w": "much",
+"start": 23.957,
+"end": 24.247,
+"line": 8,
+"who": "N"
+},
+{
+"w": "rainier",
+"start": 24.247,
+"end": 24.707,
+"line": 8,
+"who": "N"
+},
+{
+"w": "for",
+"start": 24.707,
+"end": 24.877,
+"line": 8,
+"who": "N"
+},
+{
+"w": "one",
+"start": 24.877,
+"end": 25.127,
+"line": 8,
+"who": "N"
+},
+{
+"w": "to",
+"start": 25.127,
+"end": 25.237,
+"line": 8,
+"who": "N"
+},
+{
+"w": "two",
+"start": 25.237,
+"end": 25.497,
+"line": 8,
+"who": "N"
+},
+{
+"w": "million",
+"start": 25.497,
+"end": 25.867,
+"line": 8,
+"who": "N"
+},
+{
+"w": "years.",
+"start": 25.867,
+"end": 26.307,
+"line": 8,
+"who": "N"
+},
+{
+"w": "And",
+"start": 26.715,
+"end": 26.805,
+"line": 9,
+"who": "P"
+},
+{
+"w": "what",
+"start": 26.805,
+"end": 26.965,
+"line": 9,
+"who": "P"
+},
+{
+"w": "happened?",
+"start": 26.965,
+"end": 27.545,
+"line": 9,
+"who": "P"
+},
+{
+"w": "That's",
+"start": 27.841,
+"end": 28.181,
+"line": 10,
+"who": "N"
+},
+{
+"w": "when",
+"start": 28.181,
+"end": 28.301,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 28.301,
+"end": 28.371,
+"line": 10,
+"who": "N"
+},
+{
+"w": "dinosaurs",
+"start": 28.371,
+"end": 29.011,
+"line": 10,
+"who": "N"
+},
+{
+"w": "started",
+"start": 29.011,
+"end": 29.341,
+"line": 10,
+"who": "N"
+},
+{
+"w": "taking",
+"start": 29.341,
+"end": 29.701,
+"line": 10,
+"who": "N"
+},
+{
+"w": "over.",
+"start": 29.701,
+"end": 30.041,
+"line": 10,
+"who": "N"
+},
+{
+"w": "So",
+"start": 30.44,
+"end": 30.54,
+"line": 11,
+"who": "P"
+},
+{
+"w": "rain",
+"start": 30.54,
+"end": 30.82,
+"line": 11,
+"who": "P"
+},
+{
+"w": "made",
+"start": 30.82,
+"end": 30.98,
+"line": 11,
+"who": "P"
+},
+{
+"w": "the",
+"start": 30.98,
+"end": 31.04,
+"line": 11,
+"who": "P"
+},
+{
+"w": "dinosaurs?",
+"start": 31.04,
+"end": 31.83,
+"line": 11,
+"who": "P"
+},
+{
+"w": "It",
+"start": 32.118,
+"end": 32.258,
+"line": 12,
+"who": "N"
+},
+{
+"w": "helped.",
+"start": 32.258,
+"end": 32.708,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Compared",
+"start": 32.818,
+"end": 33.228,
+"line": 12,
+"who": "N"
+},
+{
+"w": "to",
+"start": 33.228,
+"end": 33.318,
+"line": 12,
+"who": "N"
+},
+{
+"w": "that,",
+"start": 33.318,
+"end": 33.588,
+"line": 12,
+"who": "N"
+},
+{
+"w": "ten",
+"start": 33.668,
+"end": 33.928,
+"line": 12,
+"who": "N"
+},
+{
+"w": "years",
+"start": 33.928,
+"end": 34.188,
+"line": 12,
+"who": "N"
+},
+{
+"w": "is",
+"start": 34.188,
+"end": 34.318,
+"line": 12,
+"who": "N"
+},
+{
+"w": "nothing.",
+"start": 34.318,
+"end": 34.768,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Okay,",
+"start": 35.211,
+"end": 35.551,
+"line": 13,
+"who": "P"
+},
+{
+"w": "but",
+"start": 35.551,
+"end": 35.691,
+"line": 13,
+"who": "P"
+},
+{
+"w": "picture",
+"start": 35.691,
+"end": 36.141,
+"line": 13,
+"who": "P"
+},
+{
+"w": "it...",
+"start": 36.141,
+"end": 36.381,
+"line": 13,
+"who": "P"
+}
+]
+}

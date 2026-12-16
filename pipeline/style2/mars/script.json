@@ -1,0 +1,16 @@
+{"voices": {"N": {"mix": {"af_heart": 1.0}, "speed": 1.0}, "P": {"mix": {"am_puck": 1.0}, "speed": 1.0, "gain": 0.95}},
+ "lines": [
+  {"who": "P", "text": "What if all eight billion of us moved to Mars?", "pause": 0.35},
+  {"who": "N", "text": "First, the ride. At a hundred people per rocket, that's eighty million launches.", "pause": 0.35},
+  {"who": "P", "text": "And how long is the flight?", "pause": 0.3},
+  {"who": "N", "text": "About seven months. And you can only leave every twenty-six months.", "pause": 0.35},
+  {"who": "P", "text": "Okay, we land. Then what?", "pause": 0.3},
+  {"who": "N", "text": "You'd weigh a bit more than a third of what you do now.", "pause": 0.3},
+  {"who": "P", "text": "That sounds fun.", "pause": 0.3},
+  {"who": "N", "text": "Until you take off your helmet. The air is less than one percent as thick as ours.", "pause": 0.35},
+  {"who": "P", "text": "So I couldn't breathe?", "pause": 0.3},
+  {"who": "N", "text": "Worse. The water on your tongue and in your eyes would start to boil.", "pause": 0.35},
+  {"who": "P", "text": "And the weather?", "pause": 0.3},
+  {"who": "N", "text": "Around minus sixty degrees Celsius, on an average day.", "pause": 0.4},
+  {"who": "P", "text": "So, who's packing first?", "pause": 0.15}
+ ]}

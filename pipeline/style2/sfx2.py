@@ -492,3 +492,27 @@ def tapestop(dur=1.1, gain=0.25):    # a tape slowing to a stop: a chord whose p
     return (x * k ** 0.6 * np.minimum(1, t / 0.02) * gain * 0.4).astype(np.float32)
 
 LIB.update(stretch=stretch, tapestop=tapestop)
+
+# ---- rain set ----
+def rainbed(dur=4.0, gain=0.12):      # steady rain on a roof: dense droplet hiss + soft ticks
+    n, t = _t(dur); r = np.random.default_rng(57)
+    x = _bp(r.standard_normal(n), 2500, 0.8) * 0.6 + _lp1(r.standard_normal(n), 900) * 0.4
+    k = (r.random(n) < 0.0016).astype(np.float32) * r.uniform(0.3, 1, n).astype(np.float32)
+    x = x + np.convolve(k, np.exp(-np.arange(200) / 25.0).astype(np.float32), mode='same') * 0.8
+    x *= np.minimum(1, np.minimum(t / 0.4, (dur - t) / 0.4))
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def thunder(dur=2.6, gain=0.3):       # crack then a long rolling grumble
+    n, t = _t(dur); r = np.random.default_rng(73)
+    crackp = _bp(r.standard_normal(n), 1800, 0.6) * np.exp(-t * 18)
+    roll = _lp1(r.standard_normal(n), 120) * 8 * (0.6 + 0.4 * np.sin(2 * np.pi * 1.3 * t) * np.sin(2 * np.pi * 0.7 * t + 1))
+    roll *= np.minimum(1, t / 0.05) * np.exp(-t * 1.4)
+    x = crackp * 0.6 + roll
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def fwump(gain=0.25):                 # umbrella snapping open
+    n, t = _t(0.35); r = np.random.default_rng(91)
+    x = _lp1(r.standard_normal(n), 700) * np.exp(-t * 14) * 3 + np.sin(2 * np.pi * (160 - 80 * t) * t) * np.exp(-t * 12)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+LIB.update(rainbed=rainbed, thunder=thunder, fwump=fwump)
