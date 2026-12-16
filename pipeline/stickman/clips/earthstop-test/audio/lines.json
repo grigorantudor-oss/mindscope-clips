@@ -1,0 +1,47 @@
+{
+ "duration": 14.228,
+ "lines": [
+  {
+   "i": 1,
+   "who": "A",
+   "text": "What would happen if the Earth stopped spinning for five seconds?",
+   "start": 0.0,
+   "end": 2.842
+  },
+  {
+   "i": 2,
+   "who": "B",
+   "text": "Everything that isn't bolted down would keep moving east, at up to a thousand miles an hour.",
+   "start": 3.242,
+   "end": 8.342
+  },
+  {
+   "i": 3,
+   "who": "A",
+   "text": "So we would all fly?",
+   "start": 8.742,
+   "end": 9.747
+  },
+  {
+   "i": 4,
+   "who": "B",
+   "text": "Yes. Sideways.",
+   "start": 10.097,
+   "end": 11.323
+  },
+  {
+   "i": 5,
+   "who": "A",
+   "text": "That sounds bad.",
+   "start": 11.773,
+   "end": 12.69
+  },
+  {
+   "i": 6,
+   "who": "B",
+   "text": "It is very bad.",
+   "start": 13.04,
+   "end": 14.028
+  }
+ ]
+}

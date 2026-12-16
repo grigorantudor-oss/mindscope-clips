@@ -1,0 +1,9 @@
+{"voices": {"A": {"mix": {"am_puck": 1.0}, "speed": 1.0, "gain": 0.95}, "B": {"mix": {"af_heart": 1.0}, "speed": 1.0}},
+ "lines": [
+  {"who": "A", "text": "What would happen if the Earth stopped spinning for five seconds?", "pause": 0.4},
+  {"who": "B", "text": "Everything that isn't bolted down would keep moving east, at up to a thousand miles an hour.", "pause": 0.4},
+  {"who": "A", "text": "So we would all fly?", "pause": 0.35},
+  {"who": "B", "text": "Yes. Sideways.", "pause": 0.45},
+  {"who": "A", "text": "That sounds bad.", "pause": 0.35},
+  {"who": "B", "text": "It is very bad.", "pause": 0.2}
+ ]}

@@ -1,0 +1,117 @@
+{
+ "duration": 36.518,
+ "lines": [
+  {
+   "i": 1,
+   "who": "A",
+   "text": "What happens if you fall into a black hole?",
+   "start": 0.0,
+   "end": 1.972
+  },
+  {
+   "i": 2,
+   "who": "B",
+   "text": "Depends on the size.",
+   "start": 2.372,
+   "end": 3.542
+  },
+  {
+   "i": 3,
+   "who": "A",
+   "text": "Okay. A small one?",
+   "start": 3.892,
+   "end": 4.984
+  },
+  {
+   "i": 4,
+   "who": "B",
+   "text": "Your feet get pulled way harder than your head, so you get stretched like a noodle.",
+   "start": 5.334,
+   "end": 9.261
+  },
+  {
+   "i": 5,
+   "who": "A",
+   "text": "Like a noodle?",
+   "start": 9.611,
+   "end": 10.432
+  },
+  {
+   "i": 6,
+   "who": "B",
+   "text": "Scientists really call it spaghettification.",
+   "start": 10.732,
+   "end": 13.05
+  },
+  {
+   "i": 7,
+   "who": "A",
+   "text": "And a giant one, like the one in the middle of our galaxy?",
+   "start": 13.5,
+   "end": 16.299
+  },
+  {
+   "i": 8,
+   "who": "B",
+   "text": "You'd cross the edge and not feel a thing.",
+   "start": 16.649,
+   "end": 18.621
+  },
+  {
+   "i": 9,
+   "who": "A",
+   "text": "So I'd be fine?",
+   "start": 18.971,
+   "end": 19.796
+  },
+  {
+   "i": 10,
+   "who": "B",
+   "text": "For about thirteen seconds.",
+   "start": 20.096,
+   "end": 21.583
+  },
+  {
+   "i": 11,
+   "who": "B",
+   "text": "Then you're spaghetti anyway.",
+   "start": 22.133,
+   "end": 23.456
+  },
+  {
+   "i": 12,
+   "who": "A",
+   "text": "Can my friend at least watch me fall in?",
+   "start": 23.906,
+   "end": 25.824
+  },
+  {
+   "i": 13,
+   "who": "B",
+   "text": "Nope. To them, you'd slow down and freeze, right before the edge.",
+   "start": 26.174,
+   "end": 29.616
+  },
+  {
+   "i": 14,
+   "who": "A",
+   "text": "Forever?",
+   "start": 29.966,
+   "end": 30.533
+  },
+  {
+   "i": 15,
+   "who": "B",
+   "text": "Pretty much. That's why black holes were first called frozen stars.",
+   "start": 30.833,
+   "end": 34.566
+  },
+  {
+   "i": 16,
+   "who": "A",
+   "text": "Okay. One more question.",
+   "start": 34.966,
+   "end": 36.318
+  }
+ ]
+}

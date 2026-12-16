@@ -443,3 +443,52 @@ def coin(gain=0.16):               # single coin clink
     return (x * np.minimum(1, t / 0.001) * gain).astype(np.float32)
 
 LIB.update(marker=marker, eraser=eraser, coin=coin)
+
+
+# ---- planet set (earthstop): ground rumble, wind roar, ocean wave, record scratch ----
+def rumble(dur=1.5, gain=0.3):        # deep earthquake rumble with crackle
+    n, t = _t(dur); r = np.random.default_rng(31)
+    x = _lp1(r.standard_normal(n), 90) * 6 + _lp1(r.standard_normal(n), 400) * 0.6
+    x *= np.minimum(1, t / 0.08) * np.exp(-np.maximum(0, t - dur * 0.6) * 4)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def roar(dur=2.0, gain=0.25):         # huge wind roar that swells
+    n, t = _t(dur); r = np.random.default_rng(33)
+    x = _lp1(r.standard_normal(n), 700) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.9 * t)) + _lp1(r.standard_normal(n), 2500) * 0.25
+    env = np.sin(np.pi * np.minimum(1, t / dur)) ** 0.6
+    return (x / max(1e-6, np.abs(x).max()) * env * gain).astype(np.float32)
+
+def wave(dur=1.8, gain=0.3):          # an ocean wave building and crashing
+    n, t = _t(dur); r = np.random.default_rng(35)
+    build = np.clip(t / (dur * 0.55), 0, 1) ** 2; crash = np.exp(-np.maximum(0, t - dur * 0.55) * 3) * (t > dur * 0.55)
+    x = _lp1(r.standard_normal(n), 900) * build * 0.6 + r.standard_normal(n) * crash * 0.8
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def scratch(gain=0.25):               # record scratch: the planet slams to a stop
+    n, t = _t(0.55); r = np.random.default_rng(37)
+    f = 900 * (1 - t / 0.55) ** 2 + 120
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.6 + _lp1(r.standard_normal(n), 3000) * 0.5
+    return (x * np.exp(-t * 2.5) * gain).astype(np.float32)
+
+LIB.update(rumble=rumble, roar=roar, wave=wave, scratch=scratch)
+
+# ---- black hole set (Dec 2026) ----
+def stretch(dur=0.8, gain=0.25):     # rubbery stretch: a rising, wobbling squeak with creaky clicks (spaghettification)
+    n, t = _t(dur)
+    f = 170 * (3.2 ** (t / dur)) * (1 + 0.035 * np.sin(2 * np.pi * 11 * t))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = 0.6 * np.sin(ph) + 0.3 * np.sin(2 * ph + 0.4) + 0.15 * np.sign(np.sin(ph)) * 0.4
+    clicks = (np.random.default_rng(5).random(n) < 0.0016).astype(np.float32) * 0.8
+    clicks = np.convolve(clicks, np.exp(-np.arange(200) / 25.0), mode='same')
+    env = np.minimum(1, t / 0.05) * np.minimum(1, (dur - t) / 0.08)
+    return ((x + clicks) * env * gain).astype(np.float32)
+
+def tapestop(dur=1.1, gain=0.25):    # a tape slowing to a stop: a chord whose pitch sinks to nothing (time freezing)
+    n, t = _t(dur)
+    k = (1 - t / dur) ** 2.2
+    x = np.zeros(n)
+    for f0, a in ((220, 1.0), (330, 0.6), (440, 0.4), (110, 0.7)):
+        x += a * np.sin(2 * np.pi * np.cumsum(f0 * k) / SR)
+    return (x * k ** 0.6 * np.minimum(1, t / 0.02) * gain * 0.4).astype(np.float32)
+
+LIB.update(stretch=stretch, tapestop=tapestop)

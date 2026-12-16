@@ -1,0 +1,19 @@
+{"voices": {"A": {"mix": {"am_puck": 1.0}, "speed": 1.0, "gain": 0.95}, "B": {"mix": {"af_heart": 1.0}, "speed": 1.0}},
+ "lines": [
+  {"who": "A", "text": "What happens if you fall into a black hole?", "pause": 0.4},
+  {"who": "B", "text": "Depends on the size.", "pause": 0.35},
+  {"who": "A", "text": "Okay. A small one?", "pause": 0.35},
+  {"who": "B", "text": "Your feet get pulled way harder than your head, so you get stretched like a noodle.", "pause": 0.35},
+  {"who": "A", "text": "Like a noodle?", "pause": 0.3},
+  {"who": "B", "text": "Scientists really call it spaghettification.", "pause": 0.45},
+  {"who": "A", "text": "And a giant one, like the one in the middle of our galaxy?", "pause": 0.35},
+  {"who": "B", "text": "You'd cross the edge and not feel a thing.", "pause": 0.35},
+  {"who": "A", "text": "So I'd be fine?", "pause": 0.3},
+  {"who": "B", "text": "For about thirteen seconds.", "pause": 0.55},
+  {"who": "B", "text": "Then you're spaghetti anyway.", "pause": 0.45},
+  {"who": "A", "text": "Can my friend at least watch me fall in?", "pause": 0.35},
+  {"who": "B", "text": "Nope. To them, you'd slow down and freeze, right before the edge.", "pause": 0.35},
+  {"who": "A", "text": "Forever?", "pause": 0.3},
+  {"who": "B", "text": "Pretty much. That's why black holes were first called frozen stars.", "pause": 0.4},
+  {"who": "A", "text": "Okay. One more question.", "pause": 0.2}
+ ]}

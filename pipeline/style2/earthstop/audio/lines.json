@@ -1,0 +1,96 @@
+{
+ "duration": 31.995,
+ "lines": [
+  {
+   "i": 1,
+   "who": "P",
+   "text": "What would happen if the Earth stopped spinning for five seconds?",
+   "start": 0.0,
+   "end": 2.842
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "The ground would stop. You wouldn't.",
+   "start": 3.192,
+   "end": 4.909
+  },
+  {
+   "i": 3,
+   "who": "P",
+   "text": "Wait, why not?",
+   "start": 5.209,
+   "end": 6.061
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "At the equator, you're moving at a thousand miles an hour. So you keep flying east.",
+   "start": 6.361,
+   "end": 10.864
+  },
+  {
+   "i": 5,
+   "who": "P",
+   "text": "And the air?",
+   "start": 11.214,
+   "end": 11.843
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "It keeps going too. That's a wind almost five times faster than the strongest hurricane ever recorded.",
+   "start": 12.143,
+   "end": 18.218
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "What about the oceans?",
+   "start": 18.568,
+   "end": 19.615
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "They slam into the coasts as giant waves.",
+   "start": 19.915,
+   "end": 22.24
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "And when it starts spinning again?",
+   "start": 22.59,
+   "end": 23.936
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "Everything gets hit a second time.",
+   "start": 24.236,
+   "end": 26.011
+  },
+  {
+   "i": 11,
+   "who": "P",
+   "text": "Is anywhere safe?",
+   "start": 26.361,
+   "end": 27.274
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "The poles. Up there, the ground barely moves.",
+   "start": 27.574,
+   "end": 30.04
+  },
+  {
+   "i": 13,
+   "who": "N",
+   "text": "So if anyone ever asks you...",
+   "start": 30.44,
+   "end": 31.945
+  }
+ ]
+}

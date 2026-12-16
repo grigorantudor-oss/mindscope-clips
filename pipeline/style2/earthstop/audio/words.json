@@ -1,0 +1,777 @@
+{
+"duration": 31.995,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What would happen if the Earth stopped spinning for five seconds?",
+"start": 0.0,
+"end": 2.842
+},
+{
+"i": 2,
+"who": "N",
+"text": "The ground would stop. You wouldn't.",
+"start": 3.192,
+"end": 4.909
+},
+{
+"i": 3,
+"who": "P",
+"text": "Wait, why not?",
+"start": 5.209,
+"end": 6.061
+},
+{
+"i": 4,
+"who": "N",
+"text": "At the equator, you're moving at a thousand miles an hour. So you keep flying east.",
+"start": 6.361,
+"end": 10.864
+},
+{
+"i": 5,
+"who": "P",
+"text": "And the air?",
+"start": 11.214,
+"end": 11.843
+},
+{
+"i": 6,
+"who": "N",
+"text": "It keeps going too. That's a wind almost five times faster than the strongest hurricane ever recorded.",
+"start": 12.143,
+"end": 18.218
+},
+{
+"i": 7,
+"who": "P",
+"text": "What about the oceans?",
+"start": 18.568,
+"end": 19.615
+},
+{
+"i": 8,
+"who": "N",
+"text": "They slam into the coasts as giant waves.",
+"start": 19.915,
+"end": 22.24
+},
+{
+"i": 9,
+"who": "P",
+"text": "And when it starts spinning again?",
+"start": 22.59,
+"end": 23.936
+},
+{
+"i": 10,
+"who": "N",
+"text": "Everything gets hit a second time.",
+"start": 24.236,
+"end": 26.011
+},
+{
+"i": 11,
+"who": "P",
+"text": "Is anywhere safe?",
+"start": 26.361,
+"end": 27.274
+},
+{
+"i": 12,
+"who": "N",
+"text": "The poles. Up there, the ground barely moves.",
+"start": 27.574,
+"end": 30.04
+},
+{
+"i": 13,
+"who": "N",
+"text": "So if anyone ever asks you...",
+"start": 30.44,
+"end": 31.945
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.11,
+"line": 1,
+"who": "P"
+},
+{
+"w": "would",
+"start": 0.11,
+"end": 0.21,
+"line": 1,
+"who": "P"
+},
+{
+"w": "happen",
+"start": 0.21,
+"end": 0.58,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.58,
+"end": 0.71,
+"line": 1,
+"who": "P"
+},
+{
+"w": "the",
+"start": 0.71,
+"end": 0.86,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Earth",
+"start": 0.86,
+"end": 1.08,
+"line": 1,
+"who": "P"
+},
+{
+"w": "stopped",
+"start": 1.08,
+"end": 1.4,
+"line": 1,
+"who": "P"
+},
+{
+"w": "spinning",
+"start": 1.4,
+"end": 1.76,
+"line": 1,
+"who": "P"
+},
+{
+"w": "for",
+"start": 1.76,
+"end": 1.89,
+"line": 1,
+"who": "P"
+},
+{
+"w": "five",
+"start": 1.89,
+"end": 2.21,
+"line": 1,
+"who": "P"
+},
+{
+"w": "seconds?",
+"start": 2.21,
+"end": 2.8,
+"line": 1,
+"who": "P"
+},
+{
+"w": "The",
+"start": 3.142,
+"end": 3.262,
+"line": 2,
+"who": "N"
+},
+{
+"w": "ground",
+"start": 3.262,
+"end": 3.582,
+"line": 2,
+"who": "N"
+},
+{
+"w": "would",
+"start": 3.582,
+"end": 3.702,
+"line": 2,
+"who": "N"
+},
+{
+"w": "stop.",
+"start": 3.702,
+"end": 4.192,
+"line": 2,
+"who": "N"
+},
+{
+"w": "You",
+"start": 4.362,
+"end": 4.472,
+"line": 2,
+"who": "N"
+},
+{
+"w": "wouldn't.",
+"start": 4.472,
+"end": 4.862,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Wait,",
+"start": 5.219,
+"end": 5.429,
+"line": 3,
+"who": "P"
+},
+{
+"w": "why",
+"start": 5.429,
+"end": 5.559,
+"line": 3,
+"who": "P"
+},
+{
+"w": "not?",
+"start": 5.559,
+"end": 6.019,
+"line": 3,
+"who": "P"
+},
+{
+"w": "At",
+"start": 6.311,
+"end": 6.461,
+"line": 4,
+"who": "N"
+},
+{
+"w": "the",
+"start": 6.461,
+"end": 6.571,
+"line": 4,
+"who": "N"
+},
+{
+"w": "equator,",
+"start": 6.571,
+"end": 7.091,
+"line": 4,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 7.121,
+"end": 7.241,
+"line": 4,
+"who": "N"
+},
+{
+"w": "moving",
+"start": 7.241,
+"end": 7.581,
+"line": 4,
+"who": "N"
+},
+{
+"w": "at",
+"start": 7.581,
+"end": 7.661,
+"line": 4,
+"who": "N"
+},
+{
+"w": "a",
+"start": 7.661,
+"end": 7.691,
+"line": 4,
+"who": "N"
+},
+{
+"w": "thousand",
+"start": 7.691,
+"end": 8.241,
+"line": 4,
+"who": "N"
+},
+{
+"w": "miles",
+"start": 8.241,
+"end": 8.651,
+"line": 4,
+"who": "N"
+},
+{
+"w": "an",
+"start": 8.651,
+"end": 8.721,
+"line": 4,
+"who": "N"
+},
+{
+"w": "hour.",
+"start": 8.721,
+"end": 9.101,
+"line": 4,
+"who": "N"
+},
+{
+"w": "So",
+"start": 9.441,
+"end": 9.561,
+"line": 4,
+"who": "N"
+},
+{
+"w": "you",
+"start": 9.561,
+"end": 9.681,
+"line": 4,
+"who": "N"
+},
+{
+"w": "keep",
+"start": 9.681,
+"end": 9.931,
+"line": 4,
+"who": "N"
+},
+{
+"w": "flying",
+"start": 9.931,
+"end": 10.371,
+"line": 4,
+"who": "N"
+},
+{
+"w": "east.",
+"start": 10.371,
+"end": 10.821,
+"line": 4,
+"who": "N"
+},
+{
+"w": "And",
+"start": 11.164,
+"end": 11.324,
+"line": 5,
+"who": "P"
+},
+{
+"w": "the",
+"start": 11.324,
+"end": 11.474,
+"line": 5,
+"who": "P"
+},
+{
+"w": "air?",
+"start": 11.474,
+"end": 11.734,
+"line": 5,
+"who": "P"
+},
+{
+"w": "It",
+"start": 12.093,
+"end": 12.233,
+"line": 6,
+"who": "N"
+},
+{
+"w": "keeps",
+"start": 12.233,
+"end": 12.493,
+"line": 6,
+"who": "N"
+},
+{
+"w": "going",
+"start": 12.493,
+"end": 12.803,
+"line": 6,
+"who": "N"
+},
+{
+"w": "too.",
+"start": 12.803,
+"end": 13.203,
+"line": 6,
+"who": "N"
+},
+{
+"w": "That's",
+"start": 13.673,
+"end": 13.913,
+"line": 6,
+"who": "N"
+},
+{
+"w": "a",
+"start": 13.913,
+"end": 13.953,
+"line": 6,
+"who": "N"
+},
+{
+"w": "wind",
+"start": 13.953,
+"end": 14.363,
+"line": 6,
+"who": "N"
+},
+{
+"w": "almost",
+"start": 14.363,
+"end": 14.773,
+"line": 6,
+"who": "N"
+},
+{
+"w": "five",
+"start": 14.773,
+"end": 15.133,
+"line": 6,
+"who": "N"
+},
+{
+"w": "times",
+"start": 15.133,
+"end": 15.533,
+"line": 6,
+"who": "N"
+},
+{
+"w": "faster",
+"start": 15.533,
+"end": 16.033,
+"line": 6,
+"who": "N"
+},
+{
+"w": "than",
+"start": 16.033,
+"end": 16.183,
+"line": 6,
+"who": "N"
+},
+{
+"w": "the",
+"start": 16.183,
+"end": 16.243,
+"line": 6,
+"who": "N"
+},
+{
+"w": "strongest",
+"start": 16.243,
+"end": 16.823,
+"line": 6,
+"who": "N"
+},
+{
+"w": "hurricane",
+"start": 16.823,
+"end": 17.343,
+"line": 6,
+"who": "N"
+},
+{
+"w": "ever",
+"start": 17.343,
+"end": 17.613,
+"line": 6,
+"who": "N"
+},
+{
+"w": "recorded.",
+"start": 17.613,
+"end": 18.173,
+"line": 6,
+"who": "N"
+},
+{
+"w": "What",
+"start": 18.578,
+"end": 18.678,
+"line": 7,
+"who": "P"
+},
+{
+"w": "about",
+"start": 18.678,
+"end": 18.848,
+"line": 7,
+"who": "P"
+},
+{
+"w": "the",
+"start": 18.848,
+"end": 18.978,
+"line": 7,
+"who": "P"
+},
+{
+"w": "oceans?",
+"start": 18.978,
+"end": 19.568,
+"line": 7,
+"who": "P"
+},
+{
+"w": "They",
+"start": 19.865,
+"end": 20.035,
+"line": 8,
+"who": "N"
+},
+{
+"w": "slam",
+"start": 20.035,
+"end": 20.385,
+"line": 8,
+"who": "N"
+},
+{
+"w": "into",
+"start": 20.385,
+"end": 20.535,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 20.535,
+"end": 20.605,
+"line": 8,
+"who": "N"
+},
+{
+"w": "coasts",
+"start": 20.605,
+"end": 21.095,
+"line": 8,
+"who": "N"
+},
+{
+"w": "as",
+"start": 21.095,
+"end": 21.345,
+"line": 8,
+"who": "N"
+},
+{
+"w": "giant",
+"start": 21.345,
+"end": 21.745,
+"line": 8,
+"who": "N"
+},
+{
+"w": "waves.",
+"start": 21.745,
+"end": 22.195,
+"line": 8,
+"who": "N"
+},
+{
+"w": "And",
+"start": 22.6,
+"end": 22.69,
+"line": 9,
+"who": "P"
+},
+{
+"w": "when",
+"start": 22.69,
+"end": 22.8,
+"line": 9,
+"who": "P"
+},
+{
+"w": "it",
+"start": 22.8,
+"end": 22.86,
+"line": 9,
+"who": "P"
+},
+{
+"w": "starts",
+"start": 22.86,
+"end": 23.14,
+"line": 9,
+"who": "P"
+},
+{
+"w": "spinning",
+"start": 23.14,
+"end": 23.46,
+"line": 9,
+"who": "P"
+},
+{
+"w": "again?",
+"start": 23.46,
+"end": 23.89,
+"line": 9,
+"who": "P"
+},
+{
+"w": "Everything",
+"start": 24.246,
+"end": 24.686,
+"line": 10,
+"who": "N"
+},
+{
+"w": "gets",
+"start": 24.686,
+"end": 24.986,
+"line": 10,
+"who": "N"
+},
+{
+"w": "hit",
+"start": 24.986,
+"end": 25.146,
+"line": 10,
+"who": "N"
+},
+{
+"w": "a",
+"start": 25.146,
+"end": 25.186,
+"line": 10,
+"who": "N"
+},
+{
+"w": "second",
+"start": 25.186,
+"end": 25.576,
+"line": 10,
+"who": "N"
+},
+{
+"w": "time.",
+"start": 25.576,
+"end": 25.966,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Is",
+"start": 26.311,
+"end": 26.481,
+"line": 11,
+"who": "P"
+},
+{
+"w": "anywhere",
+"start": 26.481,
+"end": 26.741,
+"line": 11,
+"who": "P"
+},
+{
+"w": "safe?",
+"start": 26.741,
+"end": 27.201,
+"line": 11,
+"who": "P"
+},
+{
+"w": "The",
+"start": 27.524,
+"end": 27.644,
+"line": 12,
+"who": "N"
+},
+{
+"w": "poles.",
+"start": 27.644,
+"end": 28.174,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Up",
+"start": 28.374,
+"end": 28.524,
+"line": 12,
+"who": "N"
+},
+{
+"w": "there,",
+"start": 28.524,
+"end": 28.704,
+"line": 12,
+"who": "N"
+},
+{
+"w": "the",
+"start": 28.704,
+"end": 28.804,
+"line": 12,
+"who": "N"
+},
+{
+"w": "ground",
+"start": 28.804,
+"end": 29.204,
+"line": 12,
+"who": "N"
+},
+{
+"w": "barely",
+"start": 29.204,
+"end": 29.524,
+"line": 12,
+"who": "N"
+},
+{
+"w": "moves.",
+"start": 29.524,
+"end": 29.994,
+"line": 12,
+"who": "N"
+},
+{
+"w": "So",
+"start": 30.45,
+"end": 30.63,
+"line": 13,
+"who": "N"
+},
+{
+"w": "if",
+"start": 30.63,
+"end": 30.72,
+"line": 13,
+"who": "N"
+},
+{
+"w": "anyone",
+"start": 30.72,
+"end": 31.08,
+"line": 13,
+"who": "N"
+},
+{
+"w": "ever",
+"start": 31.08,
+"end": 31.35,
+"line": 13,
+"who": "N"
+},
+{
+"w": "asks",
+"start": 31.35,
+"end": 31.67,
+"line": 13,
+"who": "N"
+},
+{
+"w": "you...",
+"start": 31.67,
+"end": 31.88,
+"line": 13,
+"who": "N"
+}
+]
+}

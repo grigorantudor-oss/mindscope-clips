@@ -379,3 +379,87 @@ def jingle(dur, bpm=118, seed=41, chords=None):
     from scipy.signal import lfilter
     a = np.exp(-2 * np.pi * 9000 / SR)
     return lfilter([1 - a], [1, -a], out).astype(np.float32)[:n]
+
+
+def orbit(dur, bpm=100, seed=51, chords=None):
+    """Spacey but light: a plucked-synth arpeggio over a soft pad, a sub pulse on the beat, airy sparkle hats. Original."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(57, [0, 3, 7, 10]), (53, [0, 4, 7, 11]), (60, [0, 4, 7, 9]), (55, [0, 4, 7, 10])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def pluck(f, v, d=0.5):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = np.sign(np.sin(2 * np.pi * f * t)) * 0.25 + np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t)
+        from scipy.signal import lfilter
+        a = np.exp(-2 * np.pi * (1800 + 2500 * np.exp(-t[0] * 10)) / SR)
+        x = lfilter([1 - a], [1, -a], x)
+        return (x * np.exp(-t * 7) * np.minimum(1, t / 0.003) * v).astype(np.float32)
+    def pad(fs, d, v):
+        m = int(d * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for f in fs:
+            for det in (0.996, 1.0, 1.004): x += np.sin(2 * np.pi * f * det * t + det * 7)
+        env = np.minimum(1, t / 0.6) * np.minimum(1, (d - t) / 0.6)
+        return (x * env * v).astype(np.float32)
+    def sub(f, v):
+        m = int(0.35 * SR); t = np.arange(m) / SR
+        return (np.sin(2 * np.pi * f * t) * np.exp(-t * 8) * v).astype(np.float32)
+    def hat(v):
+        m = int(0.05 * SR); t = np.arange(m) / SR
+        x = rng.standard_normal(m); x = x - np.convolve(x, np.ones(6) / 6, mode='same')
+        return (x * np.exp(-t * 90) * v).astype(np.float32)
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        add(int(t0 * SR), pad([mtof(r + i - 12) for i in iv[:3]], bar, 0.012))
+        for q in range(4): add(int((t0 + q * beat) * SR), sub(mtof(r - 24), 0.12))
+        for e in range(8):
+            k = [0, 1, 2, 3, 2, 1, 3, 2][(e + b) % 8]; oc = 12 if e % 4 == 3 else 0
+            add(int((t0 + e * beat / 2) * SR), pluck(mtof(r + iv[k % len(iv)] + oc), 0.05))
+            add(int((t0 + e * beat / 2 + beat / 4) * SR), hat(0.012 if e % 2 else 0.02))
+    return out[:n].astype(np.float32)
+
+
+def void(dur, bpm=92, seed=61, chords=None):
+    """Curious space-mystery bed (original): a low sub drone, a celesta motif that plays and stops, a soft clock tick
+    on 2 and 4, and a reverse swell every four bars. Light enough for comedy, dark enough for a black hole."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 3, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(57, [0, 3, 7, 14]), (53, [0, 4, 7, 11]), (50, [0, 3, 7, 14]), (52, [0, 5, 7, 10])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def celesta(f, v, d=0.9):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2.0 * f * t) * np.exp(-t * 6) + 0.18 * np.sin(2 * np.pi * 3.01 * f * t) * np.exp(-t * 11)
+        return (x * np.exp(-t * 4.2) * np.minimum(1, t / 0.002) * v).astype(np.float32)
+    def drone(f, d, v):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2 * f * t + 0.7) + 0.12 * np.sin(2 * np.pi * 3.003 * f * t)
+        env = np.minimum(1, t / 0.9) * np.minimum(1, (d - t) / 0.9) * (0.85 + 0.15 * np.sin(2 * np.pi * 0.25 * t))
+        return (x * env * v).astype(np.float32)
+    def tick(v):
+        m = int(0.03 * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * 1250 * t) * np.exp(-t * 260) + 0.4 * rng.standard_normal(m) * np.exp(-t * 600)
+        return (x * v).astype(np.float32)
+    def swell(d, v):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = rng.standard_normal(m); k = 1 + (t / d) * 30
+        y = np.zeros(m); acc = 0.0; a = np.exp(-2 * np.pi * (300 + 3500 * (t / d) ** 2) / SR)
+        for i in range(0, m, 64):  # piecewise one-pole low-pass that opens up as it rises
+            seg = x[i:i + 64]; aa = a[i]; o = np.empty(len(seg))
+            for j, s in enumerate(seg): acc = aa * acc + (1 - aa) * s; o[j] = acc
+            y[i:i + 64] = o
+        return (y * (t / d) ** 2.5 * v).astype(np.float32)
+    motifs = [[0, 2, None, 1, 3, None, 2, None], [1, None, 3, 2, None, 0, None, None], [2, 3, None, 1, None, 2, 0, None], [3, None, 2, None, 1, None, None, None]]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        add(int(t0 * SR), drone(mtof(r - 24), bar * 1.05, 0.1))
+        for e, k in enumerate(motifs[(b + seed) % len(motifs)]):
+            if k is None: continue
+            add(int((t0 + e * beat / 2) * SR), celesta(mtof(r + 12 + iv[k]), 0.07 if e % 2 == 0 else 0.05))
+        for q in (1, 3): add(int((t0 + q * beat) * SR), tick(0.05))
+        if b % 4 == 3: add(int((t0 + 2 * beat) * SR), swell(2 * beat, 0.05))
+    return out[:n].astype(np.float32)

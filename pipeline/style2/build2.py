@@ -23,7 +23,9 @@ def build(D, look=False):
     shutil.copy(f'{NM}/gsap/dist/gsap.min.js', f'{P}/assets/gsap.min.js')
     shutil.copy(f'{NM}/three/build/three.min.js', f'{P}/assets/three.min.js')
     shutil.copy('/home/claude/mindscope/assets/Rubik-VF.ttf', f'{P}/assets/fonts/Rubik-VF.ttf')
-    data = dict(dur=T.DUR, lines=T.W['lines'], words=T.WS, cue=cue, hot=S.get('hot', []))
+    if os.path.isdir(f'{D}/assets'):  # clip textures / images (loaded by THREE.TextureLoader; the renderer waits for them)
+        for fn in os.listdir(f'{D}/assets'): shutil.copy(f'{D}/assets/{fn}', f'{P}/assets/{fn}')
+    data = dict(dur=T.DUR, lines=T.W['lines'], words=T.WS, cue=cue, hot=S.get('hot', []), nn=S.get('nname'))
     open(f'{P}/assets/data.js', 'w').write('window.T = ' + json.dumps(data) + ';\n')
     if not look:
         import mix2
@@ -41,10 +43,11 @@ def build(D, look=False):
             html = html.replace(x, y)
         html = html.replace('<script src="assets/warm3d.js"></script>', '<script>window.KIT_SIZE={W:1920,H:1080,GW:1536,GH:864};</script>\n<script src="assets/warm3d.js"></script>')
     rep = {'__TITLE__': S['title'], '__DUR__': str(T.DUR), '__CSS__': S.get('css', ''), '__HTML__': S.get('html', ''),
-           '__CTA1__': S.get('cta1', 'FOLLOW'), '<i></i>YOU</div>': f"<i></i>{S.get('you', 'YOU')}</div>", '__CTA2__': S.get('cta2', 'for more'), '__KEYS__': S['keys'], '__TL__': S.get('tl', '')}
+           '__CTA1__': S.get('cta1', 'FOLLOW'), '<i></i>YOU</div>': f"<i></i>{S.get('you', 'YOU')}</div>", '__CTA2__': S.get('cta2', 'for more'), '__NN__': S.get('nname') or '', '__KEYS__': S['keys'], '__TL__': S.get('tl', '')}
     for a, b in rep.items(): html = html.replace(a, b)
     if S.get('scene'):  # kit mode: clip scene -> extra worlds -> kit, all inline and in this order
-        eng = open(f"{D}/{S['scene']}").read() + '\n' + open(f'{LIB}/mascot.js').read() + '\n' + open(f'{LIB}/bear.js').read() + '\n' + open(f'{LIB}/envs.js').read() + '\n' + open(f'{LIB}/kit3d.js').read()
+        talk = open(f'{D}/talk.js').read() + '\n' if os.path.exists(f'{D}/talk.js') else ''
+        eng = talk + open(f"{D}/{S['scene']}").read() + '\n' + open(f'{LIB}/duo.js').read() + '\n' + open(f'{LIB}/mascot.js').read() + '\n' + open(f'{LIB}/bear.js').read() + '\n' + open(f'{LIB}/envs.js').read() + '\n' + open(f'{LIB}/kit3d.js').read()
     else:
         eng = open(f'{LIB}/warm3d.js').read()
     # inline: the render compiler hoists external scripts, so the engine must sit after the keys script

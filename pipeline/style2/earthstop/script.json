@@ -1,0 +1,16 @@
+{"voices": {"N": {"mix": {"af_heart": 1.0}, "speed": 1.0}, "P": {"mix": {"am_puck": 1.0}, "speed": 1.0, "gain": 0.95}},
+ "lines": [
+  {"who": "P", "text": "What would happen if the Earth stopped spinning for five seconds?", "pause": 0.35},
+  {"who": "N", "text": "The ground would stop. You wouldn't.", "pause": 0.3},
+  {"who": "P", "text": "Wait, why not?", "pause": 0.3},
+  {"who": "N", "text": "At the equator, you're moving at a thousand miles an hour. So you keep flying east.", "pause": 0.35},
+  {"who": "P", "text": "And the air?", "pause": 0.3},
+  {"who": "N", "text": "It keeps going too. That's a wind almost five times faster than the strongest hurricane ever recorded.", "pause": 0.35},
+  {"who": "P", "text": "What about the oceans?", "pause": 0.3},
+  {"who": "N", "text": "They slam into the coasts as giant waves.", "pause": 0.35},
+  {"who": "P", "text": "And when it starts spinning again?", "pause": 0.3},
+  {"who": "N", "text": "Everything gets hit a second time.", "pause": 0.35},
+  {"who": "P", "text": "Is anywhere safe?", "pause": 0.3},
+  {"who": "N", "text": "The poles. Up there, the ground barely moves.", "pause": 0.4},
+  {"who": "N", "text": "So if anyone ever asks you...", "pause": 0.05}
+ ]}
