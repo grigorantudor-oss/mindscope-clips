@@ -1,0 +1,35 @@
+{
+ "format": "oddcolor",
+ "theme": "space",
+ "seed": 9817,
+ "title": [
+  [
+   [
+    "EYE MISSION:",
+    false
+   ]
+  ],
+  [
+   [
+    "FIND THE ",
+    false
+   ],
+   [
+    "ODD ONE",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Mission briefing: every grid hides one tile with a different shade. Find it before time runs out.",
+  "levels": [
+   "Stage one. Easy launch.",
+   "Stage two. Scan every row.",
+   "Stage three. The shades are closing in.",
+   "Stage four. Trust your first look.",
+   "Stage five. Almost out of orbit.",
+   "Stage six. Final mission!"
+  ],
+  "outro": "Which stage ended your mission? Tell me in the comments!"
+ }
+}

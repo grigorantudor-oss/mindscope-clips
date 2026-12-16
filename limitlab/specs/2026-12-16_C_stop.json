@@ -1,0 +1,30 @@
+{
+ "format": "stop",
+ "theme": "ocean",
+ "seed": 3935,
+ "target": 6.0,
+ "title": [
+  [
+   [
+    "SIX SECONDS FLAT",
+    false
+   ]
+  ],
+  [
+   [
+    "PAUSE ON ",
+    false
+   ],
+   [
+    "6.00",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Simple rule: pause the video at exactly six seconds. Not five point nine nine. Six.",
+  "ready": "Breathe in. Focus.",
+  "go": "Clock is live!",
+  "outro": "Six flat, or just a hair off? Write your time in the comments!"
+ }
+}

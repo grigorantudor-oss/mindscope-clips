@@ -1,0 +1,30 @@
+{
+ "format": "stop",
+ "theme": "forest",
+ "seed": 5004,
+ "target": 8.88,
+ "title": [
+  [
+   [
+    "TRIPLE EIGHT:",
+    false
+   ]
+  ],
+  [
+   [
+    "STOP ON ",
+    false
+   ],
+   [
+    "8.88",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Three eights in a row. Pause the video at exactly eight point eight eight.",
+  "ready": "Thumb hovering? Good.",
+  "go": "And it's moving!",
+  "outro": "Did you catch all three eights? Drop your number below!"
+ }
+}
