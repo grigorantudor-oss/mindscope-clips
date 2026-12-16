@@ -47,6 +47,8 @@ for L in W['lines']:
     if r is None:
         print(f"{L['i']:>4} {kind:>4}  {'':>6} {'':>6} {'':>6}   unvoiced  {L['text'][:60]}"); continue
     med, s0, s1, slope = r
+    if min(s0, s1) <= -8:  # an octave-low reading = creak / octave error on the last word: not a contour to correct
+        print(f"{L['i']:>4} {kind:>4}  {s0:+6.1f} {s1:+6.1f} {slope:+6.1f}   unreliable (kept)  {L['text'][:60]}"); continue
     need = (kind == 's' and (s1 > -1.5 or slope > -1.0)) or (kind == 'q' and slope < 3.0)
     action = 'keep'
     if need and not REPORT and kind in 'sq':
