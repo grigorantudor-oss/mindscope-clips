@@ -597,3 +597,200 @@ def puddle(dur, bpm=78, seed=123, chords=None):
         add(int(t0 * SR), bass(mtof(r - 12), 0.22)); add(int((t0 + 2.5 * beat) * SR), bass(mtof(r - 12 + 7), 0.15))
         for q in (1, 3): add(int((t0 + q * beat) * SR), rim(0.05))
     return out[:n].astype(np.float32)
+
+
+def breath(dur, bpm=90, seed=211, chords=None):
+    """Airy 'held breath' bed (original): slow-swelling sine pad, glassy bell plucks on an off-beat pattern,
+    a soft high tick on every beat like a countdown. Bright and a little tense."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 4, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(62, [0, 4, 7, 11]), (59, [0, 3, 7, 10]), (55, [0, 4, 7, 14]), (57, [0, 5, 7, 12])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def pad(fs, d):
+        m = int(d * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for f in fs:
+            for dt in (-0.004, 0.004): x += np.sin(2 * np.pi * f * (1 + dt) * t + rng.random() * 6)
+        envl = np.minimum(1, t / (d * 0.45)) * np.minimum(1, (d - t) / (d * 0.35))
+        return (x * envl * 0.018).astype(np.float32)
+    def bell(f, v):
+        m = int(1.4 * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) + 0.45 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 6) + 0.2 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 14)
+        return (x * np.exp(-t * 2.6) * np.minimum(1, t / 0.002) * v).astype(np.float32)
+    def tick(v):
+        m = int(0.03 * SR); t = np.arange(m) / SR
+        return (np.sin(2 * np.pi * 3200 * t) * np.exp(-t * 260) * v).astype(np.float32)
+    pat = [0.5, 1.5, 2.25, 3.0, 3.5]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        add(int(t0 * SR), pad([mtof(r - 12 + k) for k in iv[:3]], bar * 1.15))
+        for j, q in enumerate(pat):
+            add(int((t0 + q * beat) * SR), bell(mtof(r + 12 + iv[(j + b) % len(iv)]), 0.07 if j % 2 else 0.09))
+        for q in range(4): add(int((t0 + q * beat) * SR), tick(0.035 if q else 0.05))
+    return out[:n].astype(np.float32)
+
+
+def turbo(dur, bpm=118, seed=77, chords=None):
+    """Synthwave drive (original): four-on-the-floor kick, gated snare on 2 and 4, pulsing 8th-note bass, a bright
+    square-ish arpeggio, and the whole progression climbing a semitone every two bars, so it never stops speeding up."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 3, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(45, [0, 7, 12, 15]), (41, [0, 7, 12, 16]), (43, [0, 7, 12, 16]), (40, [0, 7, 12, 15])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def kick(v):
+        m = int(0.28 * SR); t = np.arange(m) / SR
+        return (np.sin(2 * np.pi * (48 + 90 * np.exp(-t * 28)) * t) * np.exp(-t * 9) * v).astype(np.float32)
+    def snare(v):
+        m = int(0.22 * SR); t = np.arange(m) / SR
+        x = rng.standard_normal(m) * np.exp(-t * 18) * 0.7 + np.sin(2 * np.pi * 190 * t) * np.exp(-t * 30) * 0.5
+        return (x * v).astype(np.float32)
+    def sq(f, d, v, harm=7):
+        m = int(d * SR); t = np.arange(m) / SR; x = np.zeros(m)
+        for k in range(1, harm * 2, 2): x += np.sin(2 * np.pi * f * k * t) / k
+        return (x * np.exp(-t * 7) * np.minimum(1, t / 0.003) * v).astype(np.float32)
+    def bass(f, d, v):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t) + 0.15 * np.sin(6 * np.pi * f * t)
+        return (x * np.minimum(1, t / 0.005) * np.exp(-t * 5) * v).astype(np.float32)
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]; r += b // 2   # climbs a semitone every two bars
+        for q in range(4): add(int((t0 + q * beat) * SR), kick(0.32))
+        for q in (1, 3): add(int((t0 + q * beat) * SR), snare(0.13))
+        for e in range(8): add(int((t0 + e * beat / 2) * SR), bass(mtof(r - 12), beat / 2 * 0.95, 0.16))
+        for s16 in range(16): add(int((t0 + s16 * beat / 4) * SR), sq(mtof(r + 12 + iv[s16 % 4]), beat / 4 * 0.9, 0.035))
+    hh = rng.standard_normal(len(out)).astype(np.float32); hh = hh - np.convolve(hh, np.ones(12) / 12, mode='same')
+    gate = np.zeros(len(out), np.float32)
+    for k in range(int(len(out) / SR / (beat / 2))): i = int((k * beat / 2 + beat / 4) * SR); gate[i:i + int(0.03 * SR)] = np.exp(-np.arange(min(int(0.03 * SR), len(out) - i)) / SR * 120)
+    out += hh * gate * 0.05
+    return out[:n].astype(np.float32)
+
+
+def beanstalk(dur, bpm=104, seed=55, chords=None):
+    """Growing-up bed (original): plucked harp (Karplus-Strong) running UP a pentatonic scale every bar, starting one
+    step higher each bar, over a round sine-bass bounce and a woodblock on the off-beats."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 3, np.float32); beat = 60 / bpm; bar = 4 * beat
+    scale = [0, 2, 4, 7, 9]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def pluck(f, v, d=0.9):
+        p = max(2, int(SR / f)); m = int(d * SR); buf = rng.uniform(-1, 1, p); y = np.zeros(m)
+        for i in range(m): y[i] = buf[i % p]; buf[i % p] = 0.5 * (buf[i % p] + buf[(i + 1) % p]) * 0.996
+        return (y * v).astype(np.float32)
+    cache = {}
+    def pl(mn, v):
+        if mn not in cache: cache[mn] = pluck(mtof(mn), 1.0)
+        return cache[mn] * v
+    def bass(f, v):
+        m = int(0.35 * SR); t = np.arange(m) / SR
+        return ((np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 7) * np.minimum(1, t / 0.006) * v).astype(np.float32)
+    def wood(v):
+        m = int(0.06 * SR); t = np.arange(m) / SR
+        return (np.sin(2 * np.pi * 1250 * t) * np.exp(-t * 90) * v).astype(np.float32)
+    roots = [60, 65, 67, 60]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r = roots[b % 4]
+        for k in range(8):   # eighth-note run up the scale, starting one step higher each bar
+            deg = k + b; mn = 60 + 12 * (deg // 5) + scale[deg % 5]
+            while mn > 84: mn -= 12
+            add(int((t0 + k * beat / 2) * SR), pl(mn, 0.10 if k % 2 == 0 else 0.07))
+        for q in (0, 1.5, 2, 3): add(int((t0 + q * beat) * SR), bass(mtof(r - 24), 0.2))
+        for q in (0.5, 1.5, 2.5, 3.5): add(int((t0 + q * beat) * SR), wood(0.05))
+    return out[:n].astype(np.float32)
+
+
+def nocturne(dur, bpm=70, seed=19, chords=None):
+    """Night-city bed (original): a soft electric-piano arpeggio (sine + bell overtone, gentle tremolo) over a low
+    drone and slow minor-seventh chords; sparse, a little lonely."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 5, np.float32); beat = 60 / bpm; bar = 4 * beat
+    prog = chords or [(57, [0, 3, 7, 10, 14]), (53, [0, 4, 7, 11, 14]), (55, [0, 4, 7, 10, 14]), (52, [0, 3, 7, 10, 15])]
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def ep(f, v, d=2.2):
+        m = int(d * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * f * t + 0.6 * np.sin(2 * np.pi * f * t) * np.exp(-t * 3)) + 0.25 * np.sin(2 * np.pi * f * 4.01 * t) * np.exp(-t * 9)
+        x *= (1 + 0.15 * np.sin(2 * np.pi * 4.5 * t))
+        return (x * np.exp(-t * 1.6) * np.minimum(1, t / 0.004) * v).astype(np.float32)
+    t = np.arange(len(out)) / SR
+    out += (np.sin(2 * np.pi * mtof(33) * t) * 0.03 + np.sin(2 * np.pi * mtof(40) * t + 1) * 0.02).astype(np.float32) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.07 * t)).astype(np.float32)
+    pat = [0, 2, 1, 3, 4, 2, 3, 1]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; r, iv = prog[b % len(prog)]
+        for k, j in enumerate(pat):
+            if (k + b) % 5 == 4: continue
+            add(int((t0 + k * beat / 2) * SR), ep(mtof(r + iv[j]), 0.07 if k % 2 else 0.09))
+        add(int(t0 * SR), ep(mtof(r - 12), 0.08, 3.5))
+    return out[:n].astype(np.float32)
+
+
+def tide(dur, bpm=92, seed=303, chords=None):
+    """Seaside bed (original): ocean-drum swells (filtered noise breathing every two beats), a plucked surf-guitar
+    line with tremolo and a slap-back echo in minor pentatonic, and a soft floor-tom pulse."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 3, np.float32); beat = 60 / bpm; bar = 4 * beat
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def pluck(f, d=0.8):
+        p = max(2, int(SR / f)); m = int(d * SR); buf = rng.uniform(-1, 1, p); y = np.zeros(m)
+        for i in range(m): y[i] = buf[i % p]; buf[i % p] = 0.5 * (buf[i % p] + buf[(i + 1) % p]) * 0.997
+        t = np.arange(m) / SR; return (y * (1 + 0.35 * np.sin(2 * np.pi * 6 * t))).astype(np.float32)
+    cache = {}
+    def pl(mn, v):
+        if mn not in cache: cache[mn] = pluck(mtof(mn))
+        return cache[mn] * v
+    def tom(v):
+        m = int(0.4 * SR); t = np.arange(m) / SR
+        return (np.sin(2 * np.pi * (70 + 40 * np.exp(-t * 18)) * t) * np.exp(-t * 7) * v).astype(np.float32)
+    nz = rng.standard_normal(len(out)).astype(np.float32); nz = np.convolve(nz, np.ones(24) / 24, mode='same')
+    tt = np.arange(len(out)) / SR; swell = (0.5 - 0.5 * np.cos(2 * np.pi * tt / (2 * beat))) ** 2
+    out += nz * swell.astype(np.float32) * 0.25
+    riff = [57, 60, 62, 64, 67, 64, 62, 60, 57, 55, 57, 60, 62, 60, 57, 55]
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar
+        for k in range(8):
+            mn = riff[(k + 8 * (b % 2)) % 16] + (0 if b % 4 < 2 else -2)
+            add(int((t0 + k * beat / 2) * SR), pl(mn, 0.08)); add(int((t0 + k * beat / 2 + 0.11) * SR), pl(mn, 0.03))
+        for q in (0, 2, 2.5): add(int((t0 + q * beat) * SR), tom(0.16))
+    return out[:n].astype(np.float32)
+
+
+def tremor(dur, bpm=100, seed=404, chords=None):
+    """Earthquake-lab bed (original): taiko-style low drums in a rolling triplet groove, a sub-bass pulse that
+    swells every bar, and a bowed drone a fifth apart; tense but bouncy."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); out = np.zeros(n + SR * 3, np.float32); beat = 60 / bpm; bar = 4 * beat
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def add(i, x):
+        if i < 0 or i >= len(out): return
+        x = x[: len(out) - i]; out[i:i + len(x)] += x
+    def taiko(f, v):
+        m = int(0.6 * SR); t = np.arange(m) / SR
+        x = np.sin(2 * np.pi * (f + 60 * np.exp(-t * 30)) * t) * np.exp(-t * 6) + rng.standard_normal(m) * np.exp(-t * 40) * 0.35
+        return (x * v).astype(np.float32)
+    def rim(v):
+        m = int(0.05 * SR); t = np.arange(m) / SR
+        return ((np.sin(2 * np.pi * 900 * t) + rng.standard_normal(m) * 0.5) * np.exp(-t * 120) * v).astype(np.float32)
+    t = np.arange(len(out)) / SR
+    drone = np.sin(2 * np.pi * mtof(38) * t) + 0.6 * np.sin(2 * np.pi * mtof(45) * t + 1) + 0.25 * np.sin(2 * np.pi * mtof(50) * t)
+    out += (drone * (0.6 + 0.4 * np.sin(2 * np.pi * t / bar)) * 0.025).astype(np.float32)
+    trip = beat / 3
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar
+        for k, (q, f, v) in enumerate([(0, 62, 0.34), (2 * trip, 70, 0.16), (beat, 62, 0.22), (2 * beat, 58, 0.34), (2 * beat + 2 * trip, 70, 0.16), (3 * beat, 66, 0.2), (3 * beat + trip, 66, 0.14), (3 * beat + 2 * trip, 70, 0.18)]):
+            add(int((t0 + q) * SR), taiko(f, v))
+        for q in (1, 3): add(int((t0 + q * beat + beat / 2) * SR), rim(0.06))
+        m = int(bar * SR); tt = np.arange(m) / SR
+        add(int(t0 * SR), (np.sin(2 * np.pi * 41 * tt) * np.sin(np.pi * tt / bar) ** 2 * 0.12).astype(np.float32))
+    return out[:n].astype(np.float32)

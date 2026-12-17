@@ -516,3 +516,130 @@ def fwump(gain=0.25):                 # umbrella snapping open
     return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
 
 LIB.update(rainbed=rainbed, thunder=thunder, fwump=fwump)
+
+# ---- oxygen set ----
+def crumble(dur=1.6, gain=0.3):       # concrete falling apart: many small rock knocks over a dusty rumble
+    n, t = _t(dur); r = np.random.default_rng(31); x = np.zeros(n, np.float32)
+    for k in range(int(dur * 70)):
+        i = int(r.random() ** 0.7 * n * 0.9); m = int(0.03 * SR); tt = np.arange(m) / SR
+        f = 300 + 900 * r.random(); x[i:i + m] += (np.sin(2 * np.pi * f * tt) * np.exp(-tt * 120) + r.standard_normal(m) * np.exp(-tt * 200) * 0.6)[: n - i] * (0.3 + 0.7 * r.random())
+    x += _lp1(r.standard_normal(n), 220) * 6 * np.exp(-t * 1.2)
+    x *= np.minimum(1, np.minimum(t / 0.02, (dur - t) / 0.4))
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def earpop(gain=0.3):                 # ears popping: a soft low thump with a short high ring
+    n, t = _t(0.6)
+    x = np.sin(2 * np.pi * (70 + 40 * np.exp(-t * 20)) * t) * np.exp(-t * 9) + 0.25 * np.sin(2 * np.pi * 2900 * t) * np.exp(-t * 7)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def rewind(dur=1.0, gain=0.25):       # tape rewind: chirpy noise sweeping up in pitch
+    n, t = _t(dur); r = np.random.default_rng(5)
+    f = 300 * (12 ** (t / dur)); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sign(np.sin(ph)) * 0.3 + _bp(r.standard_normal(n), 3000, 0.7) * 0.5
+    x *= 0.6 + 0.4 * np.sin(2 * np.pi * 17 * t)
+    x *= np.minimum(1, np.minimum(t / 0.05, (dur - t) / 0.1))
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+LIB.update(crumble=crumble, earpop=earpop, rewind=rewind)
+
+# ---- car set ----
+def engine(dur=1.6, gain=0.3, f0=60, f1=240):  # engine revving up: buzzy harmonics gliding up
+    n, t = _t(dur); f = f0 * (f1 / f0) ** (t / dur); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = sum(np.sin(k * ph) / k for k in range(1, 9)) * (0.8 + 0.2 * np.sin(2 * np.pi * 31 * t))
+    x *= np.minimum(1, np.minimum(t / 0.05, (dur - t) / 0.15))
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def screech(dur=0.9, gain=0.2):       # tire squeal
+    n, t = _t(dur); r = np.random.default_rng(13)
+    x = _bp(r.standard_normal(n), 2400, 12) * (1 + 0.4 * np.sin(2 * np.pi * 9 * t)) + 0.4 * np.sin(2 * np.pi * (2300 + 120 * np.sin(2 * np.pi * 7 * t)) * t)
+    x *= np.minimum(1, np.minimum(t / 0.04, (dur - t) / 0.3))
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def sonicboom(gain=0.4):              # sonic boom: two sharp booms (N-wave) + rolling tail
+    n, t = _t(2.0); r = np.random.default_rng(3)
+    def boom(at):
+        u = t - at; m = u >= 0
+        return np.where(m, np.sin(2 * np.pi * (40 + 60 * np.exp(-np.abs(u) * 25)) * u) * np.exp(-np.abs(u) * 7), 0)
+    x = boom(0.0) + 0.8 * boom(0.14) + _lp1(r.standard_normal(n), 160) * 5 * np.exp(-t * 1.8) * (t > 0.05)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+LIB.update(engine=engine, screech=screech, sonicboom=sonicboom)
+
+# ---- grow set ----
+def bonk(gain=0.35):                  # head hits the door frame: hollow wooden knock + cartoon ring
+    n, t = _t(0.5)
+    x = np.sin(2 * np.pi * 180 * t) * np.exp(-t * 30) + 0.5 * np.sin(2 * np.pi * 520 * t) * np.exp(-t * 45) + 0.25 * np.sin(2 * np.pi * (1400 - 600 * t) * t) * np.exp(-t * 8)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def growl_up(dur=1.2, gain=0.2):      # growing: a creaky rising stretch
+    n, t = _t(dur); r = np.random.default_rng(8)
+    f = 90 * (4 ** (t / dur)); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (np.sin(ph) + 0.5 * np.sin(2 * ph)) * (0.6 + 0.4 * (r.random(n) > 0.97)) + _bp(r.standard_normal(n), 700, 4) * 0.3
+    x *= np.minimum(1, np.minimum(t / 0.05, (dur - t) / 0.2))
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+LIB.update(bonk=bonk, growl_up=growl_up)
+
+# ---- last-light set ----
+def crickets(dur=4.0, gain=0.06):     # night crickets: chirp trains
+    n, t = _t(dur); r = np.random.default_rng(29); x = np.zeros(n)
+    for c in range(3):
+        f = 4200 + 600 * c; ph0 = r.random()
+        chirp = (np.sin(2 * np.pi * (2.3 + 0.4 * c) * t + ph0 * 6) > 0.6).astype(float)
+        x += np.sin(2 * np.pi * f * t) * chirp * (0.5 + 0.5 * np.sin(2 * np.pi * 30 * t))
+    x *= np.minimum(1, np.minimum(t / 0.5, (dur - t) / 0.5))
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def powerdown(dur=1.2, gain=0.25):    # mains hum winding down + relay clunk
+    n, t = _t(dur); f = 120 * (1 - 0.85 * (t / dur) ** 0.7); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph)) * (1 - t / dur)
+    m = int(0.05 * SR); x[:m] += np.sin(2 * np.pi * 300 * np.arange(m) / SR) * np.exp(-np.arange(m) / SR * 80) * 1.5
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def switch(gain=0.3):                 # light switch click
+    n, t = _t(0.12); r = np.random.default_rng(2)
+    x = r.standard_normal(n) * np.exp(-t * 300) + 0.6 * np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 200)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def hum(dur=2.0, gain=0.08):          # soft electric glow hum
+    n, t = _t(dur); x = np.sin(2 * np.pi * 110 * t) + 0.4 * np.sin(2 * np.pi * 220 * t) + 0.15 * np.sin(2 * np.pi * 880 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 3 * t))
+    x *= np.minimum(1, np.minimum(t / 0.3, (dur - t) / 0.4))
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+LIB.update(crickets=crickets, powerdown=powerdown, switch=switch, hum=hum)
+
+# ---- tsunami set ----
+def gull(gain=0.12):                  # seagull cry
+    n, t = _t(0.7); f = 1700 - 700 * (t / 0.7) + 200 * np.sin(2 * np.pi * 9 * t)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.4 * np.sin(4 * np.pi * np.cumsum(f) / SR)
+    x *= np.minimum(1, t / 0.03) * np.exp(-t * 3)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def jetby(dur=2.4, gain=0.25):        # jet flyover: broadband roar sweeping past (doppler)
+    n, t = _t(dur); r = np.random.default_rng(17); u = t / dur
+    x = _bp(r.standard_normal(n), 900, 0.8) * 0.7 + _lp1(r.standard_normal(n), 260) * 2.5
+    x *= np.exp(-((u - 0.45) / 0.22) ** 2)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def recede(dur=2.0, gain=0.2):        # sea draining away: hiss of water over sand, fading
+    n, t = _t(dur); r = np.random.default_rng(23)
+    x = _bp(r.standard_normal(n), 2200, 1.2) * (1 - t / dur) ** 1.5 * (0.7 + 0.3 * np.sin(2 * np.pi * 3 * t))
+    x *= np.minimum(1, t / 0.15)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+LIB.update(gull=gull, jetby=jetby, recede=recede)
+
+# ---- quake set ----
+def gong(dur=2.5, gain=0.25):         # the planet ringing like a bell
+    n, t = _t(dur)
+    x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, a, d in [(110, 1, 1.2), (176, 0.6, 1.6), (262, 0.4, 2.2), (393, 0.25, 3.0), (531, 0.15, 3.8)])
+    x *= (1 + 0.1 * np.sin(2 * np.pi * 3 * t)) * np.minimum(1, t / 0.01)
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+def grind(dur=1.2, gain=0.25):        # rock grinding / fault slipping
+    n, t = _t(dur); r = np.random.default_rng(41)
+    x = _lp1(r.standard_normal(n), 400) * 4 * (0.5 + 0.5 * (r.random(n) > 0.85)) + _bp(r.standard_normal(n), 1200, 3) * 0.4
+    x *= np.minimum(1, np.minimum(t / 0.06, (dur - t) / 0.3))
+    return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
+
+LIB.update(gong=gong, grind=grind)
