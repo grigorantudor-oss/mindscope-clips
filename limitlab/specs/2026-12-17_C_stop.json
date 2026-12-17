@@ -1,0 +1,30 @@
+{
+ "format": "stop",
+ "theme": "lab",
+ "seed": 6552,
+ "target": 15.0,
+ "title": [
+  [
+   [
+    "STOP THE CLOCK",
+    false
+   ]
+  ],
+  [
+   [
+    "AT EXACTLY ",
+    false
+   ],
+   [
+    "15.00",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Fifteen seconds on the clock. Pause the video at exactly fifteen point zero zero.",
+  "ready": "Get set. You only get one shot.",
+  "go": "Starting now!",
+  "outro": "Too early, too late, or dead on fifteen? Comment your time!"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "format": "stop",
+ "theme": "ocean",
+ "seed": 5177,
+ "target": 13.0,
+ "title": [
+  [
+   [
+    "UNLUCKY 13?",
+    false
+   ]
+  ],
+  [
+   [
+    "STOP ON ",
+    false
+   ],
+   [
+    "13.00",
+    true
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Thirteen is called unlucky. Prove it wrong: pause the video at exactly thirteen point zero zero.",
+  "ready": "Thumb on the screen, eyes on the clock.",
+  "go": "Off it goes!",
+  "outro": "Lucky or unlucky? Tell me your time in the comments!"
+ }
+}

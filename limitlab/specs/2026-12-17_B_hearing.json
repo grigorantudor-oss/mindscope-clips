@@ -1,0 +1,33 @@
+{
+ "format": "hearing",
+ "theme": "forest",
+ "seed": 6556,
+ "title": [
+  [
+   [
+    "DARE A FRIEND:",
+    false
+   ]
+  ],
+  [
+   [
+    "WHO HEARS ",
+    false
+   ],
+   [
+    "LONGER",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ]
+ ],
+ "lines": {
+  "intro": "Dare a friend: who hears it longer? Headphones on, volume low.",
+  "rule": "The pitch keeps rising. When it goes quiet for you, note the number.",
+  "go": "Ready? Listen closely.",
+  "outro": "Who lasted longer, you or your friend? Post both numbers below!"
+ }
+}
