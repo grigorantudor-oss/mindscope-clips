@@ -1,0 +1,1484 @@
+{
+"duration": 63.853,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if you fell off a cruise ship at night?",
+"start": 0.0,
+"end": 1.799
+},
+{
+"i": 2,
+"who": "N",
+"text": "Two seconds of falling. Then the sea hits you at forty-five miles an hour.",
+"start": 2.249,
+"end": 6.316
+},
+{
+"i": 3,
+"who": "N",
+"text": "Under the water, your body wants to gasp. Don't. Not yet.",
+"start": 7.216,
+"end": 10.572
+},
+{
+"i": 4,
+"who": "N",
+"text": "You surface beside a wall of steel. In one minute, it's six hundred meters away.",
+"start": 11.372,
+"end": 15.862
+},
+{
+"i": 5,
+"who": "N",
+"text": "Up on deck, the party goes on. Nobody saw you fall.",
+"start": 16.362,
+"end": 19.465
+},
+{
+"i": 6,
+"who": "N",
+"text": "Then the cold hits. For a minute, you can't control your breathing. Float. Let it pass.",
+"start": 20.065,
+"end": 24.905
+},
+{
+"i": 7,
+"who": "N",
+"text": "You have about ten minutes before your arms quit. Spend them right.",
+"start": 25.505,
+"end": 28.753
+},
+{
+"i": 8,
+"who": "N",
+"text": "Don't chase the ship. From up there, you're just a head in the waves.",
+"start": 29.253,
+"end": 32.594
+},
+{
+"i": 9,
+"who": "N",
+"text": "Then, a blinking light. Orange smoke. Someone did see you.",
+"start": 33.294,
+"end": 36.729
+},
+{
+"i": 10,
+"who": "N",
+"text": "A ring that lights itself, dropped from the bridge. It marks the spot. That's where your ten minutes go.",
+"start": 37.129,
+"end": 42.817
+},
+{
+"i": 11,
+"who": "N",
+"text": "Kick to it. Arms through. Knees up. Stay still, and keep your heat.",
+"start": 43.217,
+"end": 46.811
+},
+{
+"i": 12,
+"who": "N",
+"text": "Far away, the ship is turning back along its own wake.",
+"start": 47.411,
+"end": 50.335
+},
+{
+"i": 13,
+"who": "N",
+"text": "Only about one in five people who go overboard is found alive.",
+"start": 50.835,
+"end": 54.905
+},
+{
+"i": 14,
+"who": "N",
+"text": "If you ever see someone fall: shout, throw anything that floats, and keep pointing.",
+"start": 55.405,
+"end": 60.004
+},
+{
+"i": 15,
+"who": "N",
+"text": "And the next time you lean over that rail at night, ask yourself...",
+"start": 60.404,
+"end": 63.603
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.12,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.12,
+"end": 0.2,
+"line": 1,
+"who": "P"
+},
+{
+"w": "you",
+"start": 0.2,
+"end": 0.31,
+"line": 1,
+"who": "P"
+},
+{
+"w": "fell",
+"start": 0.31,
+"end": 0.49,
+"line": 1,
+"who": "P"
+},
+{
+"w": "off",
+"start": 0.49,
+"end": 0.66,
+"line": 1,
+"who": "P"
+},
+{
+"w": "a",
+"start": 0.66,
+"end": 0.7,
+"line": 1,
+"who": "P"
+},
+{
+"w": "cruise",
+"start": 0.7,
+"end": 0.99,
+"line": 1,
+"who": "P"
+},
+{
+"w": "ship",
+"start": 0.99,
+"end": 1.24,
+"line": 1,
+"who": "P"
+},
+{
+"w": "at",
+"start": 1.24,
+"end": 1.33,
+"line": 1,
+"who": "P"
+},
+{
+"w": "night?",
+"start": 1.33,
+"end": 1.76,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Two",
+"start": 2.199,
+"end": 2.459,
+"line": 2,
+"who": "N"
+},
+{
+"w": "seconds",
+"start": 2.459,
+"end": 2.879,
+"line": 2,
+"who": "N"
+},
+{
+"w": "of",
+"start": 2.879,
+"end": 2.949,
+"line": 2,
+"who": "N"
+},
+{
+"w": "falling.",
+"start": 2.949,
+"end": 3.469,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Then",
+"start": 3.839,
+"end": 3.969,
+"line": 2,
+"who": "N"
+},
+{
+"w": "the",
+"start": 3.969,
+"end": 4.029,
+"line": 2,
+"who": "N"
+},
+{
+"w": "sea",
+"start": 4.029,
+"end": 4.299,
+"line": 2,
+"who": "N"
+},
+{
+"w": "hits",
+"start": 4.299,
+"end": 4.549,
+"line": 2,
+"who": "N"
+},
+{
+"w": "you",
+"start": 4.549,
+"end": 4.649,
+"line": 2,
+"who": "N"
+},
+{
+"w": "at",
+"start": 4.649,
+"end": 4.759,
+"line": 2,
+"who": "N"
+},
+{
+"w": "forty-",
+"start": 4.759,
+"end": 5.139,
+"line": 2,
+"who": "N"
+},
+{
+"w": "five",
+"start": 5.139,
+"end": 5.469,
+"line": 2,
+"who": "N"
+},
+{
+"w": "miles",
+"start": 5.469,
+"end": 5.839,
+"line": 2,
+"who": "N"
+},
+{
+"w": "an",
+"start": 5.839,
+"end": 5.919,
+"line": 2,
+"who": "N"
+},
+{
+"w": "hour.",
+"start": 5.919,
+"end": 6.289,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Under",
+"start": 7.226,
+"end": 7.436,
+"line": 3,
+"who": "N"
+},
+{
+"w": "the",
+"start": 7.436,
+"end": 7.526,
+"line": 3,
+"who": "N"
+},
+{
+"w": "water,",
+"start": 7.526,
+"end": 7.906,
+"line": 3,
+"who": "N"
+},
+{
+"w": "your",
+"start": 7.906,
+"end": 8.076,
+"line": 3,
+"who": "N"
+},
+{
+"w": "body",
+"start": 8.076,
+"end": 8.356,
+"line": 3,
+"who": "N"
+},
+{
+"w": "wants",
+"start": 8.356,
+"end": 8.616,
+"line": 3,
+"who": "N"
+},
+{
+"w": "to",
+"start": 8.616,
+"end": 8.686,
+"line": 3,
+"who": "N"
+},
+{
+"w": "gasp.",
+"start": 8.686,
+"end": 9.176,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Don't.",
+"start": 9.506,
+"end": 9.926,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Not",
+"start": 9.956,
+"end": 10.196,
+"line": 3,
+"who": "N"
+},
+{
+"w": "yet.",
+"start": 10.196,
+"end": 10.526,
+"line": 3,
+"who": "N"
+},
+{
+"w": "You",
+"start": 11.322,
+"end": 11.472,
+"line": 4,
+"who": "N"
+},
+{
+"w": "surface",
+"start": 11.472,
+"end": 11.972,
+"line": 4,
+"who": "N"
+},
+{
+"w": "beside",
+"start": 11.972,
+"end": 12.352,
+"line": 4,
+"who": "N"
+},
+{
+"w": "a",
+"start": 12.352,
+"end": 12.402,
+"line": 4,
+"who": "N"
+},
+{
+"w": "wall",
+"start": 12.402,
+"end": 12.712,
+"line": 4,
+"who": "N"
+},
+{
+"w": "of",
+"start": 12.712,
+"end": 12.772,
+"line": 4,
+"who": "N"
+},
+{
+"w": "steel.",
+"start": 12.772,
+"end": 13.242,
+"line": 4,
+"who": "N"
+},
+{
+"w": "In",
+"start": 13.652,
+"end": 13.762,
+"line": 4,
+"who": "N"
+},
+{
+"w": "one",
+"start": 13.762,
+"end": 13.982,
+"line": 4,
+"who": "N"
+},
+{
+"w": "minute,",
+"start": 13.982,
+"end": 14.292,
+"line": 4,
+"who": "N"
+},
+{
+"w": "it's",
+"start": 14.402,
+"end": 14.632,
+"line": 4,
+"who": "N"
+},
+{
+"w": "six",
+"start": 14.632,
+"end": 14.832,
+"line": 4,
+"who": "N"
+},
+{
+"w": "hundred",
+"start": 14.832,
+"end": 15.102,
+"line": 4,
+"who": "N"
+},
+{
+"w": "meters",
+"start": 15.102,
+"end": 15.412,
+"line": 4,
+"who": "N"
+},
+{
+"w": "away.",
+"start": 15.412,
+"end": 15.832,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Up",
+"start": 16.372,
+"end": 16.512,
+"line": 5,
+"who": "N"
+},
+{
+"w": "on",
+"start": 16.512,
+"end": 16.682,
+"line": 5,
+"who": "N"
+},
+{
+"w": "deck,",
+"start": 16.682,
+"end": 16.972,
+"line": 5,
+"who": "N"
+},
+{
+"w": "the",
+"start": 16.972,
+"end": 17.052,
+"line": 5,
+"who": "N"
+},
+{
+"w": "party",
+"start": 17.052,
+"end": 17.422,
+"line": 5,
+"who": "N"
+},
+{
+"w": "goes",
+"start": 17.422,
+"end": 17.712,
+"line": 5,
+"who": "N"
+},
+{
+"w": "on.",
+"start": 17.712,
+"end": 18.012,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Nobody",
+"start": 18.302,
+"end": 18.742,
+"line": 5,
+"who": "N"
+},
+{
+"w": "saw",
+"start": 18.742,
+"end": 18.882,
+"line": 5,
+"who": "N"
+},
+{
+"w": "you",
+"start": 18.882,
+"end": 19.052,
+"line": 5,
+"who": "N"
+},
+{
+"w": "fall.",
+"start": 19.052,
+"end": 19.422,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Then",
+"start": 20.015,
+"end": 20.175,
+"line": 6,
+"who": "N"
+},
+{
+"w": "the",
+"start": 20.175,
+"end": 20.255,
+"line": 6,
+"who": "N"
+},
+{
+"w": "cold",
+"start": 20.255,
+"end": 20.595,
+"line": 6,
+"who": "N"
+},
+{
+"w": "hits.",
+"start": 20.595,
+"end": 21.075,
+"line": 6,
+"who": "N"
+},
+{
+"w": "For",
+"start": 21.295,
+"end": 21.455,
+"line": 6,
+"who": "N"
+},
+{
+"w": "a",
+"start": 21.455,
+"end": 21.485,
+"line": 6,
+"who": "N"
+},
+{
+"w": "minute,",
+"start": 21.485,
+"end": 21.735,
+"line": 6,
+"who": "N"
+},
+{
+"w": "you",
+"start": 21.735,
+"end": 21.865,
+"line": 6,
+"who": "N"
+},
+{
+"w": "can't",
+"start": 21.865,
+"end": 22.125,
+"line": 6,
+"who": "N"
+},
+{
+"w": "control",
+"start": 22.125,
+"end": 22.515,
+"line": 6,
+"who": "N"
+},
+{
+"w": "your",
+"start": 22.515,
+"end": 22.665,
+"line": 6,
+"who": "N"
+},
+{
+"w": "breathing.",
+"start": 22.665,
+"end": 23.175,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Float.",
+"start": 23.435,
+"end": 23.965,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Let",
+"start": 24.105,
+"end": 24.265,
+"line": 6,
+"who": "N"
+},
+{
+"w": "it",
+"start": 24.265,
+"end": 24.355,
+"line": 6,
+"who": "N"
+},
+{
+"w": "pass.",
+"start": 24.355,
+"end": 24.865,
+"line": 6,
+"who": "N"
+},
+{
+"w": "You",
+"start": 25.455,
+"end": 25.605,
+"line": 7,
+"who": "N"
+},
+{
+"w": "have",
+"start": 25.605,
+"end": 25.765,
+"line": 7,
+"who": "N"
+},
+{
+"w": "about",
+"start": 25.765,
+"end": 26.005,
+"line": 7,
+"who": "N"
+},
+{
+"w": "ten",
+"start": 26.005,
+"end": 26.235,
+"line": 7,
+"who": "N"
+},
+{
+"w": "minutes",
+"start": 26.235,
+"end": 26.545,
+"line": 7,
+"who": "N"
+},
+{
+"w": "before",
+"start": 26.545,
+"end": 26.815,
+"line": 7,
+"who": "N"
+},
+{
+"w": "your",
+"start": 26.815,
+"end": 26.965,
+"line": 7,
+"who": "N"
+},
+{
+"w": "arms",
+"start": 26.965,
+"end": 27.225,
+"line": 7,
+"who": "N"
+},
+{
+"w": "quit.",
+"start": 27.225,
+"end": 27.585,
+"line": 7,
+"who": "N"
+},
+{
+"w": "Spend",
+"start": 27.835,
+"end": 28.185,
+"line": 7,
+"who": "N"
+},
+{
+"w": "them",
+"start": 28.185,
+"end": 28.315,
+"line": 7,
+"who": "N"
+},
+{
+"w": "right.",
+"start": 28.315,
+"end": 28.705,
+"line": 7,
+"who": "N"
+},
+{
+"w": "Don't",
+"start": 29.203,
+"end": 29.443,
+"line": 8,
+"who": "N"
+},
+{
+"w": "chase",
+"start": 29.443,
+"end": 29.753,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 29.753,
+"end": 29.833,
+"line": 8,
+"who": "N"
+},
+{
+"w": "ship.",
+"start": 29.833,
+"end": 30.213,
+"line": 8,
+"who": "N"
+},
+{
+"w": "From",
+"start": 30.523,
+"end": 30.713,
+"line": 8,
+"who": "N"
+},
+{
+"w": "up",
+"start": 30.713,
+"end": 30.863,
+"line": 8,
+"who": "N"
+},
+{
+"w": "there,",
+"start": 30.863,
+"end": 31.173,
+"line": 8,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 31.173,
+"end": 31.333,
+"line": 8,
+"who": "N"
+},
+{
+"w": "just",
+"start": 31.333,
+"end": 31.573,
+"line": 8,
+"who": "N"
+},
+{
+"w": "a",
+"start": 31.573,
+"end": 31.603,
+"line": 8,
+"who": "N"
+},
+{
+"w": "head",
+"start": 31.603,
+"end": 31.803,
+"line": 8,
+"who": "N"
+},
+{
+"w": "in",
+"start": 31.803,
+"end": 31.883,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 31.883,
+"end": 31.963,
+"line": 8,
+"who": "N"
+},
+{
+"w": "waves.",
+"start": 31.963,
+"end": 32.553,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Then,",
+"start": 33.244,
+"end": 33.514,
+"line": 9,
+"who": "N"
+},
+{
+"w": "a",
+"start": 33.514,
+"end": 33.574,
+"line": 9,
+"who": "N"
+},
+{
+"w": "blinking",
+"start": 33.574,
+"end": 33.984,
+"line": 9,
+"who": "N"
+},
+{
+"w": "light.",
+"start": 33.984,
+"end": 34.324,
+"line": 9,
+"who": "N"
+},
+{
+"w": "Orange",
+"start": 34.464,
+"end": 34.824,
+"line": 9,
+"who": "N"
+},
+{
+"w": "smoke.",
+"start": 34.824,
+"end": 35.364,
+"line": 9,
+"who": "N"
+},
+{
+"w": "Someone",
+"start": 35.604,
+"end": 36.054,
+"line": 9,
+"who": "N"
+},
+{
+"w": "did",
+"start": 36.054,
+"end": 36.234,
+"line": 9,
+"who": "N"
+},
+{
+"w": "see",
+"start": 36.234,
+"end": 36.444,
+"line": 9,
+"who": "N"
+},
+{
+"w": "you.",
+"start": 36.444,
+"end": 36.684,
+"line": 9,
+"who": "N"
+},
+{
+"w": "A",
+"start": 37.139,
+"end": 37.219,
+"line": 10,
+"who": "N"
+},
+{
+"w": "ring",
+"start": 37.219,
+"end": 37.569,
+"line": 10,
+"who": "N"
+},
+{
+"w": "that",
+"start": 37.569,
+"end": 37.739,
+"line": 10,
+"who": "N"
+},
+{
+"w": "lights",
+"start": 37.739,
+"end": 38.049,
+"line": 10,
+"who": "N"
+},
+{
+"w": "itself,",
+"start": 38.049,
+"end": 38.549,
+"line": 10,
+"who": "N"
+},
+{
+"w": "dropped",
+"start": 38.549,
+"end": 38.959,
+"line": 10,
+"who": "N"
+},
+{
+"w": "from",
+"start": 38.959,
+"end": 39.109,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 39.109,
+"end": 39.189,
+"line": 10,
+"who": "N"
+},
+{
+"w": "bridge.",
+"start": 39.189,
+"end": 39.679,
+"line": 10,
+"who": "N"
+},
+{
+"w": "It",
+"start": 39.949,
+"end": 40.089,
+"line": 10,
+"who": "N"
+},
+{
+"w": "marks",
+"start": 40.089,
+"end": 40.419,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 40.419,
+"end": 40.499,
+"line": 10,
+"who": "N"
+},
+{
+"w": "spot.",
+"start": 40.499,
+"end": 41.039,
+"line": 10,
+"who": "N"
+},
+{
+"w": "That's",
+"start": 41.379,
+"end": 41.669,
+"line": 10,
+"who": "N"
+},
+{
+"w": "where",
+"start": 41.669,
+"end": 41.769,
+"line": 10,
+"who": "N"
+},
+{
+"w": "your",
+"start": 41.769,
+"end": 41.889,
+"line": 10,
+"who": "N"
+},
+{
+"w": "ten",
+"start": 41.889,
+"end": 42.109,
+"line": 10,
+"who": "N"
+},
+{
+"w": "minutes",
+"start": 42.109,
+"end": 42.409,
+"line": 10,
+"who": "N"
+},
+{
+"w": "go.",
+"start": 42.409,
+"end": 42.769,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Kick",
+"start": 43.167,
+"end": 43.427,
+"line": 11,
+"who": "N"
+},
+{
+"w": "to",
+"start": 43.427,
+"end": 43.597,
+"line": 11,
+"who": "N"
+},
+{
+"w": "it.",
+"start": 43.597,
+"end": 43.847,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Arms",
+"start": 43.847,
+"end": 44.197,
+"line": 11,
+"who": "N"
+},
+{
+"w": "through.",
+"start": 44.197,
+"end": 44.497,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Knees",
+"start": 44.497,
+"end": 44.797,
+"line": 11,
+"who": "N"
+},
+{
+"w": "up.",
+"start": 44.797,
+"end": 45.067,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Stay",
+"start": 45.377,
+"end": 45.647,
+"line": 11,
+"who": "N"
+},
+{
+"w": "still,",
+"start": 45.647,
+"end": 45.997,
+"line": 11,
+"who": "N"
+},
+{
+"w": "and",
+"start": 45.997,
+"end": 46.127,
+"line": 11,
+"who": "N"
+},
+{
+"w": "keep",
+"start": 46.127,
+"end": 46.337,
+"line": 11,
+"who": "N"
+},
+{
+"w": "your",
+"start": 46.337,
+"end": 46.427,
+"line": 11,
+"who": "N"
+},
+{
+"w": "heat.",
+"start": 46.427,
+"end": 46.767,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Far",
+"start": 47.411,
+"end": 47.721,
+"line": 12,
+"who": "N"
+},
+{
+"w": "away,",
+"start": 47.721,
+"end": 48.151,
+"line": 12,
+"who": "N"
+},
+{
+"w": "the",
+"start": 48.261,
+"end": 48.371,
+"line": 12,
+"who": "N"
+},
+{
+"w": "ship",
+"start": 48.371,
+"end": 48.651,
+"line": 12,
+"who": "N"
+},
+{
+"w": "is",
+"start": 48.651,
+"end": 48.781,
+"line": 12,
+"who": "N"
+},
+{
+"w": "turning",
+"start": 48.781,
+"end": 49.111,
+"line": 12,
+"who": "N"
+},
+{
+"w": "back",
+"start": 49.111,
+"end": 49.401,
+"line": 12,
+"who": "N"
+},
+{
+"w": "along",
+"start": 49.401,
+"end": 49.701,
+"line": 12,
+"who": "N"
+},
+{
+"w": "its",
+"start": 49.701,
+"end": 49.831,
+"line": 12,
+"who": "N"
+},
+{
+"w": "own",
+"start": 49.831,
+"end": 49.951,
+"line": 12,
+"who": "N"
+},
+{
+"w": "wake.",
+"start": 49.951,
+"end": 50.291,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Only",
+"start": 50.835,
+"end": 51.175,
+"line": 13,
+"who": "N"
+},
+{
+"w": "about",
+"start": 51.175,
+"end": 51.425,
+"line": 13,
+"who": "N"
+},
+{
+"w": "one",
+"start": 51.425,
+"end": 51.715,
+"line": 13,
+"who": "N"
+},
+{
+"w": "in",
+"start": 51.715,
+"end": 51.835,
+"line": 13,
+"who": "N"
+},
+{
+"w": "five",
+"start": 51.835,
+"end": 52.185,
+"line": 13,
+"who": "N"
+},
+{
+"w": "people",
+"start": 52.185,
+"end": 52.605,
+"line": 13,
+"who": "N"
+},
+{
+"w": "who",
+"start": 52.785,
+"end": 52.885,
+"line": 13,
+"who": "N"
+},
+{
+"w": "go",
+"start": 52.885,
+"end": 53.115,
+"line": 13,
+"who": "N"
+},
+{
+"w": "overboard",
+"start": 53.115,
+"end": 53.715,
+"line": 13,
+"who": "N"
+},
+{
+"w": "is",
+"start": 53.915,
+"end": 54.075,
+"line": 13,
+"who": "N"
+},
+{
+"w": "found",
+"start": 54.075,
+"end": 54.325,
+"line": 13,
+"who": "N"
+},
+{
+"w": "alive.",
+"start": 54.325,
+"end": 54.845,
+"line": 13,
+"who": "N"
+},
+{
+"w": "If",
+"start": 55.355,
+"end": 55.505,
+"line": 14,
+"who": "N"
+},
+{
+"w": "you",
+"start": 55.505,
+"end": 55.615,
+"line": 14,
+"who": "N"
+},
+{
+"w": "ever",
+"start": 55.615,
+"end": 55.825,
+"line": 14,
+"who": "N"
+},
+{
+"w": "see",
+"start": 55.825,
+"end": 56.065,
+"line": 14,
+"who": "N"
+},
+{
+"w": "someone",
+"start": 56.065,
+"end": 56.375,
+"line": 14,
+"who": "N"
+},
+{
+"w": "fall:",
+"start": 56.375,
+"end": 56.795,
+"line": 14,
+"who": "N"
+},
+{
+"w": "shout,",
+"start": 57.115,
+"end": 57.575,
+"line": 14,
+"who": "N"
+},
+{
+"w": "throw",
+"start": 57.715,
+"end": 58.055,
+"line": 14,
+"who": "N"
+},
+{
+"w": "anything",
+"start": 58.055,
+"end": 58.385,
+"line": 14,
+"who": "N"
+},
+{
+"w": "that",
+"start": 58.385,
+"end": 58.535,
+"line": 14,
+"who": "N"
+},
+{
+"w": "floats,",
+"start": 58.535,
+"end": 59.025,
+"line": 14,
+"who": "N"
+},
+{
+"w": "and",
+"start": 59.025,
+"end": 59.175,
+"line": 14,
+"who": "N"
+},
+{
+"w": "keep",
+"start": 59.175,
+"end": 59.385,
+"line": 14,
+"who": "N"
+},
+{
+"w": "pointing.",
+"start": 59.385,
+"end": 59.955,
+"line": 14,
+"who": "N"
+},
+{
+"w": "And",
+"start": 60.354,
+"end": 60.514,
+"line": 15,
+"who": "N"
+},
+{
+"w": "the",
+"start": 60.514,
+"end": 60.574,
+"line": 15,
+"who": "N"
+},
+{
+"w": "next",
+"start": 60.574,
+"end": 60.854,
+"line": 15,
+"who": "N"
+},
+{
+"w": "time",
+"start": 60.854,
+"end": 61.154,
+"line": 15,
+"who": "N"
+},
+{
+"w": "you",
+"start": 61.154,
+"end": 61.294,
+"line": 15,
+"who": "N"
+},
+{
+"w": "lean",
+"start": 61.294,
+"end": 61.534,
+"line": 15,
+"who": "N"
+},
+{
+"w": "over",
+"start": 61.534,
+"end": 61.704,
+"line": 15,
+"who": "N"
+},
+{
+"w": "that",
+"start": 61.704,
+"end": 61.904,
+"line": 15,
+"who": "N"
+},
+{
+"w": "rail",
+"start": 61.904,
+"end": 62.164,
+"line": 15,
+"who": "N"
+},
+{
+"w": "at",
+"start": 62.164,
+"end": 62.224,
+"line": 15,
+"who": "N"
+},
+{
+"w": "night,",
+"start": 62.224,
+"end": 62.564,
+"line": 15,
+"who": "N"
+},
+{
+"w": "ask",
+"start": 62.754,
+"end": 63.034,
+"line": 15,
+"who": "N"
+},
+{
+"w": "yourself...",
+"start": 63.034,
+"end": 63.554,
+"line": 15,
+"who": "N"
+}
+]
+}

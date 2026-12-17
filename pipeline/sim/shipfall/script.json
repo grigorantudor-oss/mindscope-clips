@@ -1,0 +1,23 @@
+{
+ "voices": {
+  "N": {"mix": {"af_heart": 1.0}, "speed": 1.0},
+  "P": {"mix": {"am_puck": 1.0}, "speed": 1.0, "gain": 0.95}
+ },
+ "lines": [
+  {"who": "P", "text": "What if you fell off a cruise ship at night?", "pause": 0.45},
+  {"who": "N", "text": "Two seconds of falling. Then the sea hits you at forty-five miles an hour.", "pause": 0.9},
+  {"who": "N", "text": "Under the water, your body wants to gasp. Don't. Not yet.", "pause": 0.8},
+  {"who": "N", "text": "You surface beside a wall of steel. In one minute, it's six hundred meters away.", "pause": 0.5},
+  {"who": "N", "text": "Up on deck, the party goes on. Nobody saw you fall.", "pause": 0.6},
+  {"who": "N", "text": "Then the cold hits. For a minute, you can't control your breathing. Float. Let it pass.", "pause": 0.6},
+  {"who": "N", "text": "You have about ten minutes before your arms quit. Spend them right.", "pause": 0.5},
+  {"who": "N", "text": "Don't chase the ship. From up there, you're just a head in the waves.", "pause": 0.7},
+  {"who": "N", "text": "Then, a blinking light. Orange smoke. Someone did see you.", "pause": 0.4},
+  {"who": "N", "text": "A ring that lights itself, dropped from the bridge. It marks the spot. That's where your ten minutes go.", "pause": 0.4},
+  {"who": "N", "text": "Kick to it. Arms through. Knees up. Stay still, and keep your heat.", "pause": 0.6},
+  {"who": "N", "text": "Far away, the ship is turning back along its own wake.", "pause": 0.5},
+  {"who": "N", "text": "Only about one in five people who go overboard is found alive.", "pause": 0.5},
+  {"who": "N", "text": "If you ever see someone fall: shout, throw anything that floats, and keep pointing.", "pause": 0.4},
+  {"who": "N", "text": "And the next time you lean over that rail at night, ask yourself...", "pause": 0.25}
+ ]
+}
