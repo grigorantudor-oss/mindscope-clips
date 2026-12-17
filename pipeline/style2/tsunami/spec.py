@@ -93,7 +93,7 @@ TL = r'''
   stk('#st1', wd(2, 'foot') - 0.05, c.L3 + 0.6, -3);
   lab('#ljet', wd(4, 'jet') - 0.1, c.L5 - 0.15);
   stk('#st2', wd(4, 'five') - 0.05, c.L5 - 0.1, 3);
-  lab('#lbldg', wd(6, 'taller') - 0.1, c.L7 - 0.15);
+  lab('#lbldg', wd(6, 'taller') - 0.1, wd(6, 'ten') - 0.12);
   stk('#st3', wd(6, 'ten') - 0.05, c.L7 - 0.1, -3);
   stk('#st4', wd(8, 'four') - 0.05, c.L9 - 0.1, 3);
   lab('#limp', wd(10, 'asteroid') + 0.1, wd(10, 'sent') - 0.1);

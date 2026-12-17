@@ -72,7 +72,12 @@ window.SCENE_BUILD = function (K) {
   const signT = tex(256, 128, (x, w, h) => { x.fillStyle = '#1fa36a'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; x.font = '900 40px Rubik, Arial'; x.textAlign = 'center'; x.fillText('HIGH', w / 2, 55); x.fillText('GROUND', w / 2, 102); });
   const sb = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.3, 0.03), [clay(0x1fa36a), clay(0x1fa36a), clay(0x1fa36a), clay(0x1fa36a), new THREE.MeshStandardMaterial({ map: signT }), clay(0x1fa36a)]); sb.position.y = 0.95; sign.add(sb);
   // the big wave: a long rounded ridge of water that rolls in and rises
-  const waveM = new THREE.MeshStandardMaterial({ color: 0x2f8fc8, roughness: 0.15, metalness: 0.1, transparent: true, opacity: 0.95 });
+  const waveT = tex(512, 256, (x, w, h) => { const g = x.createLinearGradient(0, 0, w, 0);
+    g.addColorStop(0, '#1d5f9a'); g.addColorStop(0.18, '#2f8fc8'); g.addColorStop(0.24, '#7fd0f0'); g.addColorStop(0.32, '#2f8fc8'); g.addColorStop(0.5, '#1d5f9a'); g.addColorStop(0.75, '#2f8fc8'); g.addColorStop(1, '#1d5f9a');
+    x.fillStyle = g; x.fillRect(0, 0, w, h); x.strokeStyle = 'rgba(255,255,255,.55)'; x.lineCap = 'round';
+    for (let i = 0; i < 60; i++) { const u = w * (0.05 + 0.35 * hash(i + 21)), v = h * hash(i + 41), L = 20 + 60 * hash(i + 61); x.lineWidth = 3 + 5 * hash(i + 81); x.beginPath(); x.moveTo(u, v); x.lineTo(u, v + L); x.stroke(); } });
+  waveT.wrapT = THREE.RepeatWrapping; waveT.repeat.set(1, 3);
+  const waveM = new THREE.MeshStandardMaterial({ map: waveT, roughness: 0.15, metalness: 0.1, transparent: true, opacity: 0.96 });
   const wave = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 12, 40), waveM); wave.rotation.set(0, 0, Math.PI / 2); G2.add(wave);
   const foam = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 12, 12), clay(0xffffff, 0.6)); foam.rotation.z = Math.PI / 2; G2.add(foam);
   const fish = []; for (let i = 0; i < 9; i++) { const f = new THREE.Group(); const b = new THREE.Mesh(new THREE.SphereGeometry(0.09, 12, 8), clay(0xff8a3a, 0.5)); b.scale.set(1.6, 0.8, 0.6); f.add(b);
