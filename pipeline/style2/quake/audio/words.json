@@ -1,0 +1,882 @@
+{
+"duration": 38.635,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if a magnitude fifteen earthquake hit Earth?",
+"start": 0.0,
+"end": 2.372
+},
+{
+"i": 2,
+"who": "N",
+"text": "The biggest ever recorded was a nine point five, in Chile.",
+"start": 2.672,
+"end": 5.892
+},
+{
+"i": 3,
+"who": "P",
+"text": "So fifteen is just a bit bigger?",
+"start": 6.242,
+"end": 7.889
+},
+{
+"i": 4,
+"who": "N",
+"text": "Each step up is thirty-two times more energy. Fifteen is almost two hundred million times Chile.",
+"start": 8.189,
+"end": 14.045
+},
+{
+"i": 5,
+"who": "P",
+"text": "Two hundred million?",
+"start": 14.395,
+"end": 15.27
+},
+{
+"i": 6,
+"who": "N",
+"text": "Thousands of times more than the asteroid that wiped out the dinosaurs.",
+"start": 15.57,
+"end": 19.488
+},
+{
+"i": 7,
+"who": "P",
+"text": "Would the whole world feel it too?",
+"start": 19.838,
+"end": 21.261
+},
+{
+"i": 8,
+"who": "N",
+"text": "Easily. Even the Sumatra quake in two thousand four made the whole planet vibrate.",
+"start": 21.561,
+"end": 26.487
+},
+{
+"i": 9,
+"who": "P",
+"text": "Can a fifteen actually happen?",
+"start": 26.837,
+"end": 28.278
+},
+{
+"i": 10,
+"who": "N",
+"text": "No. There's no fault long enough. Even a ten can't happen.",
+"start": 28.578,
+"end": 31.817
+},
+{
+"i": 11,
+"who": "P",
+"text": "So we're safe?",
+"start": 32.167,
+"end": 32.964
+},
+{
+"i": 12,
+"who": "N",
+"text": "From a fifteen, yes. Nines still happen, just rarely.",
+"start": 33.264,
+"end": 36.538
+},
+{
+"i": 13,
+"who": "P",
+"text": "Okay, but imagine one did...",
+"start": 36.888,
+"end": 38.485
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.12,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.12,
+"end": 0.21,
+"line": 1,
+"who": "P"
+},
+{
+"w": "a",
+"start": 0.21,
+"end": 0.25,
+"line": 1,
+"who": "P"
+},
+{
+"w": "magnitude",
+"start": 0.25,
+"end": 0.84,
+"line": 1,
+"who": "P"
+},
+{
+"w": "fifteen",
+"start": 0.84,
+"end": 1.25,
+"line": 1,
+"who": "P"
+},
+{
+"w": "earthquake",
+"start": 1.25,
+"end": 1.71,
+"line": 1,
+"who": "P"
+},
+{
+"w": "hit",
+"start": 1.71,
+"end": 1.9,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Earth?",
+"start": 1.9,
+"end": 2.33,
+"line": 1,
+"who": "P"
+},
+{
+"w": "The",
+"start": 2.622,
+"end": 2.742,
+"line": 2,
+"who": "N"
+},
+{
+"w": "biggest",
+"start": 2.742,
+"end": 3.142,
+"line": 2,
+"who": "N"
+},
+{
+"w": "ever",
+"start": 3.142,
+"end": 3.382,
+"line": 2,
+"who": "N"
+},
+{
+"w": "recorded",
+"start": 3.382,
+"end": 3.872,
+"line": 2,
+"who": "N"
+},
+{
+"w": "was",
+"start": 3.872,
+"end": 4.012,
+"line": 2,
+"who": "N"
+},
+{
+"w": "a",
+"start": 4.012,
+"end": 4.052,
+"line": 2,
+"who": "N"
+},
+{
+"w": "nine",
+"start": 4.052,
+"end": 4.392,
+"line": 2,
+"who": "N"
+},
+{
+"w": "point",
+"start": 4.392,
+"end": 4.652,
+"line": 2,
+"who": "N"
+},
+{
+"w": "five,",
+"start": 4.652,
+"end": 5.102,
+"line": 2,
+"who": "N"
+},
+{
+"w": "in",
+"start": 5.292,
+"end": 5.442,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Chile.",
+"start": 5.442,
+"end": 5.862,
+"line": 2,
+"who": "N"
+},
+{
+"w": "So",
+"start": 6.252,
+"end": 6.372,
+"line": 3,
+"who": "P"
+},
+{
+"w": "fifteen",
+"start": 6.372,
+"end": 6.892,
+"line": 3,
+"who": "P"
+},
+{
+"w": "is",
+"start": 6.892,
+"end": 7.032,
+"line": 3,
+"who": "P"
+},
+{
+"w": "just",
+"start": 7.032,
+"end": 7.232,
+"line": 3,
+"who": "P"
+},
+{
+"w": "a",
+"start": 7.232,
+"end": 7.262,
+"line": 3,
+"who": "P"
+},
+{
+"w": "bit",
+"start": 7.262,
+"end": 7.432,
+"line": 3,
+"who": "P"
+},
+{
+"w": "bigger?",
+"start": 7.432,
+"end": 7.852,
+"line": 3,
+"who": "P"
+},
+{
+"w": "Each",
+"start": 8.189,
+"end": 8.389,
+"line": 4,
+"who": "N"
+},
+{
+"w": "step",
+"start": 8.389,
+"end": 8.639,
+"line": 4,
+"who": "N"
+},
+{
+"w": "up",
+"start": 8.639,
+"end": 8.819,
+"line": 4,
+"who": "N"
+},
+{
+"w": "is",
+"start": 8.819,
+"end": 9.009,
+"line": 4,
+"who": "N"
+},
+{
+"w": "thirty-",
+"start": 9.009,
+"end": 9.319,
+"line": 4,
+"who": "N"
+},
+{
+"w": "two",
+"start": 9.319,
+"end": 9.549,
+"line": 4,
+"who": "N"
+},
+{
+"w": "times",
+"start": 9.549,
+"end": 9.949,
+"line": 4,
+"who": "N"
+},
+{
+"w": "more",
+"start": 9.949,
+"end": 10.169,
+"line": 4,
+"who": "N"
+},
+{
+"w": "energy.",
+"start": 10.169,
+"end": 10.659,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Fifteen",
+"start": 11.139,
+"end": 11.779,
+"line": 4,
+"who": "N"
+},
+{
+"w": "is",
+"start": 11.809,
+"end": 11.949,
+"line": 4,
+"who": "N"
+},
+{
+"w": "almost",
+"start": 11.949,
+"end": 12.329,
+"line": 4,
+"who": "N"
+},
+{
+"w": "two",
+"start": 12.329,
+"end": 12.529,
+"line": 4,
+"who": "N"
+},
+{
+"w": "hundred",
+"start": 12.529,
+"end": 12.819,
+"line": 4,
+"who": "N"
+},
+{
+"w": "million",
+"start": 12.819,
+"end": 13.189,
+"line": 4,
+"who": "N"
+},
+{
+"w": "times",
+"start": 13.189,
+"end": 13.599,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Chile.",
+"start": 13.599,
+"end": 14.019,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Two",
+"start": 14.345,
+"end": 14.535,
+"line": 5,
+"who": "P"
+},
+{
+"w": "hundred",
+"start": 14.535,
+"end": 14.755,
+"line": 5,
+"who": "P"
+},
+{
+"w": "million?",
+"start": 14.755,
+"end": 15.195,
+"line": 5,
+"who": "P"
+},
+{
+"w": "Thousands",
+"start": 15.52,
+"end": 15.99,
+"line": 6,
+"who": "N"
+},
+{
+"w": "of",
+"start": 15.99,
+"end": 16.05,
+"line": 6,
+"who": "N"
+},
+{
+"w": "times",
+"start": 16.05,
+"end": 16.59,
+"line": 6,
+"who": "N"
+},
+{
+"w": "more",
+"start": 16.75,
+"end": 17.07,
+"line": 6,
+"who": "N"
+},
+{
+"w": "than",
+"start": 17.07,
+"end": 17.2,
+"line": 6,
+"who": "N"
+},
+{
+"w": "the",
+"start": 17.2,
+"end": 17.32,
+"line": 6,
+"who": "N"
+},
+{
+"w": "asteroid",
+"start": 17.32,
+"end": 17.93,
+"line": 6,
+"who": "N"
+},
+{
+"w": "that",
+"start": 17.93,
+"end": 18.12,
+"line": 6,
+"who": "N"
+},
+{
+"w": "wiped",
+"start": 18.12,
+"end": 18.47,
+"line": 6,
+"who": "N"
+},
+{
+"w": "out",
+"start": 18.47,
+"end": 18.61,
+"line": 6,
+"who": "N"
+},
+{
+"w": "the",
+"start": 18.61,
+"end": 18.68,
+"line": 6,
+"who": "N"
+},
+{
+"w": "dinosaurs.",
+"start": 18.68,
+"end": 19.44,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Would",
+"start": 19.838,
+"end": 19.948,
+"line": 7,
+"who": "P"
+},
+{
+"w": "the",
+"start": 19.948,
+"end": 20.018,
+"line": 7,
+"who": "P"
+},
+{
+"w": "whole",
+"start": 20.018,
+"end": 20.218,
+"line": 7,
+"who": "P"
+},
+{
+"w": "world",
+"start": 20.218,
+"end": 20.488,
+"line": 7,
+"who": "P"
+},
+{
+"w": "feel",
+"start": 20.488,
+"end": 20.708,
+"line": 7,
+"who": "P"
+},
+{
+"w": "it",
+"start": 20.708,
+"end": 20.808,
+"line": 7,
+"who": "P"
+},
+{
+"w": "too?",
+"start": 20.808,
+"end": 21.178,
+"line": 7,
+"who": "P"
+},
+{
+"w": "Easily.",
+"start": 21.561,
+"end": 22.191,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Even",
+"start": 22.541,
+"end": 22.831,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 22.831,
+"end": 22.901,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Sumatra",
+"start": 22.901,
+"end": 23.431,
+"line": 8,
+"who": "N"
+},
+{
+"w": "quake",
+"start": 23.431,
+"end": 23.781,
+"line": 8,
+"who": "N"
+},
+{
+"w": "in",
+"start": 23.781,
+"end": 23.931,
+"line": 8,
+"who": "N"
+},
+{
+"w": "two",
+"start": 23.931,
+"end": 24.111,
+"line": 8,
+"who": "N"
+},
+{
+"w": "thousand",
+"start": 24.111,
+"end": 24.481,
+"line": 8,
+"who": "N"
+},
+{
+"w": "four",
+"start": 24.481,
+"end": 24.851,
+"line": 8,
+"who": "N"
+},
+{
+"w": "made",
+"start": 25.041,
+"end": 25.191,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 25.191,
+"end": 25.251,
+"line": 8,
+"who": "N"
+},
+{
+"w": "whole",
+"start": 25.251,
+"end": 25.561,
+"line": 8,
+"who": "N"
+},
+{
+"w": "planet",
+"start": 25.561,
+"end": 25.891,
+"line": 8,
+"who": "N"
+},
+{
+"w": "vibrate.",
+"start": 25.891,
+"end": 26.441,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Can",
+"start": 26.787,
+"end": 26.947,
+"line": 9,
+"who": "P"
+},
+{
+"w": "a",
+"start": 26.947,
+"end": 26.987,
+"line": 9,
+"who": "P"
+},
+{
+"w": "fifteen",
+"start": 26.987,
+"end": 27.347,
+"line": 9,
+"who": "P"
+},
+{
+"w": "actually",
+"start": 27.347,
+"end": 27.737,
+"line": 9,
+"who": "P"
+},
+{
+"w": "happen?",
+"start": 27.737,
+"end": 28.197,
+"line": 9,
+"who": "P"
+},
+{
+"w": "No.",
+"start": 28.588,
+"end": 28.948,
+"line": 10,
+"who": "N"
+},
+{
+"w": "There's",
+"start": 28.948,
+"end": 29.198,
+"line": 10,
+"who": "N"
+},
+{
+"w": "no",
+"start": 29.198,
+"end": 29.378,
+"line": 10,
+"who": "N"
+},
+{
+"w": "fault",
+"start": 29.378,
+"end": 29.688,
+"line": 10,
+"who": "N"
+},
+{
+"w": "long",
+"start": 29.688,
+"end": 29.918,
+"line": 10,
+"who": "N"
+},
+{
+"w": "enough.",
+"start": 29.918,
+"end": 30.258,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Even",
+"start": 30.528,
+"end": 30.788,
+"line": 10,
+"who": "N"
+},
+{
+"w": "a",
+"start": 30.788,
+"end": 30.848,
+"line": 10,
+"who": "N"
+},
+{
+"w": "ten",
+"start": 30.848,
+"end": 31.118,
+"line": 10,
+"who": "N"
+},
+{
+"w": "can't",
+"start": 31.118,
+"end": 31.368,
+"line": 10,
+"who": "N"
+},
+{
+"w": "happen.",
+"start": 31.368,
+"end": 31.788,
+"line": 10,
+"who": "N"
+},
+{
+"w": "So",
+"start": 32.167,
+"end": 32.267,
+"line": 11,
+"who": "P"
+},
+{
+"w": "we're",
+"start": 32.267,
+"end": 32.377,
+"line": 11,
+"who": "P"
+},
+{
+"w": "safe?",
+"start": 32.377,
+"end": 32.877,
+"line": 11,
+"who": "P"
+},
+{
+"w": "From",
+"start": 33.264,
+"end": 33.394,
+"line": 12,
+"who": "N"
+},
+{
+"w": "a",
+"start": 33.394,
+"end": 33.424,
+"line": 12,
+"who": "N"
+},
+{
+"w": "fifteen,",
+"start": 33.424,
+"end": 33.954,
+"line": 12,
+"who": "N"
+},
+{
+"w": "yes.",
+"start": 33.954,
+"end": 34.464,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Nines",
+"start": 34.774,
+"end": 35.134,
+"line": 12,
+"who": "N"
+},
+{
+"w": "still",
+"start": 35.134,
+"end": 35.354,
+"line": 12,
+"who": "N"
+},
+{
+"w": "happen,",
+"start": 35.354,
+"end": 35.794,
+"line": 12,
+"who": "N"
+},
+{
+"w": "just",
+"start": 35.794,
+"end": 36.054,
+"line": 12,
+"who": "N"
+},
+{
+"w": "rarely.",
+"start": 36.054,
+"end": 36.494,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Okay,",
+"start": 36.838,
+"end": 37.268,
+"line": 13,
+"who": "P"
+},
+{
+"w": "but",
+"start": 37.268,
+"end": 37.388,
+"line": 13,
+"who": "P"
+},
+{
+"w": "imagine",
+"start": 37.388,
+"end": 37.838,
+"line": 13,
+"who": "P"
+},
+{
+"w": "one",
+"start": 37.838,
+"end": 38.038,
+"line": 13,
+"who": "P"
+},
+{
+"w": "did...",
+"start": 38.038,
+"end": 38.388,
+"line": 13,
+"who": "P"
+}
+]
+}

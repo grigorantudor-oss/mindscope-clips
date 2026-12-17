@@ -1,0 +1,966 @@
+{
+"duration": 38.051,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if one tsunami hit every coast on Earth at once?",
+"start": 0.0,
+"end": 2.864
+},
+{
+"i": 2,
+"who": "N",
+"text": "Out at sea, you'd barely notice it. It can be less than a foot tall.",
+"start": 3.164,
+"end": 6.718
+},
+{
+"i": 3,
+"who": "P",
+"text": "Less than a foot?",
+"start": 7.068,
+"end": 7.95
+},
+{
+"i": 4,
+"who": "N",
+"text": "But it's moving as fast as a jet. Over five hundred miles an hour.",
+"start": 8.25,
+"end": 12.081
+},
+{
+"i": 5,
+"who": "P",
+"text": "And when it hits the beach?",
+"start": 12.431,
+"end": 13.582
+},
+{
+"i": 6,
+"who": "N",
+"text": "It slows down and piles up. In extreme cases, taller than a ten-story building.",
+"start": 13.882,
+"end": 18.857
+},
+{
+"i": 7,
+"who": "P",
+"text": "How many people live by the sea?",
+"start": 19.207,
+"end": 20.783
+},
+{
+"i": 8,
+"who": "N",
+"text": "About four in ten of us live near the coast.",
+"start": 21.083,
+"end": 23.337
+},
+{
+"i": 9,
+"who": "P",
+"text": "Has this ever happened before?",
+"start": 23.687,
+"end": 25.052
+},
+{
+"i": 10,
+"who": "N",
+"text": "Once. The dinosaur asteroid sent a tsunami to most coasts on Earth in two days.",
+"start": 25.352,
+"end": 30.443
+},
+{
+"i": 11,
+"who": "P",
+"text": "Could I see one coming?",
+"start": 30.793,
+"end": 31.881
+},
+{
+"i": 12,
+"who": "N",
+"text": "Sometimes. If the sea suddenly pulls back, go to high ground.",
+"start": 32.181,
+"end": 35.684
+},
+{
+"i": 13,
+"who": "P",
+"text": "Okay, but imagine no one noticed...",
+"start": 36.034,
+"end": 37.901
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.12,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.12,
+"end": 0.27,
+"line": 1,
+"who": "P"
+},
+{
+"w": "one",
+"start": 0.27,
+"end": 0.49,
+"line": 1,
+"who": "P"
+},
+{
+"w": "tsunami",
+"start": 0.49,
+"end": 1.04,
+"line": 1,
+"who": "P"
+},
+{
+"w": "hit",
+"start": 1.04,
+"end": 1.28,
+"line": 1,
+"who": "P"
+},
+{
+"w": "every",
+"start": 1.28,
+"end": 1.56,
+"line": 1,
+"who": "P"
+},
+{
+"w": "coast",
+"start": 1.56,
+"end": 1.93,
+"line": 1,
+"who": "P"
+},
+{
+"w": "on",
+"start": 1.93,
+"end": 2.04,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Earth",
+"start": 2.04,
+"end": 2.27,
+"line": 1,
+"who": "P"
+},
+{
+"w": "at",
+"start": 2.27,
+"end": 2.33,
+"line": 1,
+"who": "P"
+},
+{
+"w": "once?",
+"start": 2.33,
+"end": 2.82,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Out",
+"start": 3.174,
+"end": 3.354,
+"line": 2,
+"who": "N"
+},
+{
+"w": "at",
+"start": 3.354,
+"end": 3.454,
+"line": 2,
+"who": "N"
+},
+{
+"w": "sea,",
+"start": 3.454,
+"end": 3.864,
+"line": 2,
+"who": "N"
+},
+{
+"w": "you'd",
+"start": 3.864,
+"end": 4.034,
+"line": 2,
+"who": "N"
+},
+{
+"w": "barely",
+"start": 4.034,
+"end": 4.334,
+"line": 2,
+"who": "N"
+},
+{
+"w": "notice",
+"start": 4.334,
+"end": 4.724,
+"line": 2,
+"who": "N"
+},
+{
+"w": "it.",
+"start": 4.724,
+"end": 4.944,
+"line": 2,
+"who": "N"
+},
+{
+"w": "It",
+"start": 5.264,
+"end": 5.374,
+"line": 2,
+"who": "N"
+},
+{
+"w": "can",
+"start": 5.374,
+"end": 5.474,
+"line": 2,
+"who": "N"
+},
+{
+"w": "be",
+"start": 5.474,
+"end": 5.574,
+"line": 2,
+"who": "N"
+},
+{
+"w": "less",
+"start": 5.574,
+"end": 5.884,
+"line": 2,
+"who": "N"
+},
+{
+"w": "than",
+"start": 5.884,
+"end": 6.024,
+"line": 2,
+"who": "N"
+},
+{
+"w": "a",
+"start": 6.024,
+"end": 6.064,
+"line": 2,
+"who": "N"
+},
+{
+"w": "foot",
+"start": 6.064,
+"end": 6.314,
+"line": 2,
+"who": "N"
+},
+{
+"w": "tall.",
+"start": 6.314,
+"end": 6.684,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Less",
+"start": 7.078,
+"end": 7.268,
+"line": 3,
+"who": "P"
+},
+{
+"w": "than",
+"start": 7.268,
+"end": 7.408,
+"line": 3,
+"who": "P"
+},
+{
+"w": "a",
+"start": 7.408,
+"end": 7.448,
+"line": 3,
+"who": "P"
+},
+{
+"w": "foot?",
+"start": 7.448,
+"end": 7.908,
+"line": 3,
+"who": "P"
+},
+{
+"w": "But",
+"start": 8.2,
+"end": 8.33,
+"line": 4,
+"who": "N"
+},
+{
+"w": "it's",
+"start": 8.33,
+"end": 8.48,
+"line": 4,
+"who": "N"
+},
+{
+"w": "moving",
+"start": 8.48,
+"end": 8.9,
+"line": 4,
+"who": "N"
+},
+{
+"w": "as",
+"start": 8.9,
+"end": 9.09,
+"line": 4,
+"who": "N"
+},
+{
+"w": "fast",
+"start": 9.09,
+"end": 9.48,
+"line": 4,
+"who": "N"
+},
+{
+"w": "as",
+"start": 9.48,
+"end": 9.57,
+"line": 4,
+"who": "N"
+},
+{
+"w": "a",
+"start": 9.57,
+"end": 9.61,
+"line": 4,
+"who": "N"
+},
+{
+"w": "jet.",
+"start": 9.61,
+"end": 10.05,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Over",
+"start": 10.34,
+"end": 10.54,
+"line": 4,
+"who": "N"
+},
+{
+"w": "five",
+"start": 10.54,
+"end": 10.89,
+"line": 4,
+"who": "N"
+},
+{
+"w": "hundred",
+"start": 10.89,
+"end": 11.17,
+"line": 4,
+"who": "N"
+},
+{
+"w": "miles",
+"start": 11.17,
+"end": 11.59,
+"line": 4,
+"who": "N"
+},
+{
+"w": "an",
+"start": 11.59,
+"end": 11.68,
+"line": 4,
+"who": "N"
+},
+{
+"w": "hour.",
+"start": 11.68,
+"end": 12.05,
+"line": 4,
+"who": "N"
+},
+{
+"w": "And",
+"start": 12.381,
+"end": 12.531,
+"line": 5,
+"who": "P"
+},
+{
+"w": "when",
+"start": 12.531,
+"end": 12.641,
+"line": 5,
+"who": "P"
+},
+{
+"w": "it",
+"start": 12.641,
+"end": 12.731,
+"line": 5,
+"who": "P"
+},
+{
+"w": "hits",
+"start": 12.731,
+"end": 12.961,
+"line": 5,
+"who": "P"
+},
+{
+"w": "the",
+"start": 12.961,
+"end": 13.041,
+"line": 5,
+"who": "P"
+},
+{
+"w": "beach?",
+"start": 13.041,
+"end": 13.541,
+"line": 5,
+"who": "P"
+},
+{
+"w": "It",
+"start": 13.832,
+"end": 14.002,
+"line": 6,
+"who": "N"
+},
+{
+"w": "slows",
+"start": 14.002,
+"end": 14.392,
+"line": 6,
+"who": "N"
+},
+{
+"w": "down",
+"start": 14.392,
+"end": 14.712,
+"line": 6,
+"who": "N"
+},
+{
+"w": "and",
+"start": 14.712,
+"end": 14.822,
+"line": 6,
+"who": "N"
+},
+{
+"w": "piles",
+"start": 14.822,
+"end": 15.172,
+"line": 6,
+"who": "N"
+},
+{
+"w": "up.",
+"start": 15.172,
+"end": 15.432,
+"line": 6,
+"who": "N"
+},
+{
+"w": "In",
+"start": 15.852,
+"end": 15.952,
+"line": 6,
+"who": "N"
+},
+{
+"w": "extreme",
+"start": 15.952,
+"end": 16.442,
+"line": 6,
+"who": "N"
+},
+{
+"w": "cases,",
+"start": 16.442,
+"end": 17.012,
+"line": 6,
+"who": "N"
+},
+{
+"w": "taller",
+"start": 17.172,
+"end": 17.512,
+"line": 6,
+"who": "N"
+},
+{
+"w": "than",
+"start": 17.512,
+"end": 17.662,
+"line": 6,
+"who": "N"
+},
+{
+"w": "a",
+"start": 17.662,
+"end": 17.722,
+"line": 6,
+"who": "N"
+},
+{
+"w": "ten-",
+"start": 17.722,
+"end": 17.982,
+"line": 6,
+"who": "N"
+},
+{
+"w": "story",
+"start": 17.982,
+"end": 18.362,
+"line": 6,
+"who": "N"
+},
+{
+"w": "building.",
+"start": 18.362,
+"end": 18.812,
+"line": 6,
+"who": "N"
+},
+{
+"w": "How",
+"start": 19.227,
+"end": 19.297,
+"line": 7,
+"who": "P"
+},
+{
+"w": "many",
+"start": 19.297,
+"end": 19.517,
+"line": 7,
+"who": "P"
+},
+{
+"w": "people",
+"start": 19.517,
+"end": 19.857,
+"line": 7,
+"who": "P"
+},
+{
+"w": "live",
+"start": 19.857,
+"end": 20.107,
+"line": 7,
+"who": "P"
+},
+{
+"w": "by",
+"start": 20.107,
+"end": 20.257,
+"line": 7,
+"who": "P"
+},
+{
+"w": "the",
+"start": 20.257,
+"end": 20.327,
+"line": 7,
+"who": "P"
+},
+{
+"w": "sea?",
+"start": 20.327,
+"end": 20.747,
+"line": 7,
+"who": "P"
+},
+{
+"w": "About",
+"start": 21.093,
+"end": 21.373,
+"line": 8,
+"who": "N"
+},
+{
+"w": "four",
+"start": 21.373,
+"end": 21.683,
+"line": 8,
+"who": "N"
+},
+{
+"w": "in",
+"start": 21.683,
+"end": 21.843,
+"line": 8,
+"who": "N"
+},
+{
+"w": "ten",
+"start": 21.843,
+"end": 22.063,
+"line": 8,
+"who": "N"
+},
+{
+"w": "of",
+"start": 22.063,
+"end": 22.133,
+"line": 8,
+"who": "N"
+},
+{
+"w": "us",
+"start": 22.133,
+"end": 22.323,
+"line": 8,
+"who": "N"
+},
+{
+"w": "live",
+"start": 22.323,
+"end": 22.573,
+"line": 8,
+"who": "N"
+},
+{
+"w": "near",
+"start": 22.573,
+"end": 22.713,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 22.713,
+"end": 22.793,
+"line": 8,
+"who": "N"
+},
+{
+"w": "coast.",
+"start": 22.793,
+"end": 23.293,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Has",
+"start": 23.697,
+"end": 23.817,
+"line": 9,
+"who": "P"
+},
+{
+"w": "this",
+"start": 23.817,
+"end": 23.997,
+"line": 9,
+"who": "P"
+},
+{
+"w": "ever",
+"start": 23.997,
+"end": 24.207,
+"line": 9,
+"who": "P"
+},
+{
+"w": "happened",
+"start": 24.207,
+"end": 24.517,
+"line": 9,
+"who": "P"
+},
+{
+"w": "before?",
+"start": 24.517,
+"end": 24.977,
+"line": 9,
+"who": "P"
+},
+{
+"w": "Once.",
+"start": 25.352,
+"end": 25.792,
+"line": 10,
+"who": "N"
+},
+{
+"w": "The",
+"start": 26.172,
+"end": 26.242,
+"line": 10,
+"who": "N"
+},
+{
+"w": "dinosaur",
+"start": 26.242,
+"end": 26.812,
+"line": 10,
+"who": "N"
+},
+{
+"w": "asteroid",
+"start": 26.812,
+"end": 27.462,
+"line": 10,
+"who": "N"
+},
+{
+"w": "sent",
+"start": 27.462,
+"end": 27.662,
+"line": 10,
+"who": "N"
+},
+{
+"w": "a",
+"start": 27.662,
+"end": 27.702,
+"line": 10,
+"who": "N"
+},
+{
+"w": "tsunami",
+"start": 27.702,
+"end": 28.382,
+"line": 10,
+"who": "N"
+},
+{
+"w": "to",
+"start": 28.432,
+"end": 28.542,
+"line": 10,
+"who": "N"
+},
+{
+"w": "most",
+"start": 28.542,
+"end": 28.782,
+"line": 10,
+"who": "N"
+},
+{
+"w": "coasts",
+"start": 28.782,
+"end": 29.252,
+"line": 10,
+"who": "N"
+},
+{
+"w": "on",
+"start": 29.252,
+"end": 29.392,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Earth",
+"start": 29.392,
+"end": 29.692,
+"line": 10,
+"who": "N"
+},
+{
+"w": "in",
+"start": 29.692,
+"end": 29.832,
+"line": 10,
+"who": "N"
+},
+{
+"w": "two",
+"start": 29.832,
+"end": 30.012,
+"line": 10,
+"who": "N"
+},
+{
+"w": "days.",
+"start": 30.012,
+"end": 30.392,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Could",
+"start": 30.743,
+"end": 30.913,
+"line": 11,
+"who": "P"
+},
+{
+"w": "I",
+"start": 30.913,
+"end": 31.013,
+"line": 11,
+"who": "P"
+},
+{
+"w": "see",
+"start": 31.013,
+"end": 31.203,
+"line": 11,
+"who": "P"
+},
+{
+"w": "one",
+"start": 31.203,
+"end": 31.373,
+"line": 11,
+"who": "P"
+},
+{
+"w": "coming?",
+"start": 31.373,
+"end": 31.793,
+"line": 11,
+"who": "P"
+},
+{
+"w": "Sometimes.",
+"start": 32.181,
+"end": 32.921,
+"line": 12,
+"who": "N"
+},
+{
+"w": "If",
+"start": 33.181,
+"end": 33.301,
+"line": 12,
+"who": "N"
+},
+{
+"w": "the",
+"start": 33.301,
+"end": 33.381,
+"line": 12,
+"who": "N"
+},
+{
+"w": "sea",
+"start": 33.381,
+"end": 33.681,
+"line": 12,
+"who": "N"
+},
+{
+"w": "suddenly",
+"start": 33.681,
+"end": 34.081,
+"line": 12,
+"who": "N"
+},
+{
+"w": "pulls",
+"start": 34.081,
+"end": 34.371,
+"line": 12,
+"who": "N"
+},
+{
+"w": "back,",
+"start": 34.371,
+"end": 34.751,
+"line": 12,
+"who": "N"
+},
+{
+"w": "go",
+"start": 34.751,
+"end": 34.871,
+"line": 12,
+"who": "N"
+},
+{
+"w": "to",
+"start": 34.871,
+"end": 34.931,
+"line": 12,
+"who": "N"
+},
+{
+"w": "high",
+"start": 34.931,
+"end": 35.171,
+"line": 12,
+"who": "N"
+},
+{
+"w": "ground.",
+"start": 35.171,
+"end": 35.641,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Okay,",
+"start": 36.044,
+"end": 36.454,
+"line": 13,
+"who": "P"
+},
+{
+"w": "but",
+"start": 36.454,
+"end": 36.584,
+"line": 13,
+"who": "P"
+},
+{
+"w": "imagine",
+"start": 36.584,
+"end": 37.044,
+"line": 13,
+"who": "P"
+},
+{
+"w": "no",
+"start": 37.044,
+"end": 37.184,
+"line": 13,
+"who": "P"
+},
+{
+"w": "one",
+"start": 37.184,
+"end": 37.334,
+"line": 13,
+"who": "P"
+},
+{
+"w": "noticed...",
+"start": 37.334,
+"end": 37.864,
+"line": 13,
+"who": "P"
+}
+]
+}

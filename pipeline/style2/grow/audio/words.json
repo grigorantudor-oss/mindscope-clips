@@ -1,0 +1,896 @@
+{
+"duration": 37.132,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if you grew one centimeter taller every second?",
+"start": 0.0,
+"end": 2.642
+},
+{
+"i": 2,
+"who": "N",
+"text": "In thirty seconds, you'd hit your head on every door.",
+"start": 2.942,
+"end": 5.597
+},
+{
+"i": 3,
+"who": "P",
+"text": "Only thirty seconds?",
+"start": 5.947,
+"end": 7.069
+},
+{
+"i": 4,
+"who": "N",
+"text": "Yep. After six minutes, you're taller than a giraffe.",
+"start": 7.369,
+"end": 10.21
+},
+{
+"i": 5,
+"who": "P",
+"text": "Okay, that's kind of cool.",
+"start": 10.56,
+"end": 11.813
+},
+{
+"i": 6,
+"who": "N",
+"text": "Not for long. After half an hour, you're six stories tall, and your bones start to break.",
+"start": 12.113,
+"end": 17.111
+},
+{
+"i": 7,
+"who": "P",
+"text": "Why would they break?",
+"start": 17.461,
+"end": 18.396
+},
+{
+"i": 8,
+"who": "N",
+"text": "Twice as tall means eight times heavier. But your bones only get four times stronger.",
+"start": 18.696,
+"end": 23.849
+},
+{
+"i": 9,
+"who": "P",
+"text": "And if I keep growing?",
+"start": 24.199,
+"end": 25.299
+},
+{
+"i": 10,
+"who": "N",
+"text": "After one day, you're taller than the tallest building on Earth.",
+"start": 25.599,
+"end": 28.716
+},
+{
+"i": 11,
+"who": "P",
+"text": "And after that?",
+"start": 29.066,
+"end": 29.926
+},
+{
+"i": 12,
+"who": "N",
+"text": "In ten days, you're as tall as Mount Everest, where the air has a third of the oxygen.",
+"start": 30.226,
+"end": 35.042
+},
+{
+"i": 13,
+"who": "P",
+"text": "Okay. I'll stand up slowly...",
+"start": 35.392,
+"end": 36.982
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.11,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.11,
+"end": 0.19,
+"line": 1,
+"who": "P"
+},
+{
+"w": "you",
+"start": 0.19,
+"end": 0.31,
+"line": 1,
+"who": "P"
+},
+{
+"w": "grew",
+"start": 0.31,
+"end": 0.57,
+"line": 1,
+"who": "P"
+},
+{
+"w": "one",
+"start": 0.57,
+"end": 0.82,
+"line": 1,
+"who": "P"
+},
+{
+"w": "centimeter",
+"start": 0.82,
+"end": 1.27,
+"line": 1,
+"who": "P"
+},
+{
+"w": "taller",
+"start": 1.27,
+"end": 1.77,
+"line": 1,
+"who": "P"
+},
+{
+"w": "every",
+"start": 1.77,
+"end": 2.06,
+"line": 1,
+"who": "P"
+},
+{
+"w": "second?",
+"start": 2.06,
+"end": 2.61,
+"line": 1,
+"who": "P"
+},
+{
+"w": "In",
+"start": 2.892,
+"end": 3.082,
+"line": 2,
+"who": "N"
+},
+{
+"w": "thirty",
+"start": 3.082,
+"end": 3.372,
+"line": 2,
+"who": "N"
+},
+{
+"w": "seconds,",
+"start": 3.372,
+"end": 3.942,
+"line": 2,
+"who": "N"
+},
+{
+"w": "you'd",
+"start": 4.142,
+"end": 4.272,
+"line": 2,
+"who": "N"
+},
+{
+"w": "hit",
+"start": 4.272,
+"end": 4.422,
+"line": 2,
+"who": "N"
+},
+{
+"w": "your",
+"start": 4.422,
+"end": 4.522,
+"line": 2,
+"who": "N"
+},
+{
+"w": "head",
+"start": 4.522,
+"end": 4.712,
+"line": 2,
+"who": "N"
+},
+{
+"w": "on",
+"start": 4.712,
+"end": 4.862,
+"line": 2,
+"who": "N"
+},
+{
+"w": "every",
+"start": 4.862,
+"end": 5.172,
+"line": 2,
+"who": "N"
+},
+{
+"w": "door.",
+"start": 5.172,
+"end": 5.572,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Only",
+"start": 5.957,
+"end": 6.187,
+"line": 3,
+"who": "P"
+},
+{
+"w": "thirty",
+"start": 6.187,
+"end": 6.467,
+"line": 3,
+"who": "P"
+},
+{
+"w": "seconds?",
+"start": 6.467,
+"end": 7.027,
+"line": 3,
+"who": "P"
+},
+{
+"w": "Yep.",
+"start": 7.369,
+"end": 7.719,
+"line": 4,
+"who": "N"
+},
+{
+"w": "After",
+"start": 7.719,
+"end": 8.109,
+"line": 4,
+"who": "N"
+},
+{
+"w": "six",
+"start": 8.109,
+"end": 8.379,
+"line": 4,
+"who": "N"
+},
+{
+"w": "minutes,",
+"start": 8.379,
+"end": 8.749,
+"line": 4,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 8.889,
+"end": 9.019,
+"line": 4,
+"who": "N"
+},
+{
+"w": "taller",
+"start": 9.019,
+"end": 9.369,
+"line": 4,
+"who": "N"
+},
+{
+"w": "than",
+"start": 9.369,
+"end": 9.499,
+"line": 4,
+"who": "N"
+},
+{
+"w": "a",
+"start": 9.499,
+"end": 9.559,
+"line": 4,
+"who": "N"
+},
+{
+"w": "giraffe.",
+"start": 9.559,
+"end": 10.169,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Okay,",
+"start": 10.57,
+"end": 10.91,
+"line": 5,
+"who": "P"
+},
+{
+"w": "that's",
+"start": 10.91,
+"end": 11.12,
+"line": 5,
+"who": "P"
+},
+{
+"w": "kind",
+"start": 11.12,
+"end": 11.29,
+"line": 5,
+"who": "P"
+},
+{
+"w": "of",
+"start": 11.29,
+"end": 11.37,
+"line": 5,
+"who": "P"
+},
+{
+"w": "cool.",
+"start": 11.37,
+"end": 11.74,
+"line": 5,
+"who": "P"
+},
+{
+"w": "Not",
+"start": 12.113,
+"end": 12.313,
+"line": 6,
+"who": "N"
+},
+{
+"w": "for",
+"start": 12.313,
+"end": 12.443,
+"line": 6,
+"who": "N"
+},
+{
+"w": "long.",
+"start": 12.443,
+"end": 12.883,
+"line": 6,
+"who": "N"
+},
+{
+"w": "After",
+"start": 13.303,
+"end": 13.563,
+"line": 6,
+"who": "N"
+},
+{
+"w": "half",
+"start": 13.563,
+"end": 13.823,
+"line": 6,
+"who": "N"
+},
+{
+"w": "an",
+"start": 13.823,
+"end": 13.903,
+"line": 6,
+"who": "N"
+},
+{
+"w": "hour,",
+"start": 13.903,
+"end": 14.233,
+"line": 6,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 14.233,
+"end": 14.413,
+"line": 6,
+"who": "N"
+},
+{
+"w": "six",
+"start": 14.413,
+"end": 14.693,
+"line": 6,
+"who": "N"
+},
+{
+"w": "stories",
+"start": 14.693,
+"end": 15.133,
+"line": 6,
+"who": "N"
+},
+{
+"w": "tall,",
+"start": 15.133,
+"end": 15.573,
+"line": 6,
+"who": "N"
+},
+{
+"w": "and",
+"start": 15.723,
+"end": 15.843,
+"line": 6,
+"who": "N"
+},
+{
+"w": "your",
+"start": 15.843,
+"end": 15.943,
+"line": 6,
+"who": "N"
+},
+{
+"w": "bones",
+"start": 15.943,
+"end": 16.323,
+"line": 6,
+"who": "N"
+},
+{
+"w": "start",
+"start": 16.323,
+"end": 16.583,
+"line": 6,
+"who": "N"
+},
+{
+"w": "to",
+"start": 16.583,
+"end": 16.673,
+"line": 6,
+"who": "N"
+},
+{
+"w": "break.",
+"start": 16.673,
+"end": 17.073,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Why",
+"start": 17.461,
+"end": 17.641,
+"line": 7,
+"who": "P"
+},
+{
+"w": "would",
+"start": 17.641,
+"end": 17.741,
+"line": 7,
+"who": "P"
+},
+{
+"w": "they",
+"start": 17.741,
+"end": 17.841,
+"line": 7,
+"who": "P"
+},
+{
+"w": "break?",
+"start": 17.841,
+"end": 18.241,
+"line": 7,
+"who": "P"
+},
+{
+"w": "Twice",
+"start": 18.646,
+"end": 19.106,
+"line": 8,
+"who": "N"
+},
+{
+"w": "as",
+"start": 19.106,
+"end": 19.286,
+"line": 8,
+"who": "N"
+},
+{
+"w": "tall",
+"start": 19.286,
+"end": 19.586,
+"line": 8,
+"who": "N"
+},
+{
+"w": "means",
+"start": 19.586,
+"end": 19.976,
+"line": 8,
+"who": "N"
+},
+{
+"w": "eight",
+"start": 19.976,
+"end": 20.186,
+"line": 8,
+"who": "N"
+},
+{
+"w": "times",
+"start": 20.186,
+"end": 20.546,
+"line": 8,
+"who": "N"
+},
+{
+"w": "heavier.",
+"start": 20.546,
+"end": 21.006,
+"line": 8,
+"who": "N"
+},
+{
+"w": "But",
+"start": 21.416,
+"end": 21.546,
+"line": 8,
+"who": "N"
+},
+{
+"w": "your",
+"start": 21.546,
+"end": 21.666,
+"line": 8,
+"who": "N"
+},
+{
+"w": "bones",
+"start": 21.666,
+"end": 22.136,
+"line": 8,
+"who": "N"
+},
+{
+"w": "only",
+"start": 22.136,
+"end": 22.426,
+"line": 8,
+"who": "N"
+},
+{
+"w": "get",
+"start": 22.426,
+"end": 22.606,
+"line": 8,
+"who": "N"
+},
+{
+"w": "four",
+"start": 22.606,
+"end": 22.896,
+"line": 8,
+"who": "N"
+},
+{
+"w": "times",
+"start": 22.896,
+"end": 23.246,
+"line": 8,
+"who": "N"
+},
+{
+"w": "stronger.",
+"start": 23.246,
+"end": 23.816,
+"line": 8,
+"who": "N"
+},
+{
+"w": "And",
+"start": 24.209,
+"end": 24.299,
+"line": 9,
+"who": "P"
+},
+{
+"w": "if",
+"start": 24.299,
+"end": 24.389,
+"line": 9,
+"who": "P"
+},
+{
+"w": "I",
+"start": 24.389,
+"end": 24.489,
+"line": 9,
+"who": "P"
+},
+{
+"w": "keep",
+"start": 24.489,
+"end": 24.739,
+"line": 9,
+"who": "P"
+},
+{
+"w": "growing?",
+"start": 24.739,
+"end": 25.209,
+"line": 9,
+"who": "P"
+},
+{
+"w": "After",
+"start": 25.549,
+"end": 25.879,
+"line": 10,
+"who": "N"
+},
+{
+"w": "one",
+"start": 25.879,
+"end": 26.099,
+"line": 10,
+"who": "N"
+},
+{
+"w": "day,",
+"start": 26.099,
+"end": 26.379,
+"line": 10,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 26.609,
+"end": 26.739,
+"line": 10,
+"who": "N"
+},
+{
+"w": "taller",
+"start": 26.739,
+"end": 27.169,
+"line": 10,
+"who": "N"
+},
+{
+"w": "than",
+"start": 27.169,
+"end": 27.299,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 27.299,
+"end": 27.359,
+"line": 10,
+"who": "N"
+},
+{
+"w": "tallest",
+"start": 27.359,
+"end": 27.869,
+"line": 10,
+"who": "N"
+},
+{
+"w": "building",
+"start": 27.869,
+"end": 28.189,
+"line": 10,
+"who": "N"
+},
+{
+"w": "on",
+"start": 28.189,
+"end": 28.329,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Earth.",
+"start": 28.329,
+"end": 28.679,
+"line": 10,
+"who": "N"
+},
+{
+"w": "And",
+"start": 29.076,
+"end": 29.166,
+"line": 11,
+"who": "P"
+},
+{
+"w": "after",
+"start": 29.166,
+"end": 29.446,
+"line": 11,
+"who": "P"
+},
+{
+"w": "that?",
+"start": 29.446,
+"end": 29.886,
+"line": 11,
+"who": "P"
+},
+{
+"w": "In",
+"start": 30.176,
+"end": 30.356,
+"line": 12,
+"who": "N"
+},
+{
+"w": "ten",
+"start": 30.356,
+"end": 30.616,
+"line": 12,
+"who": "N"
+},
+{
+"w": "days,",
+"start": 30.616,
+"end": 31.046,
+"line": 12,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 31.206,
+"end": 31.376,
+"line": 12,
+"who": "N"
+},
+{
+"w": "as",
+"start": 31.376,
+"end": 31.516,
+"line": 12,
+"who": "N"
+},
+{
+"w": "tall",
+"start": 31.516,
+"end": 31.876,
+"line": 12,
+"who": "N"
+},
+{
+"w": "as",
+"start": 31.876,
+"end": 32.016,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Mount",
+"start": 32.016,
+"end": 32.296,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Everest,",
+"start": 32.296,
+"end": 32.876,
+"line": 12,
+"who": "N"
+},
+{
+"w": "where",
+"start": 33.156,
+"end": 33.286,
+"line": 12,
+"who": "N"
+},
+{
+"w": "the",
+"start": 33.286,
+"end": 33.436,
+"line": 12,
+"who": "N"
+},
+{
+"w": "air",
+"start": 33.436,
+"end": 33.666,
+"line": 12,
+"who": "N"
+},
+{
+"w": "has",
+"start": 33.666,
+"end": 33.866,
+"line": 12,
+"who": "N"
+},
+{
+"w": "a",
+"start": 33.866,
+"end": 33.906,
+"line": 12,
+"who": "N"
+},
+{
+"w": "third",
+"start": 33.906,
+"end": 34.206,
+"line": 12,
+"who": "N"
+},
+{
+"w": "of",
+"start": 34.206,
+"end": 34.286,
+"line": 12,
+"who": "N"
+},
+{
+"w": "the",
+"start": 34.286,
+"end": 34.426,
+"line": 12,
+"who": "N"
+},
+{
+"w": "oxygen.",
+"start": 34.426,
+"end": 35.016,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Okay.",
+"start": 35.402,
+"end": 35.792,
+"line": 13,
+"who": "P"
+},
+{
+"w": "I'll",
+"start": 35.792,
+"end": 35.912,
+"line": 13,
+"who": "P"
+},
+{
+"w": "stand",
+"start": 35.912,
+"end": 36.212,
+"line": 13,
+"who": "P"
+},
+{
+"w": "up",
+"start": 36.212,
+"end": 36.322,
+"line": 13,
+"who": "P"
+},
+{
+"w": "slowly...",
+"start": 36.322,
+"end": 36.952,
+"line": 13,
+"who": "P"
+}
+]
+}

@@ -1,0 +1,861 @@
+{
+"duration": 37.429,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if, for five seconds, all the oxygen on Earth disappeared?",
+"start": 0.0,
+"end": 3.218
+},
+{
+"i": 2,
+"who": "N",
+"text": "Holding your breath won't help. Your body is sixty-five percent oxygen.",
+"start": 3.518,
+"end": 7.739
+},
+{
+"i": 3,
+"who": "P",
+"text": "Sixty-five percent? Of me?",
+"start": 8.089,
+"end": 9.456
+},
+{
+"i": 4,
+"who": "N",
+"text": "Of you. And almost half of the ground.",
+"start": 9.756,
+"end": 11.738
+},
+{
+"i": 5,
+"who": "P",
+"text": "So what happens to the ground?",
+"start": 12.088,
+"end": 13.431
+},
+{
+"i": 6,
+"who": "N",
+"text": "Rock and concrete are full of oxygen. Buildings would crumble into dust.",
+"start": 13.731,
+"end": 18.127
+},
+{
+"i": 7,
+"who": "P",
+"text": "And the oceans?",
+"start": 18.477,
+"end": 19.314
+},
+{
+"i": 8,
+"who": "N",
+"text": "Water is mostly oxygen. Only the hydrogen is left, and it floats away.",
+"start": 19.614,
+"end": 24.241
+},
+{
+"i": 9,
+"who": "P",
+"text": "What about the air?",
+"start": 24.591,
+"end": 25.461
+},
+{
+"i": 10,
+"who": "N",
+"text": "The air pressure drops by a fifth. Your ears pop, like on a plane.",
+"start": 25.761,
+"end": 29.691
+},
+{
+"i": 11,
+"who": "P",
+"text": "And after five seconds?",
+"start": 30.041,
+"end": 31.277
+},
+{
+"i": 12,
+"who": "N",
+"text": "The oxygen comes back. But everything it held together is already gone.",
+"start": 31.577,
+"end": 35.538
+},
+{
+"i": 13,
+"who": "P",
+"text": "Okay. Let's try that again...",
+"start": 35.888,
+"end": 37.279
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.14,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if,",
+"start": 0.14,
+"end": 0.26,
+"line": 1,
+"who": "P"
+},
+{
+"w": "for",
+"start": 0.26,
+"end": 0.39,
+"line": 1,
+"who": "P"
+},
+{
+"w": "five",
+"start": 0.39,
+"end": 0.7,
+"line": 1,
+"who": "P"
+},
+{
+"w": "seconds,",
+"start": 0.7,
+"end": 1.24,
+"line": 1,
+"who": "P"
+},
+{
+"w": "all",
+"start": 1.24,
+"end": 1.49,
+"line": 1,
+"who": "P"
+},
+{
+"w": "the",
+"start": 1.49,
+"end": 1.6,
+"line": 1,
+"who": "P"
+},
+{
+"w": "oxygen",
+"start": 1.6,
+"end": 2.08,
+"line": 1,
+"who": "P"
+},
+{
+"w": "on",
+"start": 2.08,
+"end": 2.22,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Earth",
+"start": 2.22,
+"end": 2.44,
+"line": 1,
+"who": "P"
+},
+{
+"w": "disappeared?",
+"start": 2.44,
+"end": 3.15,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Holding",
+"start": 3.518,
+"end": 3.848,
+"line": 2,
+"who": "N"
+},
+{
+"w": "your",
+"start": 3.848,
+"end": 3.968,
+"line": 2,
+"who": "N"
+},
+{
+"w": "breath",
+"start": 3.968,
+"end": 4.318,
+"line": 2,
+"who": "N"
+},
+{
+"w": "won't",
+"start": 4.318,
+"end": 4.528,
+"line": 2,
+"who": "N"
+},
+{
+"w": "help.",
+"start": 4.528,
+"end": 4.908,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 5.278,
+"end": 5.428,
+"line": 2,
+"who": "N"
+},
+{
+"w": "body",
+"start": 5.428,
+"end": 5.888,
+"line": 2,
+"who": "N"
+},
+{
+"w": "is",
+"start": 5.888,
+"end": 5.988,
+"line": 2,
+"who": "N"
+},
+{
+"w": "sixty-",
+"start": 5.988,
+"end": 6.368,
+"line": 2,
+"who": "N"
+},
+{
+"w": "five",
+"start": 6.368,
+"end": 6.738,
+"line": 2,
+"who": "N"
+},
+{
+"w": "percent",
+"start": 6.738,
+"end": 7.108,
+"line": 2,
+"who": "N"
+},
+{
+"w": "oxygen.",
+"start": 7.108,
+"end": 7.708,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Sixty-",
+"start": 8.099,
+"end": 8.419,
+"line": 3,
+"who": "P"
+},
+{
+"w": "five",
+"start": 8.419,
+"end": 8.659,
+"line": 3,
+"who": "P"
+},
+{
+"w": "percent?",
+"start": 8.659,
+"end": 9.019,
+"line": 3,
+"who": "P"
+},
+{
+"w": "Of",
+"start": 9.019,
+"end": 9.129,
+"line": 3,
+"who": "P"
+},
+{
+"w": "me?",
+"start": 9.129,
+"end": 9.419,
+"line": 3,
+"who": "P"
+},
+{
+"w": "Of",
+"start": 9.766,
+"end": 9.906,
+"line": 4,
+"who": "N"
+},
+{
+"w": "you.",
+"start": 9.906,
+"end": 10.236,
+"line": 4,
+"who": "N"
+},
+{
+"w": "And",
+"start": 10.336,
+"end": 10.486,
+"line": 4,
+"who": "N"
+},
+{
+"w": "almost",
+"start": 10.486,
+"end": 10.836,
+"line": 4,
+"who": "N"
+},
+{
+"w": "half",
+"start": 10.836,
+"end": 11.076,
+"line": 4,
+"who": "N"
+},
+{
+"w": "of",
+"start": 11.076,
+"end": 11.136,
+"line": 4,
+"who": "N"
+},
+{
+"w": "the",
+"start": 11.136,
+"end": 11.196,
+"line": 4,
+"who": "N"
+},
+{
+"w": "ground.",
+"start": 11.196,
+"end": 11.686,
+"line": 4,
+"who": "N"
+},
+{
+"w": "So",
+"start": 12.098,
+"end": 12.218,
+"line": 5,
+"who": "P"
+},
+{
+"w": "what",
+"start": 12.218,
+"end": 12.358,
+"line": 5,
+"who": "P"
+},
+{
+"w": "happens",
+"start": 12.358,
+"end": 12.718,
+"line": 5,
+"who": "P"
+},
+{
+"w": "to",
+"start": 12.718,
+"end": 12.818,
+"line": 5,
+"who": "P"
+},
+{
+"w": "the",
+"start": 12.818,
+"end": 12.888,
+"line": 5,
+"who": "P"
+},
+{
+"w": "ground?",
+"start": 12.888,
+"end": 13.388,
+"line": 5,
+"who": "P"
+},
+{
+"w": "Rock",
+"start": 13.741,
+"end": 14.111,
+"line": 6,
+"who": "N"
+},
+{
+"w": "and",
+"start": 14.111,
+"end": 14.261,
+"line": 6,
+"who": "N"
+},
+{
+"w": "concrete",
+"start": 14.261,
+"end": 14.761,
+"line": 6,
+"who": "N"
+},
+{
+"w": "are",
+"start": 14.761,
+"end": 14.881,
+"line": 6,
+"who": "N"
+},
+{
+"w": "full",
+"start": 14.881,
+"end": 15.191,
+"line": 6,
+"who": "N"
+},
+{
+"w": "of",
+"start": 15.191,
+"end": 15.271,
+"line": 6,
+"who": "N"
+},
+{
+"w": "oxygen.",
+"start": 15.271,
+"end": 15.871,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Buildings",
+"start": 16.291,
+"end": 16.811,
+"line": 6,
+"who": "N"
+},
+{
+"w": "would",
+"start": 16.811,
+"end": 16.941,
+"line": 6,
+"who": "N"
+},
+{
+"w": "crumble",
+"start": 16.941,
+"end": 17.381,
+"line": 6,
+"who": "N"
+},
+{
+"w": "into",
+"start": 17.381,
+"end": 17.591,
+"line": 6,
+"who": "N"
+},
+{
+"w": "dust.",
+"start": 17.591,
+"end": 18.081,
+"line": 6,
+"who": "N"
+},
+{
+"w": "And",
+"start": 18.427,
+"end": 18.567,
+"line": 7,
+"who": "P"
+},
+{
+"w": "the",
+"start": 18.567,
+"end": 18.667,
+"line": 7,
+"who": "P"
+},
+{
+"w": "oceans?",
+"start": 18.667,
+"end": 19.277,
+"line": 7,
+"who": "P"
+},
+{
+"w": "Water",
+"start": 19.624,
+"end": 20.014,
+"line": 8,
+"who": "N"
+},
+{
+"w": "is",
+"start": 20.014,
+"end": 20.194,
+"line": 8,
+"who": "N"
+},
+{
+"w": "mostly",
+"start": 20.194,
+"end": 20.614,
+"line": 8,
+"who": "N"
+},
+{
+"w": "oxygen.",
+"start": 20.614,
+"end": 21.244,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Only",
+"start": 21.664,
+"end": 21.984,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 21.984,
+"end": 22.054,
+"line": 8,
+"who": "N"
+},
+{
+"w": "hydrogen",
+"start": 22.054,
+"end": 22.644,
+"line": 8,
+"who": "N"
+},
+{
+"w": "is",
+"start": 22.644,
+"end": 22.784,
+"line": 8,
+"who": "N"
+},
+{
+"w": "left,",
+"start": 22.784,
+"end": 23.234,
+"line": 8,
+"who": "N"
+},
+{
+"w": "and",
+"start": 23.274,
+"end": 23.404,
+"line": 8,
+"who": "N"
+},
+{
+"w": "it",
+"start": 23.404,
+"end": 23.474,
+"line": 8,
+"who": "N"
+},
+{
+"w": "floats",
+"start": 23.474,
+"end": 23.824,
+"line": 8,
+"who": "N"
+},
+{
+"w": "away.",
+"start": 23.824,
+"end": 24.214,
+"line": 8,
+"who": "N"
+},
+{
+"w": "What",
+"start": 24.601,
+"end": 24.701,
+"line": 9,
+"who": "P"
+},
+{
+"w": "about",
+"start": 24.701,
+"end": 24.901,
+"line": 9,
+"who": "P"
+},
+{
+"w": "the",
+"start": 24.901,
+"end": 25.051,
+"line": 9,
+"who": "P"
+},
+{
+"w": "air?",
+"start": 25.051,
+"end": 25.341,
+"line": 9,
+"who": "P"
+},
+{
+"w": "The",
+"start": 25.711,
+"end": 25.891,
+"line": 10,
+"who": "N"
+},
+{
+"w": "air",
+"start": 25.891,
+"end": 26.061,
+"line": 10,
+"who": "N"
+},
+{
+"w": "pressure",
+"start": 26.061,
+"end": 26.451,
+"line": 10,
+"who": "N"
+},
+{
+"w": "drops",
+"start": 26.451,
+"end": 26.821,
+"line": 10,
+"who": "N"
+},
+{
+"w": "by",
+"start": 26.821,
+"end": 26.971,
+"line": 10,
+"who": "N"
+},
+{
+"w": "a",
+"start": 26.971,
+"end": 27.021,
+"line": 10,
+"who": "N"
+},
+{
+"w": "fifth.",
+"start": 27.021,
+"end": 27.481,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 27.801,
+"end": 27.981,
+"line": 10,
+"who": "N"
+},
+{
+"w": "ears",
+"start": 27.981,
+"end": 28.341,
+"line": 10,
+"who": "N"
+},
+{
+"w": "pop,",
+"start": 28.341,
+"end": 28.761,
+"line": 10,
+"who": "N"
+},
+{
+"w": "like",
+"start": 28.761,
+"end": 29.041,
+"line": 10,
+"who": "N"
+},
+{
+"w": "on",
+"start": 29.041,
+"end": 29.141,
+"line": 10,
+"who": "N"
+},
+{
+"w": "a",
+"start": 29.141,
+"end": 29.181,
+"line": 10,
+"who": "N"
+},
+{
+"w": "plane.",
+"start": 29.181,
+"end": 29.641,
+"line": 10,
+"who": "N"
+},
+{
+"w": "And",
+"start": 29.991,
+"end": 30.141,
+"line": 11,
+"who": "P"
+},
+{
+"w": "after",
+"start": 30.141,
+"end": 30.381,
+"line": 11,
+"who": "P"
+},
+{
+"w": "five",
+"start": 30.381,
+"end": 30.671,
+"line": 11,
+"who": "P"
+},
+{
+"w": "seconds?",
+"start": 30.671,
+"end": 31.231,
+"line": 11,
+"who": "P"
+},
+{
+"w": "The",
+"start": 31.527,
+"end": 31.697,
+"line": 12,
+"who": "N"
+},
+{
+"w": "oxygen",
+"start": 31.697,
+"end": 32.257,
+"line": 12,
+"who": "N"
+},
+{
+"w": "comes",
+"start": 32.257,
+"end": 32.567,
+"line": 12,
+"who": "N"
+},
+{
+"w": "back.",
+"start": 32.567,
+"end": 32.977,
+"line": 12,
+"who": "N"
+},
+{
+"w": "But",
+"start": 33.277,
+"end": 33.437,
+"line": 12,
+"who": "N"
+},
+{
+"w": "everything",
+"start": 33.437,
+"end": 33.867,
+"line": 12,
+"who": "N"
+},
+{
+"w": "it",
+"start": 33.867,
+"end": 33.927,
+"line": 12,
+"who": "N"
+},
+{
+"w": "held",
+"start": 33.927,
+"end": 34.177,
+"line": 12,
+"who": "N"
+},
+{
+"w": "together",
+"start": 34.177,
+"end": 34.587,
+"line": 12,
+"who": "N"
+},
+{
+"w": "is",
+"start": 34.587,
+"end": 34.767,
+"line": 12,
+"who": "N"
+},
+{
+"w": "already",
+"start": 34.767,
+"end": 35.067,
+"line": 12,
+"who": "N"
+},
+{
+"w": "gone.",
+"start": 35.067,
+"end": 35.507,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Okay.",
+"start": 35.898,
+"end": 36.248,
+"line": 13,
+"who": "P"
+},
+{
+"w": "Let's",
+"start": 36.248,
+"end": 36.458,
+"line": 13,
+"who": "P"
+},
+{
+"w": "try",
+"start": 36.458,
+"end": 36.688,
+"line": 13,
+"who": "P"
+},
+{
+"w": "that",
+"start": 36.688,
+"end": 36.818,
+"line": 13,
+"who": "P"
+},
+{
+"w": "again...",
+"start": 36.818,
+"end": 37.198,
+"line": 13,
+"who": "P"
+}
+]
+}

@@ -1,0 +1,84 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "am_puck": 1.0
+   },
+   "speed": 1.0,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "P",
+   "text": "What if one tsunami hit every coast on Earth at once?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Out at sea, you'd barely notice it. It can be less than a foot tall.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Less than a foot?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "But it's moving as fast as a jet. Over five hundred miles an hour.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "And when it hits the beach?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "It slows down and piles up. In extreme cases, taller than a ten-story building.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "How many people live by the sea?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "About four in ten of us live near the coast.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Has this ever happened before?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Once. The dinosaur asteroid sent a tsunami to most coasts on Earth in two days.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Could I see one coming?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Sometimes. If the sea suddenly pulls back, go to high ground.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Okay, but imagine no one noticed...",
+   "pause": 0.15
+  }
+ ]
+}

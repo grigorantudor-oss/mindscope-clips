@@ -1,0 +1,96 @@
+{
+ "duration": 37.132,
+ "lines": [
+  {
+   "i": 1,
+   "who": "P",
+   "text": "What if you grew one centimeter taller every second?",
+   "start": 0.0,
+   "end": 2.642
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "In thirty seconds, you'd hit your head on every door.",
+   "start": 2.942,
+   "end": 5.597
+  },
+  {
+   "i": 3,
+   "who": "P",
+   "text": "Only thirty seconds?",
+   "start": 5.947,
+   "end": 7.069
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Yep. After six minutes, you're taller than a giraffe.",
+   "start": 7.369,
+   "end": 10.21
+  },
+  {
+   "i": 5,
+   "who": "P",
+   "text": "Okay, that's kind of cool.",
+   "start": 10.56,
+   "end": 11.813
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Not for long. After half an hour, you're six stories tall, and your bones start to break.",
+   "start": 12.113,
+   "end": 17.111
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "Why would they break?",
+   "start": 17.461,
+   "end": 18.396
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "Twice as tall means eight times heavier. But your bones only get four times stronger.",
+   "start": 18.696,
+   "end": 23.849
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "And if I keep growing?",
+   "start": 24.199,
+   "end": 25.299
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "After one day, you're taller than the tallest building on Earth.",
+   "start": 25.599,
+   "end": 28.716
+  },
+  {
+   "i": 11,
+   "who": "P",
+   "text": "And after that?",
+   "start": 29.066,
+   "end": 29.926
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "In ten days, you're as tall as Mount Everest, where the air has a third of the oxygen.",
+   "start": 30.226,
+   "end": 35.042
+  },
+  {
+   "i": 13,
+   "who": "P",
+   "text": "Okay. I'll stand up slowly...",
+   "start": 35.392,
+   "end": 36.982
+  }
+ ]
+}

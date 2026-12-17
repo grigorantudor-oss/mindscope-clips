@@ -1,0 +1,84 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "am_puck": 1.0
+   },
+   "speed": 1.0,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "P",
+   "text": "What if you grew one centimeter taller every second?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "In thirty seconds, you'd hit your head on every door.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Only thirty seconds?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Yep. After six minutes, you're taller than a giraffe.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Okay, that's kind of cool.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Not for long. After half an hour, you're six stories tall, and your bones start to break.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Why would they break?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Twice as tall means eight times heavier. But your bones only get four times stronger.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "And if I keep growing?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "After one day, you're taller than the tallest building on Earth.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "And after that?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "In ten days, you're as tall as Mount Everest, where the air has a third of the oxygen.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Okay. I'll stand up slowly...",
+   "pause": 0.15
+  }
+ ]
+}

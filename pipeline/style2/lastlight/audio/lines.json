@@ -1,0 +1,96 @@
+{
+ "duration": 38.351,
+ "lines": [
+  {
+   "i": 1,
+   "who": "P",
+   "text": "What if every human vanished? When would the last light go out?",
+   "start": 0.0,
+   "end": 2.972
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "Most lights would die within hours. Power plants need people to bring fuel.",
+   "start": 3.272,
+   "end": 7.404
+  },
+  {
+   "i": 3,
+   "who": "P",
+   "text": "All of them?",
+   "start": 7.754,
+   "end": 8.454
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Not all. Backup generators run until their fuel is gone.",
+   "start": 8.754,
+   "end": 12.019
+  },
+  {
+   "i": 5,
+   "who": "P",
+   "text": "And what lasts longer?",
+   "start": 12.369,
+   "end": 13.409
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Wind turbines. They could spin for years, until their gears wear out.",
+   "start": 13.709,
+   "end": 17.603
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "Anything longer than that?",
+   "start": 17.953,
+   "end": 19.125
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "Solar lights in faraway places. They could shine for about a century.",
+   "start": 19.425,
+   "end": 23.534
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "A whole century?",
+   "start": 23.884,
+   "end": 24.808
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "Maybe. But the very last glow would come from our nuclear waste.",
+   "start": 25.108,
+   "end": 28.532
+  },
+  {
+   "i": 11,
+   "who": "P",
+   "text": "Our waste glows?",
+   "start": 28.882,
+   "end": 29.836
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "Used nuclear fuel gives off a blue light. It could glow for centuries, with no one left to see it.",
+   "start": 30.136,
+   "end": 36.014
+  },
+  {
+   "i": 13,
+   "who": "P",
+   "text": "Okay. Lights back on. Now imagine...",
+   "start": 36.364,
+   "end": 38.201
+  }
+ ]
+}

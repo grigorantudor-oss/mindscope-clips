@@ -1,0 +1,84 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "am_puck": 1.0
+   },
+   "speed": 1.0,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "P",
+   "text": "What if your car never stopped speeding up?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "At first it's fun. Sixty miles an hour in six seconds.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "And after a minute?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "You're as fast as a passenger jet. Six hundred miles an hour.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Can my tires even handle that?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "No. Most tires are rated for about a hundred and fifty.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "So what happens next?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Seventeen seconds later, you break the sound barrier. Boom.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "And if I keep going?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "At three times the speed of sound, your car gets hotter than an oven.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "And if it still doesn't stop?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "After half an hour, Earth curves away under you. You're in orbit.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Okay. Let me just press the gas...",
+   "pause": 0.15
+  }
+ ]
+}

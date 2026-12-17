@@ -1,0 +1,84 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  },
+  "P": {
+   "mix": {
+    "am_puck": 1.0
+   },
+   "speed": 1.0,
+   "gain": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "P",
+   "text": "What if a magnitude fifteen earthquake hit Earth?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "The biggest ever recorded was a nine point five, in Chile.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "So fifteen is just a bit bigger?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Each step up is thirty-two times more energy. Fifteen is almost two hundred million times Chile.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Two hundred million?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Thousands of times more than the asteroid that wiped out the dinosaurs.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Would the whole world feel it too?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Easily. Even the Sumatra quake in two thousand four made the whole planet vibrate.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Can a fifteen actually happen?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "No. There's no fault long enough. Even a ten can't happen.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "So we're safe?",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "From a fifteen, yes. Nines still happen, just rarely.",
+   "pause": 0.35
+  },
+  {
+   "who": "P",
+   "text": "Okay, but imagine one did...",
+   "pause": 0.15
+  }
+ ]
+}

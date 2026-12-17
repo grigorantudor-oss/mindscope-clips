@@ -1,0 +1,861 @@
+{
+"duration": 34.332,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if your car never stopped speeding up?",
+"start": 0.0,
+"end": 1.947
+},
+{
+"i": 2,
+"who": "N",
+"text": "At first it's fun. Sixty miles an hour in six seconds.",
+"start": 2.247,
+"end": 5.712
+},
+{
+"i": 3,
+"who": "P",
+"text": "And after a minute?",
+"start": 6.062,
+"end": 6.974
+},
+{
+"i": 4,
+"who": "N",
+"text": "You're as fast as a passenger jet. Six hundred miles an hour.",
+"start": 7.274,
+"end": 10.877
+},
+{
+"i": 5,
+"who": "P",
+"text": "Can my tires even handle that?",
+"start": 11.227,
+"end": 12.796
+},
+{
+"i": 6,
+"who": "N",
+"text": "No. Most tires are rated for about a hundred and fifty.",
+"start": 13.096,
+"end": 16.167
+},
+{
+"i": 7,
+"who": "P",
+"text": "So what happens next?",
+"start": 16.517,
+"end": 17.645
+},
+{
+"i": 8,
+"who": "N",
+"text": "Seventeen seconds later, you break the sound barrier. Boom.",
+"start": 17.945,
+"end": 21.294
+},
+{
+"i": 9,
+"who": "P",
+"text": "And if I keep going?",
+"start": 21.644,
+"end": 22.672
+},
+{
+"i": 10,
+"who": "N",
+"text": "At three times the speed of sound, your car gets hotter than an oven.",
+"start": 22.972,
+"end": 26.649
+},
+{
+"i": 11,
+"who": "P",
+"text": "And if it still doesn't stop?",
+"start": 26.999,
+"end": 28.304
+},
+{
+"i": 12,
+"who": "N",
+"text": "After half an hour, Earth curves away under you. You're in orbit.",
+"start": 28.604,
+"end": 32.069
+},
+{
+"i": 13,
+"who": "P",
+"text": "Okay. Let me just press the gas...",
+"start": 32.419,
+"end": 34.182
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.12,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.12,
+"end": 0.21,
+"line": 1,
+"who": "P"
+},
+{
+"w": "your",
+"start": 0.21,
+"end": 0.31,
+"line": 1,
+"who": "P"
+},
+{
+"w": "car",
+"start": 0.31,
+"end": 0.61,
+"line": 1,
+"who": "P"
+},
+{
+"w": "never",
+"start": 0.61,
+"end": 0.87,
+"line": 1,
+"who": "P"
+},
+{
+"w": "stopped",
+"start": 0.87,
+"end": 1.2,
+"line": 1,
+"who": "P"
+},
+{
+"w": "speeding",
+"start": 1.2,
+"end": 1.6,
+"line": 1,
+"who": "P"
+},
+{
+"w": "up?",
+"start": 1.6,
+"end": 1.87,
+"line": 1,
+"who": "P"
+},
+{
+"w": "At",
+"start": 2.197,
+"end": 2.357,
+"line": 2,
+"who": "N"
+},
+{
+"w": "first",
+"start": 2.357,
+"end": 2.707,
+"line": 2,
+"who": "N"
+},
+{
+"w": "it's",
+"start": 2.707,
+"end": 2.877,
+"line": 2,
+"who": "N"
+},
+{
+"w": "fun.",
+"start": 2.877,
+"end": 3.257,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Sixty",
+"start": 3.577,
+"end": 3.947,
+"line": 2,
+"who": "N"
+},
+{
+"w": "miles",
+"start": 3.947,
+"end": 4.327,
+"line": 2,
+"who": "N"
+},
+{
+"w": "an",
+"start": 4.327,
+"end": 4.467,
+"line": 2,
+"who": "N"
+},
+{
+"w": "hour",
+"start": 4.467,
+"end": 4.767,
+"line": 2,
+"who": "N"
+},
+{
+"w": "in",
+"start": 4.767,
+"end": 4.907,
+"line": 2,
+"who": "N"
+},
+{
+"w": "six",
+"start": 4.907,
+"end": 5.167,
+"line": 2,
+"who": "N"
+},
+{
+"w": "seconds.",
+"start": 5.167,
+"end": 5.667,
+"line": 2,
+"who": "N"
+},
+{
+"w": "And",
+"start": 6.012,
+"end": 6.162,
+"line": 3,
+"who": "P"
+},
+{
+"w": "after",
+"start": 6.162,
+"end": 6.452,
+"line": 3,
+"who": "P"
+},
+{
+"w": "a",
+"start": 6.452,
+"end": 6.482,
+"line": 3,
+"who": "P"
+},
+{
+"w": "minute?",
+"start": 6.482,
+"end": 6.932,
+"line": 3,
+"who": "P"
+},
+{
+"w": "You're",
+"start": 7.224,
+"end": 7.424,
+"line": 4,
+"who": "N"
+},
+{
+"w": "as",
+"start": 7.424,
+"end": 7.604,
+"line": 4,
+"who": "N"
+},
+{
+"w": "fast",
+"start": 7.604,
+"end": 7.944,
+"line": 4,
+"who": "N"
+},
+{
+"w": "as",
+"start": 7.944,
+"end": 8.044,
+"line": 4,
+"who": "N"
+},
+{
+"w": "a",
+"start": 8.044,
+"end": 8.074,
+"line": 4,
+"who": "N"
+},
+{
+"w": "passenger",
+"start": 8.074,
+"end": 8.674,
+"line": 4,
+"who": "N"
+},
+{
+"w": "jet.",
+"start": 8.674,
+"end": 9.054,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Six",
+"start": 9.344,
+"end": 9.634,
+"line": 4,
+"who": "N"
+},
+{
+"w": "hundred",
+"start": 9.634,
+"end": 9.924,
+"line": 4,
+"who": "N"
+},
+{
+"w": "miles",
+"start": 9.924,
+"end": 10.384,
+"line": 4,
+"who": "N"
+},
+{
+"w": "an",
+"start": 10.384,
+"end": 10.474,
+"line": 4,
+"who": "N"
+},
+{
+"w": "hour.",
+"start": 10.474,
+"end": 10.854,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Can",
+"start": 11.177,
+"end": 11.327,
+"line": 5,
+"who": "P"
+},
+{
+"w": "my",
+"start": 11.327,
+"end": 11.477,
+"line": 5,
+"who": "P"
+},
+{
+"w": "tires",
+"start": 11.477,
+"end": 11.927,
+"line": 5,
+"who": "P"
+},
+{
+"w": "even",
+"start": 11.927,
+"end": 12.127,
+"line": 5,
+"who": "P"
+},
+{
+"w": "handle",
+"start": 12.127,
+"end": 12.497,
+"line": 5,
+"who": "P"
+},
+{
+"w": "that?",
+"start": 12.497,
+"end": 12.707,
+"line": 5,
+"who": "P"
+},
+{
+"w": "No.",
+"start": 13.106,
+"end": 13.466,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Most",
+"start": 13.686,
+"end": 13.876,
+"line": 6,
+"who": "N"
+},
+{
+"w": "tires",
+"start": 13.876,
+"end": 14.296,
+"line": 6,
+"who": "N"
+},
+{
+"w": "are",
+"start": 14.296,
+"end": 14.376,
+"line": 6,
+"who": "N"
+},
+{
+"w": "rated",
+"start": 14.376,
+"end": 14.756,
+"line": 6,
+"who": "N"
+},
+{
+"w": "for",
+"start": 14.756,
+"end": 14.926,
+"line": 6,
+"who": "N"
+},
+{
+"w": "about",
+"start": 14.926,
+"end": 15.096,
+"line": 6,
+"who": "N"
+},
+{
+"w": "a",
+"start": 15.096,
+"end": 15.126,
+"line": 6,
+"who": "N"
+},
+{
+"w": "hundred",
+"start": 15.126,
+"end": 15.546,
+"line": 6,
+"who": "N"
+},
+{
+"w": "and",
+"start": 15.546,
+"end": 15.656,
+"line": 6,
+"who": "N"
+},
+{
+"w": "fifty.",
+"start": 15.656,
+"end": 16.126,
+"line": 6,
+"who": "N"
+},
+{
+"w": "So",
+"start": 16.527,
+"end": 16.637,
+"line": 7,
+"who": "P"
+},
+{
+"w": "what",
+"start": 16.637,
+"end": 16.777,
+"line": 7,
+"who": "P"
+},
+{
+"w": "happens",
+"start": 16.777,
+"end": 17.137,
+"line": 7,
+"who": "P"
+},
+{
+"w": "next?",
+"start": 17.137,
+"end": 17.597,
+"line": 7,
+"who": "P"
+},
+{
+"w": "Seventeen",
+"start": 17.955,
+"end": 18.405,
+"line": 8,
+"who": "N"
+},
+{
+"w": "seconds",
+"start": 18.405,
+"end": 18.775,
+"line": 8,
+"who": "N"
+},
+{
+"w": "later,",
+"start": 18.775,
+"end": 19.125,
+"line": 8,
+"who": "N"
+},
+{
+"w": "you",
+"start": 19.185,
+"end": 19.295,
+"line": 8,
+"who": "N"
+},
+{
+"w": "break",
+"start": 19.295,
+"end": 19.515,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 19.515,
+"end": 19.605,
+"line": 8,
+"who": "N"
+},
+{
+"w": "sound",
+"start": 19.605,
+"end": 19.935,
+"line": 8,
+"who": "N"
+},
+{
+"w": "barrier.",
+"start": 19.935,
+"end": 20.395,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Boom.",
+"start": 20.785,
+"end": 21.265,
+"line": 8,
+"who": "N"
+},
+{
+"w": "And",
+"start": 21.654,
+"end": 21.744,
+"line": 9,
+"who": "P"
+},
+{
+"w": "if",
+"start": 21.744,
+"end": 21.834,
+"line": 9,
+"who": "P"
+},
+{
+"w": "I",
+"start": 21.834,
+"end": 21.914,
+"line": 9,
+"who": "P"
+},
+{
+"w": "keep",
+"start": 21.914,
+"end": 22.164,
+"line": 9,
+"who": "P"
+},
+{
+"w": "going?",
+"start": 22.164,
+"end": 22.604,
+"line": 9,
+"who": "P"
+},
+{
+"w": "At",
+"start": 22.922,
+"end": 23.112,
+"line": 10,
+"who": "N"
+},
+{
+"w": "three",
+"start": 23.112,
+"end": 23.382,
+"line": 10,
+"who": "N"
+},
+{
+"w": "times",
+"start": 23.382,
+"end": 23.782,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 23.782,
+"end": 23.852,
+"line": 10,
+"who": "N"
+},
+{
+"w": "speed",
+"start": 23.852,
+"end": 24.132,
+"line": 10,
+"who": "N"
+},
+{
+"w": "of",
+"start": 24.132,
+"end": 24.192,
+"line": 10,
+"who": "N"
+},
+{
+"w": "sound,",
+"start": 24.192,
+"end": 24.652,
+"line": 10,
+"who": "N"
+},
+{
+"w": "your",
+"start": 24.962,
+"end": 25.072,
+"line": 10,
+"who": "N"
+},
+{
+"w": "car",
+"start": 25.072,
+"end": 25.392,
+"line": 10,
+"who": "N"
+},
+{
+"w": "gets",
+"start": 25.392,
+"end": 25.662,
+"line": 10,
+"who": "N"
+},
+{
+"w": "hotter",
+"start": 25.662,
+"end": 25.982,
+"line": 10,
+"who": "N"
+},
+{
+"w": "than",
+"start": 25.982,
+"end": 26.162,
+"line": 10,
+"who": "N"
+},
+{
+"w": "an",
+"start": 26.162,
+"end": 26.262,
+"line": 10,
+"who": "N"
+},
+{
+"w": "oven.",
+"start": 26.262,
+"end": 26.622,
+"line": 10,
+"who": "N"
+},
+{
+"w": "And",
+"start": 26.949,
+"end": 27.099,
+"line": 11,
+"who": "P"
+},
+{
+"w": "if",
+"start": 27.099,
+"end": 27.179,
+"line": 11,
+"who": "P"
+},
+{
+"w": "it",
+"start": 27.179,
+"end": 27.269,
+"line": 11,
+"who": "P"
+},
+{
+"w": "still",
+"start": 27.269,
+"end": 27.479,
+"line": 11,
+"who": "P"
+},
+{
+"w": "doesn't",
+"start": 27.479,
+"end": 27.729,
+"line": 11,
+"who": "P"
+},
+{
+"w": "stop?",
+"start": 27.729,
+"end": 28.199,
+"line": 11,
+"who": "P"
+},
+{
+"w": "After",
+"start": 28.554,
+"end": 28.854,
+"line": 12,
+"who": "N"
+},
+{
+"w": "half",
+"start": 28.854,
+"end": 29.134,
+"line": 12,
+"who": "N"
+},
+{
+"w": "an",
+"start": 29.134,
+"end": 29.204,
+"line": 12,
+"who": "N"
+},
+{
+"w": "hour,",
+"start": 29.204,
+"end": 29.584,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Earth",
+"start": 29.654,
+"end": 29.874,
+"line": 12,
+"who": "N"
+},
+{
+"w": "curves",
+"start": 29.874,
+"end": 30.164,
+"line": 12,
+"who": "N"
+},
+{
+"w": "away",
+"start": 30.164,
+"end": 30.414,
+"line": 12,
+"who": "N"
+},
+{
+"w": "under",
+"start": 30.414,
+"end": 30.584,
+"line": 12,
+"who": "N"
+},
+{
+"w": "you.",
+"start": 30.584,
+"end": 30.874,
+"line": 12,
+"who": "N"
+},
+{
+"w": "You're",
+"start": 31.194,
+"end": 31.394,
+"line": 12,
+"who": "N"
+},
+{
+"w": "in",
+"start": 31.394,
+"end": 31.524,
+"line": 12,
+"who": "N"
+},
+{
+"w": "orbit.",
+"start": 31.524,
+"end": 32.024,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Okay.",
+"start": 32.429,
+"end": 32.799,
+"line": 13,
+"who": "P"
+},
+{
+"w": "Let",
+"start": 32.799,
+"end": 32.969,
+"line": 13,
+"who": "P"
+},
+{
+"w": "me",
+"start": 32.969,
+"end": 33.089,
+"line": 13,
+"who": "P"
+},
+{
+"w": "just",
+"start": 33.089,
+"end": 33.289,
+"line": 13,
+"who": "P"
+},
+{
+"w": "press",
+"start": 33.289,
+"end": 33.529,
+"line": 13,
+"who": "P"
+},
+{
+"w": "the",
+"start": 33.529,
+"end": 33.609,
+"line": 13,
+"who": "P"
+},
+{
+"w": "gas...",
+"start": 33.609,
+"end": 34.139,
+"line": 13,
+"who": "P"
+}
+]
+}

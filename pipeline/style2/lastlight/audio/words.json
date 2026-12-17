@@ -1,0 +1,896 @@
+{
+"duration": 38.351,
+"lines": [
+{
+"i": 1,
+"who": "P",
+"text": "What if every human vanished? When would the last light go out?",
+"start": 0.0,
+"end": 2.972
+},
+{
+"i": 2,
+"who": "N",
+"text": "Most lights would die within hours. Power plants need people to bring fuel.",
+"start": 3.272,
+"end": 7.404
+},
+{
+"i": 3,
+"who": "P",
+"text": "All of them?",
+"start": 7.754,
+"end": 8.454
+},
+{
+"i": 4,
+"who": "N",
+"text": "Not all. Backup generators run until their fuel is gone.",
+"start": 8.754,
+"end": 12.019
+},
+{
+"i": 5,
+"who": "P",
+"text": "And what lasts longer?",
+"start": 12.369,
+"end": 13.409
+},
+{
+"i": 6,
+"who": "N",
+"text": "Wind turbines. They could spin for years, until their gears wear out.",
+"start": 13.709,
+"end": 17.603
+},
+{
+"i": 7,
+"who": "P",
+"text": "Anything longer than that?",
+"start": 17.953,
+"end": 19.125
+},
+{
+"i": 8,
+"who": "N",
+"text": "Solar lights in faraway places. They could shine for about a century.",
+"start": 19.425,
+"end": 23.534
+},
+{
+"i": 9,
+"who": "P",
+"text": "A whole century?",
+"start": 23.884,
+"end": 24.808
+},
+{
+"i": 10,
+"who": "N",
+"text": "Maybe. But the very last glow would come from our nuclear waste.",
+"start": 25.108,
+"end": 28.532
+},
+{
+"i": 11,
+"who": "P",
+"text": "Our waste glows?",
+"start": 28.882,
+"end": 29.836
+},
+{
+"i": 12,
+"who": "N",
+"text": "Used nuclear fuel gives off a blue light. It could glow for centuries, with no one left to see it.",
+"start": 30.136,
+"end": 36.014
+},
+{
+"i": 13,
+"who": "P",
+"text": "Okay. Lights back on. Now imagine...",
+"start": 36.364,
+"end": 38.201
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.14,
+"line": 1,
+"who": "P"
+},
+{
+"w": "if",
+"start": 0.14,
+"end": 0.25,
+"line": 1,
+"who": "P"
+},
+{
+"w": "every",
+"start": 0.25,
+"end": 0.54,
+"line": 1,
+"who": "P"
+},
+{
+"w": "human",
+"start": 0.54,
+"end": 0.91,
+"line": 1,
+"who": "P"
+},
+{
+"w": "vanished?",
+"start": 0.91,
+"end": 1.51,
+"line": 1,
+"who": "P"
+},
+{
+"w": "When",
+"start": 1.51,
+"end": 1.7,
+"line": 1,
+"who": "P"
+},
+{
+"w": "would",
+"start": 1.7,
+"end": 1.81,
+"line": 1,
+"who": "P"
+},
+{
+"w": "the",
+"start": 1.81,
+"end": 1.87,
+"line": 1,
+"who": "P"
+},
+{
+"w": "last",
+"start": 1.87,
+"end": 2.22,
+"line": 1,
+"who": "P"
+},
+{
+"w": "light",
+"start": 2.22,
+"end": 2.46,
+"line": 1,
+"who": "P"
+},
+{
+"w": "go",
+"start": 2.46,
+"end": 2.66,
+"line": 1,
+"who": "P"
+},
+{
+"w": "out?",
+"start": 2.66,
+"end": 2.93,
+"line": 1,
+"who": "P"
+},
+{
+"w": "Most",
+"start": 3.272,
+"end": 3.542,
+"line": 2,
+"who": "N"
+},
+{
+"w": "lights",
+"start": 3.542,
+"end": 3.872,
+"line": 2,
+"who": "N"
+},
+{
+"w": "would",
+"start": 3.872,
+"end": 3.992,
+"line": 2,
+"who": "N"
+},
+{
+"w": "die",
+"start": 3.992,
+"end": 4.262,
+"line": 2,
+"who": "N"
+},
+{
+"w": "within",
+"start": 4.262,
+"end": 4.482,
+"line": 2,
+"who": "N"
+},
+{
+"w": "hours.",
+"start": 4.482,
+"end": 5.012,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Power",
+"start": 5.342,
+"end": 5.672,
+"line": 2,
+"who": "N"
+},
+{
+"w": "plants",
+"start": 5.672,
+"end": 6.032,
+"line": 2,
+"who": "N"
+},
+{
+"w": "need",
+"start": 6.032,
+"end": 6.302,
+"line": 2,
+"who": "N"
+},
+{
+"w": "people",
+"start": 6.302,
+"end": 6.632,
+"line": 2,
+"who": "N"
+},
+{
+"w": "to",
+"start": 6.632,
+"end": 6.742,
+"line": 2,
+"who": "N"
+},
+{
+"w": "bring",
+"start": 6.742,
+"end": 6.942,
+"line": 2,
+"who": "N"
+},
+{
+"w": "fuel.",
+"start": 6.942,
+"end": 7.352,
+"line": 2,
+"who": "N"
+},
+{
+"w": "All",
+"start": 7.704,
+"end": 7.894,
+"line": 3,
+"who": "P"
+},
+{
+"w": "of",
+"start": 7.894,
+"end": 7.974,
+"line": 3,
+"who": "P"
+},
+{
+"w": "them?",
+"start": 7.974,
+"end": 8.274,
+"line": 3,
+"who": "P"
+},
+{
+"w": "Not",
+"start": 8.754,
+"end": 8.964,
+"line": 4,
+"who": "N"
+},
+{
+"w": "all.",
+"start": 8.964,
+"end": 9.264,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Backup",
+"start": 9.514,
+"end": 9.864,
+"line": 4,
+"who": "N"
+},
+{
+"w": "generators",
+"start": 9.864,
+"end": 10.434,
+"line": 4,
+"who": "N"
+},
+{
+"w": "run",
+"start": 10.434,
+"end": 10.754,
+"line": 4,
+"who": "N"
+},
+{
+"w": "until",
+"start": 10.754,
+"end": 10.984,
+"line": 4,
+"who": "N"
+},
+{
+"w": "their",
+"start": 10.984,
+"end": 11.104,
+"line": 4,
+"who": "N"
+},
+{
+"w": "fuel",
+"start": 11.104,
+"end": 11.454,
+"line": 4,
+"who": "N"
+},
+{
+"w": "is",
+"start": 11.454,
+"end": 11.594,
+"line": 4,
+"who": "N"
+},
+{
+"w": "gone.",
+"start": 11.594,
+"end": 11.984,
+"line": 4,
+"who": "N"
+},
+{
+"w": "And",
+"start": 12.379,
+"end": 12.469,
+"line": 5,
+"who": "P"
+},
+{
+"w": "what",
+"start": 12.469,
+"end": 12.559,
+"line": 5,
+"who": "P"
+},
+{
+"w": "lasts",
+"start": 12.559,
+"end": 12.859,
+"line": 5,
+"who": "P"
+},
+{
+"w": "longer?",
+"start": 12.859,
+"end": 13.339,
+"line": 5,
+"who": "P"
+},
+{
+"w": "Wind",
+"start": 13.659,
+"end": 14.009,
+"line": 6,
+"who": "N"
+},
+{
+"w": "turbines.",
+"start": 14.009,
+"end": 14.739,
+"line": 6,
+"who": "N"
+},
+{
+"w": "They",
+"start": 15.049,
+"end": 15.149,
+"line": 6,
+"who": "N"
+},
+{
+"w": "could",
+"start": 15.149,
+"end": 15.299,
+"line": 6,
+"who": "N"
+},
+{
+"w": "spin",
+"start": 15.299,
+"end": 15.629,
+"line": 6,
+"who": "N"
+},
+{
+"w": "for",
+"start": 15.629,
+"end": 15.739,
+"line": 6,
+"who": "N"
+},
+{
+"w": "years,",
+"start": 15.739,
+"end": 16.249,
+"line": 6,
+"who": "N"
+},
+{
+"w": "until",
+"start": 16.249,
+"end": 16.519,
+"line": 6,
+"who": "N"
+},
+{
+"w": "their",
+"start": 16.519,
+"end": 16.649,
+"line": 6,
+"who": "N"
+},
+{
+"w": "gears",
+"start": 16.649,
+"end": 17.009,
+"line": 6,
+"who": "N"
+},
+{
+"w": "wear",
+"start": 17.009,
+"end": 17.229,
+"line": 6,
+"who": "N"
+},
+{
+"w": "out.",
+"start": 17.229,
+"end": 17.569,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Anything",
+"start": 17.903,
+"end": 18.223,
+"line": 7,
+"who": "P"
+},
+{
+"w": "longer",
+"start": 18.223,
+"end": 18.573,
+"line": 7,
+"who": "P"
+},
+{
+"w": "than",
+"start": 18.573,
+"end": 18.703,
+"line": 7,
+"who": "P"
+},
+{
+"w": "that?",
+"start": 18.703,
+"end": 19.083,
+"line": 7,
+"who": "P"
+},
+{
+"w": "Solar",
+"start": 19.435,
+"end": 19.835,
+"line": 8,
+"who": "N"
+},
+{
+"w": "lights",
+"start": 19.835,
+"end": 20.195,
+"line": 8,
+"who": "N"
+},
+{
+"w": "in",
+"start": 20.195,
+"end": 20.335,
+"line": 8,
+"who": "N"
+},
+{
+"w": "faraway",
+"start": 20.335,
+"end": 20.905,
+"line": 8,
+"who": "N"
+},
+{
+"w": "places.",
+"start": 20.905,
+"end": 21.535,
+"line": 8,
+"who": "N"
+},
+{
+"w": "They",
+"start": 21.885,
+"end": 21.975,
+"line": 8,
+"who": "N"
+},
+{
+"w": "could",
+"start": 21.975,
+"end": 22.135,
+"line": 8,
+"who": "N"
+},
+{
+"w": "shine",
+"start": 22.135,
+"end": 22.545,
+"line": 8,
+"who": "N"
+},
+{
+"w": "for",
+"start": 22.545,
+"end": 22.685,
+"line": 8,
+"who": "N"
+},
+{
+"w": "about",
+"start": 22.685,
+"end": 22.885,
+"line": 8,
+"who": "N"
+},
+{
+"w": "a",
+"start": 22.885,
+"end": 22.925,
+"line": 8,
+"who": "N"
+},
+{
+"w": "century.",
+"start": 22.925,
+"end": 23.495,
+"line": 8,
+"who": "N"
+},
+{
+"w": "A",
+"start": 23.894,
+"end": 23.934,
+"line": 9,
+"who": "P"
+},
+{
+"w": "whole",
+"start": 23.934,
+"end": 24.124,
+"line": 9,
+"who": "P"
+},
+{
+"w": "century?",
+"start": 24.124,
+"end": 24.774,
+"line": 9,
+"who": "P"
+},
+{
+"w": "Maybe.",
+"start": 25.118,
+"end": 25.588,
+"line": 10,
+"who": "N"
+},
+{
+"w": "But",
+"start": 25.738,
+"end": 25.888,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 25.888,
+"end": 25.958,
+"line": 10,
+"who": "N"
+},
+{
+"w": "very",
+"start": 25.958,
+"end": 26.288,
+"line": 10,
+"who": "N"
+},
+{
+"w": "last",
+"start": 26.288,
+"end": 26.678,
+"line": 10,
+"who": "N"
+},
+{
+"w": "glow",
+"start": 26.678,
+"end": 26.978,
+"line": 10,
+"who": "N"
+},
+{
+"w": "would",
+"start": 26.978,
+"end": 27.128,
+"line": 10,
+"who": "N"
+},
+{
+"w": "come",
+"start": 27.128,
+"end": 27.388,
+"line": 10,
+"who": "N"
+},
+{
+"w": "from",
+"start": 27.388,
+"end": 27.548,
+"line": 10,
+"who": "N"
+},
+{
+"w": "our",
+"start": 27.548,
+"end": 27.648,
+"line": 10,
+"who": "N"
+},
+{
+"w": "nuclear",
+"start": 27.648,
+"end": 28.038,
+"line": 10,
+"who": "N"
+},
+{
+"w": "waste.",
+"start": 28.038,
+"end": 28.488,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Our",
+"start": 28.892,
+"end": 28.962,
+"line": 11,
+"who": "P"
+},
+{
+"w": "waste",
+"start": 28.962,
+"end": 29.242,
+"line": 11,
+"who": "P"
+},
+{
+"w": "glows?",
+"start": 29.242,
+"end": 29.792,
+"line": 11,
+"who": "P"
+},
+{
+"w": "Used",
+"start": 30.086,
+"end": 30.506,
+"line": 12,
+"who": "N"
+},
+{
+"w": "nuclear",
+"start": 30.506,
+"end": 30.876,
+"line": 12,
+"who": "N"
+},
+{
+"w": "fuel",
+"start": 30.876,
+"end": 31.306,
+"line": 12,
+"who": "N"
+},
+{
+"w": "gives",
+"start": 31.306,
+"end": 31.576,
+"line": 12,
+"who": "N"
+},
+{
+"w": "off",
+"start": 31.576,
+"end": 31.786,
+"line": 12,
+"who": "N"
+},
+{
+"w": "a",
+"start": 31.786,
+"end": 31.826,
+"line": 12,
+"who": "N"
+},
+{
+"w": "blue",
+"start": 31.826,
+"end": 32.066,
+"line": 12,
+"who": "N"
+},
+{
+"w": "light.",
+"start": 32.066,
+"end": 32.456,
+"line": 12,
+"who": "N"
+},
+{
+"w": "It",
+"start": 32.896,
+"end": 33.016,
+"line": 12,
+"who": "N"
+},
+{
+"w": "could",
+"start": 33.016,
+"end": 33.156,
+"line": 12,
+"who": "N"
+},
+{
+"w": "glow",
+"start": 33.156,
+"end": 33.456,
+"line": 12,
+"who": "N"
+},
+{
+"w": "for",
+"start": 33.456,
+"end": 33.616,
+"line": 12,
+"who": "N"
+},
+{
+"w": "centuries,",
+"start": 33.616,
+"end": 34.296,
+"line": 12,
+"who": "N"
+},
+{
+"w": "with",
+"start": 34.456,
+"end": 34.666,
+"line": 12,
+"who": "N"
+},
+{
+"w": "no",
+"start": 34.666,
+"end": 34.946,
+"line": 12,
+"who": "N"
+},
+{
+"w": "one",
+"start": 34.946,
+"end": 35.206,
+"line": 12,
+"who": "N"
+},
+{
+"w": "left",
+"start": 35.206,
+"end": 35.456,
+"line": 12,
+"who": "N"
+},
+{
+"w": "to",
+"start": 35.456,
+"end": 35.546,
+"line": 12,
+"who": "N"
+},
+{
+"w": "see",
+"start": 35.546,
+"end": 35.776,
+"line": 12,
+"who": "N"
+},
+{
+"w": "it.",
+"start": 35.776,
+"end": 35.966,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Okay.",
+"start": 36.374,
+"end": 36.734,
+"line": 13,
+"who": "P"
+},
+{
+"w": "Lights",
+"start": 36.734,
+"end": 36.954,
+"line": 13,
+"who": "P"
+},
+{
+"w": "back",
+"start": 36.954,
+"end": 37.194,
+"line": 13,
+"who": "P"
+},
+{
+"w": "on.",
+"start": 37.194,
+"end": 37.394,
+"line": 13,
+"who": "P"
+},
+{
+"w": "Now",
+"start": 37.394,
+"end": 37.574,
+"line": 13,
+"who": "P"
+},
+{
+"w": "imagine...",
+"start": 37.574,
+"end": 38.144,
+"line": 13,
+"who": "P"
+}
+]
+}

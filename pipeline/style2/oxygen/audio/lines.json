@@ -1,0 +1,96 @@
+{
+ "duration": 37.429,
+ "lines": [
+  {
+   "i": 1,
+   "who": "P",
+   "text": "What if, for five seconds, all the oxygen on Earth disappeared?",
+   "start": 0.0,
+   "end": 3.218
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "Holding your breath won't help. Your body is sixty-five percent oxygen.",
+   "start": 3.518,
+   "end": 7.739
+  },
+  {
+   "i": 3,
+   "who": "P",
+   "text": "Sixty-five percent? Of me?",
+   "start": 8.089,
+   "end": 9.456
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Of you. And almost half of the ground.",
+   "start": 9.756,
+   "end": 11.738
+  },
+  {
+   "i": 5,
+   "who": "P",
+   "text": "So what happens to the ground?",
+   "start": 12.088,
+   "end": 13.431
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Rock and concrete are full of oxygen. Buildings would crumble into dust.",
+   "start": 13.731,
+   "end": 18.127
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "And the oceans?",
+   "start": 18.477,
+   "end": 19.314
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "Water is mostly oxygen. Only the hydrogen is left, and it floats away.",
+   "start": 19.614,
+   "end": 24.241
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "What about the air?",
+   "start": 24.591,
+   "end": 25.461
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "The air pressure drops by a fifth. Your ears pop, like on a plane.",
+   "start": 25.761,
+   "end": 29.691
+  },
+  {
+   "i": 11,
+   "who": "P",
+   "text": "And after five seconds?",
+   "start": 30.041,
+   "end": 31.277
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "The oxygen comes back. But everything it held together is already gone.",
+   "start": 31.577,
+   "end": 35.538
+  },
+  {
+   "i": 13,
+   "who": "P",
+   "text": "Okay. Let's try that again...",
+   "start": 35.888,
+   "end": 37.279
+  }
+ ]
+}

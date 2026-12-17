@@ -1,0 +1,96 @@
+{
+ "duration": 38.051,
+ "lines": [
+  {
+   "i": 1,
+   "who": "P",
+   "text": "What if one tsunami hit every coast on Earth at once?",
+   "start": 0.0,
+   "end": 2.864
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "Out at sea, you'd barely notice it. It can be less than a foot tall.",
+   "start": 3.164,
+   "end": 6.718
+  },
+  {
+   "i": 3,
+   "who": "P",
+   "text": "Less than a foot?",
+   "start": 7.068,
+   "end": 7.95
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "But it's moving as fast as a jet. Over five hundred miles an hour.",
+   "start": 8.25,
+   "end": 12.081
+  },
+  {
+   "i": 5,
+   "who": "P",
+   "text": "And when it hits the beach?",
+   "start": 12.431,
+   "end": 13.582
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "It slows down and piles up. In extreme cases, taller than a ten-story building.",
+   "start": 13.882,
+   "end": 18.857
+  },
+  {
+   "i": 7,
+   "who": "P",
+   "text": "How many people live by the sea?",
+   "start": 19.207,
+   "end": 20.783
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "About four in ten of us live near the coast.",
+   "start": 21.083,
+   "end": 23.337
+  },
+  {
+   "i": 9,
+   "who": "P",
+   "text": "Has this ever happened before?",
+   "start": 23.687,
+   "end": 25.052
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "Once. The dinosaur asteroid sent a tsunami to most coasts on Earth in two days.",
+   "start": 25.352,
+   "end": 30.443
+  },
+  {
+   "i": 11,
+   "who": "P",
+   "text": "Could I see one coming?",
+   "start": 30.793,
+   "end": 31.881
+  },
+  {
+   "i": 12,
+   "who": "N",
+   "text": "Sometimes. If the sea suddenly pulls back, go to high ground.",
+   "start": 32.181,
+   "end": 35.684
+  },
+  {
+   "i": 13,
+   "who": "P",
+   "text": "Okay, but imagine no one noticed...",
+   "start": 36.034,
+   "end": 37.901
+  }
+ ]
+}
