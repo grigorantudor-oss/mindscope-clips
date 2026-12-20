@@ -1,0 +1,882 @@
+{
+"duration": 44.565,
+"lines": [
+{
+"i": 1,
+"who": "N",
+"text": "What if every electron in the universe suddenly disappeared for five seconds?",
+"start": 0.0,
+"end": 4.314
+},
+{
+"i": 2,
+"who": "N",
+"text": "First, every atom would lose its negatively charged particles.",
+"start": 4.764,
+"end": 8.369
+},
+{
+"i": 3,
+"who": "N",
+"text": "The chemical bonds holding matter together would be disrupted.",
+"start": 8.669,
+"end": 11.958
+},
+{
+"i": 4,
+"who": "N",
+"text": "Your body, the air, the ground...",
+"start": 12.258,
+"end": 13.894
+},
+{
+"i": 5,
+"who": "N",
+"text": "Everything would stop behaving like the matter you know.",
+"start": 14.194,
+"end": 16.873
+},
+{
+"i": 6,
+"who": "N",
+"text": "Electricity would no longer work normally.",
+"start": 17.223,
+"end": 19.567
+},
+{
+"i": 7,
+"who": "N",
+"text": "Every electronic device would fail.",
+"start": 19.817,
+"end": 21.673
+},
+{
+"i": 8,
+"who": "N",
+"text": "And the forces holding atoms and molecules together would be thrown into chaos.",
+"start": 21.973,
+"end": 26.361
+},
+{
+"i": 9,
+"who": "N",
+"text": "Then, five seconds later...",
+"start": 26.811,
+"end": 28.37
+},
+{
+"i": 10,
+"who": "N",
+"text": "The electrons suddenly return.",
+"start": 28.72,
+"end": 30.5
+},
+{
+"i": 11,
+"who": "N",
+"text": "But here's the terrifying question:",
+"start": 30.9,
+"end": 32.607
+},
+{
+"i": 12,
+"who": "N",
+"text": "Would the universe simply go back to normal?",
+"start": 32.907,
+"end": 35.082
+},
+{
+"i": 13,
+"who": "N",
+"text": "Probably not.",
+"start": 35.482,
+"end": 36.435
+},
+{
+"i": 14,
+"who": "N",
+"text": "Because removing every electron, even for a few seconds, would completely destroy the chemistry that makes our world possible.",
+"start": 36.785,
+"end": 44.365
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.14,
+"line": 1,
+"who": "N"
+},
+{
+"w": "if",
+"start": 0.14,
+"end": 0.26,
+"line": 1,
+"who": "N"
+},
+{
+"w": "every",
+"start": 0.26,
+"end": 0.6,
+"line": 1,
+"who": "N"
+},
+{
+"w": "electron",
+"start": 0.6,
+"end": 1.18,
+"line": 1,
+"who": "N"
+},
+{
+"w": "in",
+"start": 1.18,
+"end": 1.26,
+"line": 1,
+"who": "N"
+},
+{
+"w": "the",
+"start": 1.26,
+"end": 1.33,
+"line": 1,
+"who": "N"
+},
+{
+"w": "universe",
+"start": 1.33,
+"end": 1.91,
+"line": 1,
+"who": "N"
+},
+{
+"w": "suddenly",
+"start": 2.17,
+"end": 2.58,
+"line": 1,
+"who": "N"
+},
+{
+"w": "disappeared",
+"start": 2.58,
+"end": 3.22,
+"line": 1,
+"who": "N"
+},
+{
+"w": "for",
+"start": 3.22,
+"end": 3.36,
+"line": 1,
+"who": "N"
+},
+{
+"w": "five",
+"start": 3.36,
+"end": 3.7,
+"line": 1,
+"who": "N"
+},
+{
+"w": "seconds?",
+"start": 3.7,
+"end": 4.27,
+"line": 1,
+"who": "N"
+},
+{
+"w": "First,",
+"start": 4.774,
+"end": 5.214,
+"line": 2,
+"who": "N"
+},
+{
+"w": "every",
+"start": 5.384,
+"end": 5.674,
+"line": 2,
+"who": "N"
+},
+{
+"w": "atom",
+"start": 5.674,
+"end": 6.014,
+"line": 2,
+"who": "N"
+},
+{
+"w": "would",
+"start": 6.014,
+"end": 6.154,
+"line": 2,
+"who": "N"
+},
+{
+"w": "lose",
+"start": 6.154,
+"end": 6.444,
+"line": 2,
+"who": "N"
+},
+{
+"w": "its",
+"start": 6.444,
+"end": 6.634,
+"line": 2,
+"who": "N"
+},
+{
+"w": "negatively",
+"start": 6.634,
+"end": 7.234,
+"line": 2,
+"who": "N"
+},
+{
+"w": "charged",
+"start": 7.234,
+"end": 7.674,
+"line": 2,
+"who": "N"
+},
+{
+"w": "particles.",
+"start": 7.674,
+"end": 8.324,
+"line": 2,
+"who": "N"
+},
+{
+"w": "The",
+"start": 8.619,
+"end": 8.729,
+"line": 3,
+"who": "N"
+},
+{
+"w": "chemical",
+"start": 8.729,
+"end": 9.199,
+"line": 3,
+"who": "N"
+},
+{
+"w": "bonds",
+"start": 9.199,
+"end": 9.719,
+"line": 3,
+"who": "N"
+},
+{
+"w": "holding",
+"start": 9.719,
+"end": 10.069,
+"line": 3,
+"who": "N"
+},
+{
+"w": "matter",
+"start": 10.069,
+"end": 10.389,
+"line": 3,
+"who": "N"
+},
+{
+"w": "together",
+"start": 10.389,
+"end": 10.869,
+"line": 3,
+"who": "N"
+},
+{
+"w": "would",
+"start": 11.029,
+"end": 11.129,
+"line": 3,
+"who": "N"
+},
+{
+"w": "be",
+"start": 11.129,
+"end": 11.229,
+"line": 3,
+"who": "N"
+},
+{
+"w": "disrupted.",
+"start": 11.229,
+"end": 11.919,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 12.208,
+"end": 12.398,
+"line": 4,
+"who": "N"
+},
+{
+"w": "body,",
+"start": 12.398,
+"end": 12.808,
+"line": 4,
+"who": "N"
+},
+{
+"w": "the",
+"start": 12.808,
+"end": 12.968,
+"line": 4,
+"who": "N"
+},
+{
+"w": "air,",
+"start": 12.968,
+"end": 13.198,
+"line": 4,
+"who": "N"
+},
+{
+"w": "the",
+"start": 13.198,
+"end": 13.318,
+"line": 4,
+"who": "N"
+},
+{
+"w": "ground...",
+"start": 13.318,
+"end": 13.848,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Everything",
+"start": 14.204,
+"end": 14.674,
+"line": 5,
+"who": "N"
+},
+{
+"w": "would",
+"start": 14.674,
+"end": 14.804,
+"line": 5,
+"who": "N"
+},
+{
+"w": "stop",
+"start": 14.804,
+"end": 15.194,
+"line": 5,
+"who": "N"
+},
+{
+"w": "behaving",
+"start": 15.194,
+"end": 15.824,
+"line": 5,
+"who": "N"
+},
+{
+"w": "like",
+"start": 15.894,
+"end": 16.044,
+"line": 5,
+"who": "N"
+},
+{
+"w": "the",
+"start": 16.044,
+"end": 16.114,
+"line": 5,
+"who": "N"
+},
+{
+"w": "matter",
+"start": 16.114,
+"end": 16.404,
+"line": 5,
+"who": "N"
+},
+{
+"w": "you",
+"start": 16.404,
+"end": 16.554,
+"line": 5,
+"who": "N"
+},
+{
+"w": "know.",
+"start": 16.554,
+"end": 16.824,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Electricity",
+"start": 17.173,
+"end": 18.043,
+"line": 6,
+"who": "N"
+},
+{
+"w": "would",
+"start": 18.143,
+"end": 18.273,
+"line": 6,
+"who": "N"
+},
+{
+"w": "no",
+"start": 18.273,
+"end": 18.403,
+"line": 6,
+"who": "N"
+},
+{
+"w": "longer",
+"start": 18.403,
+"end": 18.743,
+"line": 6,
+"who": "N"
+},
+{
+"w": "work",
+"start": 18.743,
+"end": 19.023,
+"line": 6,
+"who": "N"
+},
+{
+"w": "normally.",
+"start": 19.023,
+"end": 19.533,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Every",
+"start": 19.827,
+"end": 20.087,
+"line": 7,
+"who": "N"
+},
+{
+"w": "electronic",
+"start": 20.087,
+"end": 20.667,
+"line": 7,
+"who": "N"
+},
+{
+"w": "device",
+"start": 20.667,
+"end": 21.117,
+"line": 7,
+"who": "N"
+},
+{
+"w": "would",
+"start": 21.117,
+"end": 21.237,
+"line": 7,
+"who": "N"
+},
+{
+"w": "fail.",
+"start": 21.237,
+"end": 21.627,
+"line": 7,
+"who": "N"
+},
+{
+"w": "And",
+"start": 21.923,
+"end": 22.073,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 22.073,
+"end": 22.133,
+"line": 8,
+"who": "N"
+},
+{
+"w": "forces",
+"start": 22.133,
+"end": 22.643,
+"line": 8,
+"who": "N"
+},
+{
+"w": "holding",
+"start": 22.643,
+"end": 22.993,
+"line": 8,
+"who": "N"
+},
+{
+"w": "atoms",
+"start": 22.993,
+"end": 23.473,
+"line": 8,
+"who": "N"
+},
+{
+"w": "and",
+"start": 23.473,
+"end": 23.583,
+"line": 8,
+"who": "N"
+},
+{
+"w": "molecules",
+"start": 23.583,
+"end": 24.183,
+"line": 8,
+"who": "N"
+},
+{
+"w": "together",
+"start": 24.183,
+"end": 24.663,
+"line": 8,
+"who": "N"
+},
+{
+"w": "would",
+"start": 24.973,
+"end": 25.063,
+"line": 8,
+"who": "N"
+},
+{
+"w": "be",
+"start": 25.063,
+"end": 25.163,
+"line": 8,
+"who": "N"
+},
+{
+"w": "thrown",
+"start": 25.163,
+"end": 25.493,
+"line": 8,
+"who": "N"
+},
+{
+"w": "into",
+"start": 25.493,
+"end": 25.663,
+"line": 8,
+"who": "N"
+},
+{
+"w": "chaos.",
+"start": 25.663,
+"end": 26.313,
+"line": 8,
+"who": "N"
+},
+{
+"w": "Then,",
+"start": 26.761,
+"end": 27.191,
+"line": 9,
+"who": "N"
+},
+{
+"w": "five",
+"start": 27.191,
+"end": 27.561,
+"line": 9,
+"who": "N"
+},
+{
+"w": "seconds",
+"start": 27.561,
+"end": 27.951,
+"line": 9,
+"who": "N"
+},
+{
+"w": "later...",
+"start": 27.951,
+"end": 28.331,
+"line": 9,
+"who": "N"
+},
+{
+"w": "The",
+"start": 28.67,
+"end": 28.82,
+"line": 10,
+"who": "N"
+},
+{
+"w": "electrons",
+"start": 28.82,
+"end": 29.51,
+"line": 10,
+"who": "N"
+},
+{
+"w": "suddenly",
+"start": 29.51,
+"end": 29.93,
+"line": 10,
+"who": "N"
+},
+{
+"w": "return.",
+"start": 29.93,
+"end": 30.46,
+"line": 10,
+"who": "N"
+},
+{
+"w": "But",
+"start": 30.85,
+"end": 31.0,
+"line": 11,
+"who": "N"
+},
+{
+"w": "here's",
+"start": 31.0,
+"end": 31.29,
+"line": 11,
+"who": "N"
+},
+{
+"w": "the",
+"start": 31.29,
+"end": 31.37,
+"line": 11,
+"who": "N"
+},
+{
+"w": "terrifying",
+"start": 31.37,
+"end": 32.03,
+"line": 11,
+"who": "N"
+},
+{
+"w": "question:",
+"start": 32.03,
+"end": 32.57,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Would",
+"start": 32.907,
+"end": 33.037,
+"line": 12,
+"who": "N"
+},
+{
+"w": "the",
+"start": 33.037,
+"end": 33.117,
+"line": 12,
+"who": "N"
+},
+{
+"w": "universe",
+"start": 33.117,
+"end": 33.737,
+"line": 12,
+"who": "N"
+},
+{
+"w": "simply",
+"start": 33.737,
+"end": 34.077,
+"line": 12,
+"who": "N"
+},
+{
+"w": "go",
+"start": 34.077,
+"end": 34.237,
+"line": 12,
+"who": "N"
+},
+{
+"w": "back",
+"start": 34.237,
+"end": 34.507,
+"line": 12,
+"who": "N"
+},
+{
+"w": "to",
+"start": 34.507,
+"end": 34.617,
+"line": 12,
+"who": "N"
+},
+{
+"w": "normal?",
+"start": 34.617,
+"end": 35.047,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Probably",
+"start": 35.432,
+"end": 35.912,
+"line": 13,
+"who": "N"
+},
+{
+"w": "not.",
+"start": 35.912,
+"end": 36.382,
+"line": 13,
+"who": "N"
+},
+{
+"w": "Because",
+"start": 36.735,
+"end": 37.145,
+"line": 14,
+"who": "N"
+},
+{
+"w": "removing",
+"start": 37.145,
+"end": 37.695,
+"line": 14,
+"who": "N"
+},
+{
+"w": "every",
+"start": 37.695,
+"end": 37.995,
+"line": 14,
+"who": "N"
+},
+{
+"w": "electron,",
+"start": 37.995,
+"end": 38.765,
+"line": 14,
+"who": "N"
+},
+{
+"w": "even",
+"start": 39.095,
+"end": 39.395,
+"line": 14,
+"who": "N"
+},
+{
+"w": "for",
+"start": 39.395,
+"end": 39.575,
+"line": 14,
+"who": "N"
+},
+{
+"w": "a",
+"start": 39.575,
+"end": 39.605,
+"line": 14,
+"who": "N"
+},
+{
+"w": "few",
+"start": 39.605,
+"end": 39.805,
+"line": 14,
+"who": "N"
+},
+{
+"w": "seconds,",
+"start": 39.805,
+"end": 40.365,
+"line": 14,
+"who": "N"
+},
+{
+"w": "would",
+"start": 40.605,
+"end": 40.765,
+"line": 14,
+"who": "N"
+},
+{
+"w": "completely",
+"start": 40.765,
+"end": 41.425,
+"line": 14,
+"who": "N"
+},
+{
+"w": "destroy",
+"start": 41.425,
+"end": 41.915,
+"line": 14,
+"who": "N"
+},
+{
+"w": "the",
+"start": 41.915,
+"end": 41.995,
+"line": 14,
+"who": "N"
+},
+{
+"w": "chemistry",
+"start": 41.995,
+"end": 42.705,
+"line": 14,
+"who": "N"
+},
+{
+"w": "that",
+"start": 42.925,
+"end": 43.075,
+"line": 14,
+"who": "N"
+},
+{
+"w": "makes",
+"start": 43.075,
+"end": 43.345,
+"line": 14,
+"who": "N"
+},
+{
+"w": "our",
+"start": 43.345,
+"end": 43.435,
+"line": 14,
+"who": "N"
+},
+{
+"w": "world",
+"start": 43.435,
+"end": 43.765,
+"line": 14,
+"who": "N"
+},
+{
+"w": "possible.",
+"start": 43.765,
+"end": 44.335,
+"line": 14,
+"who": "N"
+}
+]
+}

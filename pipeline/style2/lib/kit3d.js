@@ -53,7 +53,12 @@ function init() {
     kitchen: { hemi: [0xfff2e6, 0x7a5a8a, 1.2], key: [0xfff0d8, 2.6], rim: [0xc8b0ff, 1.2] },
     winter: { hemi: [0xeaf4ff, 0x7f97b8, 1.35], key: [0xfff2e2, 2.1], rim: [0x9fd0ff, 1.3] },
     diner: { hemi: [0xfff0e6, 0x5a3a5a, 1.05], key: [0xfff0dc, 2.2], rim: [0xff7ab8, 1.6] },
-    space: { hemi: [0xd6e4ff, 0x20203a, 0.95], key: [0xfff4e4, 3.1], rim: [0x7fb0ff, 1.7] } };
+    space: { hemi: [0xd6e4ff, 0x20203a, 0.95], key: [0xfff4e4, 3.1], rim: [0x7fb0ff, 1.7] },
+    // documentary looks: low fill, strong key + cyan rim
+    docnight: { hemi: [0x6f8fc0, 0x0a0f1a, 0.35], key: [0xd8e8ff, 1.6], rim: [0x5fd0ff, 2.4] },
+    docwarm: { hemi: [0xffd9b0, 0x1a0f0a, 0.45], key: [0xffc27a, 2.4], rim: [0x6fc8ff, 1.8] },
+    docstudio: { hemi: [0x8090a8, 0x05070c, 0.28], key: [0xffc48a, 2.2], rim: [0x48c8ff, 2.6] },
+    docspace: { hemi: [0x3a4a6a, 0x000000, 0.12], key: [0xfff6ea, 3.6], rim: [0x4fa8ff, 0.6] } };
   const MD = MOODS[CFG.mood || 'room'];
   const hemi = new THREE.HemisphereLight(MD.hemi[0], MD.hemi[1], MD.hemi[2]); S.add(hemi);
   const key = new THREE.DirectionalLight(MD.key[0], MD.key[1]); key.position.set(-5, 10, 6); key.castShadow = true;
@@ -171,6 +176,7 @@ function init() {
     anchEls.forEach(el => { const a = K3.anchors[el.dataset.anchor]; if (!a) return; const v = a.clone().project(C);
       el.style.left = ((v.x + 1) / 2 * W).toFixed(1) + 'px'; el.style.top = ((1 - v.y) / 2 * H).toFixed(1) + 'px'; });
     gctx.clearRect(0, 0, glow.width, glow.height); gctx.drawImage(cv, 0, 0, glow.width, glow.height);
+    const g2 = document.getElementById('w3glow2'); if (g2) { const c2x = g2.getContext('2d'); c2x.clearRect(0, 0, g2.width, g2.height); c2x.drawImage(cv, 0, 0, g2.width, g2.height); }
   }
   window.addEventListener('hf-seek', e => draw(e.detail.time));
   draw(window.__hfThreeTime || 0);

@@ -794,3 +794,42 @@ def tremor(dur, bpm=100, seed=404, chords=None):
         m = int(bar * SR); tt = np.arange(m) / SR
         add(int(t0 * SR), (np.sin(2 * np.pi * 41 * tt) * np.sin(np.pi * tt / bar) ** 2 * 0.12).astype(np.float32))
     return out[:n].astype(np.float32)
+
+
+def docambient(dur, bpm=70, seed=900, chords=None):
+    """Documentary bed (original): a wide evolving pad (detuned saw voices, slow low-pass sweep), a sub drone,
+    sparse felt-piano notes and a soft heartbeat-like pulse on the downbeats. Calm, cinematic, under the voice."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR); L = n + SR * 4; out = np.zeros(L, np.float32); beat = 60 / bpm; bar = 4 * beat
+    mtof = lambda m: 440 * 2 ** ((m - 69) / 12)
+    prog = chords or [(50, [0, 7, 12, 15, 19]), (46, [0, 7, 12, 16, 19]), (53, [0, 7, 12, 16, 21]), (48, [0, 7, 10, 15, 19])]
+    t = np.arange(L) / SR
+    def add(i, x):
+        if i < 0 or i >= L: return
+        x = x[: L - i]; out[i:i + len(x)] += x
+    def lp1(x, fc):
+        from scipy.signal import lfilter
+        a = np.exp(-2 * np.pi * fc / SR); return lfilter([1 - a], [1, -a], x).astype(np.float32)
+    # pad: one chord per two bars, crossfaded
+    seg = 2 * bar; m = int(seg * SR); fade = int(1.2 * SR)
+    for c in range(int(dur / seg) + 2):
+        r, iv = prog[c % len(prog)]; tt = np.arange(m + fade) / SR; x = np.zeros(m + fade)
+        for k, j in enumerate(iv):
+            f = mtof(r + j)
+            for d in (-0.07, 0.07):
+                ph = rng.uniform(0, 1); x += (2 * ((tt * f * (1 + d / 100) + ph) % 1) - 1) * (0.022 if k < 3 else 0.014)
+        x = lp1(x.astype(np.float32), 900.0)
+        env = np.minimum(1, tt / 1.2) * np.minimum(1, (m + fade - np.arange(m + fade)) / fade)
+        add(int(c * seg * SR), (x * env).astype(np.float32))
+    out += (np.sin(2 * np.pi * mtof(26) * t) * 0.05 * (0.75 + 0.25 * np.sin(2 * np.pi * 0.05 * t))).astype(np.float32)
+    def piano(f, v):
+        mm = int(3.0 * SR); tt = np.arange(mm) / SR
+        x = np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * 2 * f * tt) * np.exp(-tt * 3) + 0.12 * np.sin(2 * np.pi * 3.01 * f * tt) * np.exp(-tt * 6)
+        return (lp1((x * np.exp(-tt * 1.2) * np.minimum(1, tt / 0.006) * v).astype(np.float32), 2400.0)).astype(np.float32)
+    for b in range(int(dur / bar) + 2):
+        r, iv = prog[(b // 2) % len(prog)]
+        for q, j in ((0, 3), (1.5, 4), (2.5, 2)):
+            if rng.uniform() < 0.75: add(int((b * bar + q * beat) * SR), piano(mtof(r + 12 + iv[j]), 0.05))
+        mm = int(0.35 * SR); tt = np.arange(mm) / SR
+        add(int(b * bar * SR), (np.sin(2 * np.pi * (52 + 30 * np.exp(-tt * 20)) * tt) * np.exp(-tt * 9) * 0.10).astype(np.float32))
+    return out[:n].astype(np.float32)

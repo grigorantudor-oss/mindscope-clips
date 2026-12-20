@@ -1,0 +1,77 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "What if you shrunk one centimeter every single second?",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "At first, you wouldn't even notice.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "After ten seconds, you're ten centimeters shorter, and your phone already looks a little bigger.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "After one minute, you're just a hundred and twenty centimeters, the height of a child.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Climbing onto a chair is now a real climb.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "After two and a half minutes, you're thirty centimeters tall, and your cat is as big as you.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "A few seconds later, a glass of water is taller than you are.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "The floor becomes a landscape. A shoe becomes a building.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "But here's the crazy part.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Your body wouldn't just look smaller.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Your muscles, bones, organs, and even the way you interact with the world would have to change too.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "And after three minutes, you'd be gone.",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "How long would you survive in a world that keeps getting bigger?",
+   "pause": 0.2
+  }
+ ]
+}

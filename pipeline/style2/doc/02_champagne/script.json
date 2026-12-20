@@ -1,0 +1,72 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "A champagne cork can fly at speeds of up to fifty miles per hour.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "Now imagine it hitting your eye.",
+   "pause": 0.5
+  },
+  {
+   "who": "N",
+   "text": "The bottle pops.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "The cork shoots through the air, spinning at incredible speed.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "And in a fraction of a second, it strikes your eyeball.",
+   "pause": 0.5
+  },
+  {
+   "who": "N",
+   "text": "Your eye is surprisingly delicate.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "The sudden impact can cause bleeding inside the eye, damage the retina, or even rupture the eyeball.",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "And here's what makes it terrifying.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "You might not realize how serious the injury is immediately.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Your vision could become blurry, distorted, or disappear completely.",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "So next time you open champagne, never point the bottle at someone's face.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Because one celebration could permanently change someone's vision.",
+   "pause": 0.2
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "You're standing on a cruise ship.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "One wrong step...",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "And suddenly, you're falling.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "For a few seconds, all you can see is the massive ship above you.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "Then...",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "Splash!",
+   "pause": 0.5
+  },
+  {
+   "who": "N",
+   "text": "You're underwater.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "You try to swim back up, but your clothes are getting heavy, and panic starts taking over.",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "You finally reach the surface.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "But the ship is already moving away.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "You scream for help, but the ocean is enormous, and you're just a tiny person in the middle of it.",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "The hardest part isn't falling into the water.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "It's realizing that the ship might not even know you're gone.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "And now, every second matters.",
+   "pause": 0.2
+  }
+ ]
+}

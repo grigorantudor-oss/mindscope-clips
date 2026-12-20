@@ -1,0 +1,924 @@
+{
+"duration": 43.155,
+"lines": [
+{
+"i": 1,
+"who": "N",
+"text": "You are alive to witness one of humanity's strangest endings.",
+"start": 0.0,
+"end": 3.414
+},
+{
+"i": 2,
+"who": "N",
+"text": "A giant laboratory, about the size of a football field, is floating above Earth.",
+"start": 3.814,
+"end": 8.339
+},
+{
+"i": 3,
+"who": "N",
+"text": "It's the International Space Station.",
+"start": 8.639,
+"end": 10.475
+},
+{
+"i": 4,
+"who": "N",
+"text": "For decades, astronauts have lived and worked inside it, orbiting our planet thousands of times.",
+"start": 10.825,
+"end": 16.342
+},
+{
+"i": 5,
+"who": "N",
+"text": "But one day, its mission will end.",
+"start": 16.742,
+"end": 18.581
+},
+{
+"i": 6,
+"who": "N",
+"text": "Its orbit will be lowered, and the station will begin its final journey back toward Earth.",
+"start": 18.981,
+"end": 23.674
+},
+{
+"i": 7,
+"who": "N",
+"text": "As it enters the atmosphere, the incredible heat will destroy most of its structure.",
+"start": 24.024,
+"end": 28.597
+},
+{
+"i": 8,
+"who": "N",
+"text": "Parts of it will break apart and burn like artificial shooting stars.",
+"start": 28.897,
+"end": 32.663
+},
+{
+"i": 9,
+"who": "N",
+"text": "The remaining debris will be directed toward a remote ocean region.",
+"start": 33.013,
+"end": 36.827
+},
+{
+"i": 10,
+"who": "N",
+"text": "A place that once represented humanity reaching for the stars...",
+"start": 37.227,
+"end": 40.671
+},
+{
+"i": 11,
+"who": "N",
+"text": "Will eventually disappear into the sea.",
+"start": 41.021,
+"end": 42.955
+}
+],
+"words": [
+{
+"w": "You",
+"start": 0.0,
+"end": 0.1,
+"line": 1,
+"who": "N"
+},
+{
+"w": "are",
+"start": 0.1,
+"end": 0.22,
+"line": 1,
+"who": "N"
+},
+{
+"w": "alive",
+"start": 0.22,
+"end": 0.65,
+"line": 1,
+"who": "N"
+},
+{
+"w": "to",
+"start": 0.65,
+"end": 0.76,
+"line": 1,
+"who": "N"
+},
+{
+"w": "witness",
+"start": 0.76,
+"end": 1.26,
+"line": 1,
+"who": "N"
+},
+{
+"w": "one",
+"start": 1.36,
+"end": 1.46,
+"line": 1,
+"who": "N"
+},
+{
+"w": "of",
+"start": 1.46,
+"end": 1.54,
+"line": 1,
+"who": "N"
+},
+{
+"w": "humanity's",
+"start": 1.54,
+"end": 2.17,
+"line": 1,
+"who": "N"
+},
+{
+"w": "strangest",
+"start": 2.17,
+"end": 2.84,
+"line": 1,
+"who": "N"
+},
+{
+"w": "endings.",
+"start": 2.84,
+"end": 3.37,
+"line": 1,
+"who": "N"
+},
+{
+"w": "A",
+"start": 3.824,
+"end": 3.884,
+"line": 2,
+"who": "N"
+},
+{
+"w": "giant",
+"start": 3.884,
+"end": 4.334,
+"line": 2,
+"who": "N"
+},
+{
+"w": "laboratory,",
+"start": 4.334,
+"end": 5.094,
+"line": 2,
+"who": "N"
+},
+{
+"w": "about",
+"start": 5.224,
+"end": 5.414,
+"line": 2,
+"who": "N"
+},
+{
+"w": "the",
+"start": 5.414,
+"end": 5.484,
+"line": 2,
+"who": "N"
+},
+{
+"w": "size",
+"start": 5.484,
+"end": 5.904,
+"line": 2,
+"who": "N"
+},
+{
+"w": "of",
+"start": 5.904,
+"end": 5.964,
+"line": 2,
+"who": "N"
+},
+{
+"w": "a",
+"start": 5.964,
+"end": 5.994,
+"line": 2,
+"who": "N"
+},
+{
+"w": "football",
+"start": 5.994,
+"end": 6.374,
+"line": 2,
+"who": "N"
+},
+{
+"w": "field,",
+"start": 6.374,
+"end": 6.844,
+"line": 2,
+"who": "N"
+},
+{
+"w": "is",
+"start": 7.134,
+"end": 7.304,
+"line": 2,
+"who": "N"
+},
+{
+"w": "floating",
+"start": 7.304,
+"end": 7.754,
+"line": 2,
+"who": "N"
+},
+{
+"w": "above",
+"start": 7.754,
+"end": 7.994,
+"line": 2,
+"who": "N"
+},
+{
+"w": "Earth.",
+"start": 7.994,
+"end": 8.314,
+"line": 2,
+"who": "N"
+},
+{
+"w": "It's",
+"start": 8.589,
+"end": 8.809,
+"line": 3,
+"who": "N"
+},
+{
+"w": "the",
+"start": 8.809,
+"end": 8.959,
+"line": 3,
+"who": "N"
+},
+{
+"w": "International",
+"start": 8.959,
+"end": 9.569,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Space",
+"start": 9.569,
+"end": 9.919,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Station.",
+"start": 9.919,
+"end": 10.449,
+"line": 3,
+"who": "N"
+},
+{
+"w": "For",
+"start": 10.835,
+"end": 10.955,
+"line": 4,
+"who": "N"
+},
+{
+"w": "decades,",
+"start": 10.955,
+"end": 11.635,
+"line": 4,
+"who": "N"
+},
+{
+"w": "astronauts",
+"start": 11.805,
+"end": 12.375,
+"line": 4,
+"who": "N"
+},
+{
+"w": "have",
+"start": 12.375,
+"end": 12.525,
+"line": 4,
+"who": "N"
+},
+{
+"w": "lived",
+"start": 12.525,
+"end": 12.855,
+"line": 4,
+"who": "N"
+},
+{
+"w": "and",
+"start": 12.855,
+"end": 12.985,
+"line": 4,
+"who": "N"
+},
+{
+"w": "worked",
+"start": 12.985,
+"end": 13.255,
+"line": 4,
+"who": "N"
+},
+{
+"w": "inside",
+"start": 13.255,
+"end": 13.665,
+"line": 4,
+"who": "N"
+},
+{
+"w": "it,",
+"start": 13.665,
+"end": 13.865,
+"line": 4,
+"who": "N"
+},
+{
+"w": "orbiting",
+"start": 14.195,
+"end": 14.645,
+"line": 4,
+"who": "N"
+},
+{
+"w": "our",
+"start": 14.645,
+"end": 14.755,
+"line": 4,
+"who": "N"
+},
+{
+"w": "planet",
+"start": 14.755,
+"end": 15.155,
+"line": 4,
+"who": "N"
+},
+{
+"w": "thousands",
+"start": 15.155,
+"end": 15.675,
+"line": 4,
+"who": "N"
+},
+{
+"w": "of",
+"start": 15.675,
+"end": 15.745,
+"line": 4,
+"who": "N"
+},
+{
+"w": "times.",
+"start": 15.745,
+"end": 16.295,
+"line": 4,
+"who": "N"
+},
+{
+"w": "But",
+"start": 16.692,
+"end": 16.832,
+"line": 5,
+"who": "N"
+},
+{
+"w": "one",
+"start": 16.832,
+"end": 17.072,
+"line": 5,
+"who": "N"
+},
+{
+"w": "day,",
+"start": 17.072,
+"end": 17.412,
+"line": 5,
+"who": "N"
+},
+{
+"w": "its",
+"start": 17.512,
+"end": 17.692,
+"line": 5,
+"who": "N"
+},
+{
+"w": "mission",
+"start": 17.692,
+"end": 18.022,
+"line": 5,
+"who": "N"
+},
+{
+"w": "will",
+"start": 18.022,
+"end": 18.172,
+"line": 5,
+"who": "N"
+},
+{
+"w": "end.",
+"start": 18.172,
+"end": 18.532,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Its",
+"start": 18.931,
+"end": 19.161,
+"line": 6,
+"who": "N"
+},
+{
+"w": "orbit",
+"start": 19.161,
+"end": 19.501,
+"line": 6,
+"who": "N"
+},
+{
+"w": "will",
+"start": 19.501,
+"end": 19.611,
+"line": 6,
+"who": "N"
+},
+{
+"w": "be",
+"start": 19.611,
+"end": 19.731,
+"line": 6,
+"who": "N"
+},
+{
+"w": "lowered,",
+"start": 19.731,
+"end": 20.191,
+"line": 6,
+"who": "N"
+},
+{
+"w": "and",
+"start": 20.511,
+"end": 20.631,
+"line": 6,
+"who": "N"
+},
+{
+"w": "the",
+"start": 20.631,
+"end": 20.691,
+"line": 6,
+"who": "N"
+},
+{
+"w": "station",
+"start": 20.691,
+"end": 21.191,
+"line": 6,
+"who": "N"
+},
+{
+"w": "will",
+"start": 21.191,
+"end": 21.311,
+"line": 6,
+"who": "N"
+},
+{
+"w": "begin",
+"start": 21.311,
+"end": 21.681,
+"line": 6,
+"who": "N"
+},
+{
+"w": "its",
+"start": 21.681,
+"end": 21.901,
+"line": 6,
+"who": "N"
+},
+{
+"w": "final",
+"start": 21.901,
+"end": 22.301,
+"line": 6,
+"who": "N"
+},
+{
+"w": "journey",
+"start": 22.301,
+"end": 22.671,
+"line": 6,
+"who": "N"
+},
+{
+"w": "back",
+"start": 22.671,
+"end": 22.941,
+"line": 6,
+"who": "N"
+},
+{
+"w": "toward",
+"start": 22.941,
+"end": 23.261,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Earth.",
+"start": 23.261,
+"end": 23.651,
+"line": 6,
+"who": "N"
+},
+{
+"w": "As",
+"start": 23.974,
+"end": 24.174,
+"line": 7,
+"who": "N"
+},
+{
+"w": "it",
+"start": 24.174,
+"end": 24.254,
+"line": 7,
+"who": "N"
+},
+{
+"w": "enters",
+"start": 24.254,
+"end": 24.664,
+"line": 7,
+"who": "N"
+},
+{
+"w": "the",
+"start": 24.664,
+"end": 24.784,
+"line": 7,
+"who": "N"
+},
+{
+"w": "atmosphere,",
+"start": 24.784,
+"end": 25.504,
+"line": 7,
+"who": "N"
+},
+{
+"w": "the",
+"start": 25.814,
+"end": 25.924,
+"line": 7,
+"who": "N"
+},
+{
+"w": "incredible",
+"start": 25.924,
+"end": 26.504,
+"line": 7,
+"who": "N"
+},
+{
+"w": "heat",
+"start": 26.504,
+"end": 26.834,
+"line": 7,
+"who": "N"
+},
+{
+"w": "will",
+"start": 26.834,
+"end": 26.954,
+"line": 7,
+"who": "N"
+},
+{
+"w": "destroy",
+"start": 26.954,
+"end": 27.494,
+"line": 7,
+"who": "N"
+},
+{
+"w": "most",
+"start": 27.494,
+"end": 27.864,
+"line": 7,
+"who": "N"
+},
+{
+"w": "of",
+"start": 27.864,
+"end": 27.924,
+"line": 7,
+"who": "N"
+},
+{
+"w": "its",
+"start": 27.924,
+"end": 28.044,
+"line": 7,
+"who": "N"
+},
+{
+"w": "structure.",
+"start": 28.044,
+"end": 28.574,
+"line": 7,
+"who": "N"
+},
+{
+"w": "Parts",
+"start": 28.847,
+"end": 29.177,
+"line": 8,
+"who": "N"
+},
+{
+"w": "of",
+"start": 29.177,
+"end": 29.257,
+"line": 8,
+"who": "N"
+},
+{
+"w": "it",
+"start": 29.257,
+"end": 29.337,
+"line": 8,
+"who": "N"
+},
+{
+"w": "will",
+"start": 29.337,
+"end": 29.467,
+"line": 8,
+"who": "N"
+},
+{
+"w": "break",
+"start": 29.467,
+"end": 29.707,
+"line": 8,
+"who": "N"
+},
+{
+"w": "apart",
+"start": 29.707,
+"end": 30.167,
+"line": 8,
+"who": "N"
+},
+{
+"w": "and",
+"start": 30.317,
+"end": 30.487,
+"line": 8,
+"who": "N"
+},
+{
+"w": "burn",
+"start": 30.487,
+"end": 30.877,
+"line": 8,
+"who": "N"
+},
+{
+"w": "like",
+"start": 30.877,
+"end": 31.077,
+"line": 8,
+"who": "N"
+},
+{
+"w": "artificial",
+"start": 31.077,
+"end": 31.677,
+"line": 8,
+"who": "N"
+},
+{
+"w": "shooting",
+"start": 31.677,
+"end": 32.057,
+"line": 8,
+"who": "N"
+},
+{
+"w": "stars.",
+"start": 32.057,
+"end": 32.617,
+"line": 8,
+"who": "N"
+},
+{
+"w": "The",
+"start": 32.963,
+"end": 33.083,
+"line": 9,
+"who": "N"
+},
+{
+"w": "remaining",
+"start": 33.083,
+"end": 33.543,
+"line": 9,
+"who": "N"
+},
+{
+"w": "debris",
+"start": 33.543,
+"end": 34.073,
+"line": 9,
+"who": "N"
+},
+{
+"w": "will",
+"start": 34.273,
+"end": 34.363,
+"line": 9,
+"who": "N"
+},
+{
+"w": "be",
+"start": 34.363,
+"end": 34.473,
+"line": 9,
+"who": "N"
+},
+{
+"w": "directed",
+"start": 34.473,
+"end": 35.013,
+"line": 9,
+"who": "N"
+},
+{
+"w": "toward",
+"start": 35.013,
+"end": 35.473,
+"line": 9,
+"who": "N"
+},
+{
+"w": "a",
+"start": 35.473,
+"end": 35.503,
+"line": 9,
+"who": "N"
+},
+{
+"w": "remote",
+"start": 35.503,
+"end": 35.983,
+"line": 9,
+"who": "N"
+},
+{
+"w": "ocean",
+"start": 35.983,
+"end": 36.333,
+"line": 9,
+"who": "N"
+},
+{
+"w": "region.",
+"start": 36.333,
+"end": 36.793,
+"line": 9,
+"who": "N"
+},
+{
+"w": "A",
+"start": 37.257,
+"end": 37.287,
+"line": 10,
+"who": "N"
+},
+{
+"w": "place",
+"start": 37.287,
+"end": 37.687,
+"line": 10,
+"who": "N"
+},
+{
+"w": "that",
+"start": 37.687,
+"end": 37.847,
+"line": 10,
+"who": "N"
+},
+{
+"w": "once",
+"start": 37.847,
+"end": 38.187,
+"line": 10,
+"who": "N"
+},
+{
+"w": "represented",
+"start": 38.187,
+"end": 38.747,
+"line": 10,
+"who": "N"
+},
+{
+"w": "humanity",
+"start": 38.747,
+"end": 39.427,
+"line": 10,
+"who": "N"
+},
+{
+"w": "reaching",
+"start": 39.477,
+"end": 39.847,
+"line": 10,
+"who": "N"
+},
+{
+"w": "for",
+"start": 39.847,
+"end": 39.967,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 39.967,
+"end": 40.047,
+"line": 10,
+"who": "N"
+},
+{
+"w": "stars...",
+"start": 40.047,
+"end": 40.627,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Will",
+"start": 41.021,
+"end": 41.171,
+"line": 11,
+"who": "N"
+},
+{
+"w": "eventually",
+"start": 41.171,
+"end": 41.691,
+"line": 11,
+"who": "N"
+},
+{
+"w": "disappear",
+"start": 41.691,
+"end": 42.281,
+"line": 11,
+"who": "N"
+},
+{
+"w": "into",
+"start": 42.281,
+"end": 42.441,
+"line": 11,
+"who": "N"
+},
+{
+"w": "the",
+"start": 42.441,
+"end": 42.521,
+"line": 11,
+"who": "N"
+},
+{
+"w": "sea.",
+"start": 42.521,
+"end": 42.911,
+"line": 11,
+"who": "N"
+}
+]
+}

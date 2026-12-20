@@ -1,0 +1,903 @@
+{
+"duration": 44.537,
+"lines": [
+{
+"i": 1,
+"who": "N",
+"text": "Why do you feel incredibly sleepy after Christmas dinner?",
+"start": 0.0,
+"end": 2.979
+},
+{
+"i": 2,
+"who": "N",
+"text": "And no, it's not just the turkey.",
+"start": 3.379,
+"end": 5.199
+},
+{
+"i": 3,
+"who": "N",
+"text": "When you eat a huge meal, your digestive system gets to work.",
+"start": 5.649,
+"end": 9.099
+},
+{
+"i": 4,
+"who": "N",
+"text": "Your stomach expands, releasing signals that tell your brain you're full.",
+"start": 9.349,
+"end": 13.115
+},
+{
+"i": 5,
+"who": "N",
+"text": "Your body also changes how it regulates blood sugar and digestive activity.",
+"start": 13.415,
+"end": 18.377
+},
+{
+"i": 6,
+"who": "N",
+"text": "Meanwhile, foods rich in carbohydrates can increase the availability of tryptophan in your brain.",
+"start": 18.677,
+"end": 24.606
+},
+{
+"i": 7,
+"who": "N",
+"text": "Tryptophan helps your body produce serotonin and melatonin, chemicals involved in sleep regulation.",
+"start": 24.906,
+"end": 31.233
+},
+{
+"i": 8,
+"who": "N",
+"text": "Add alcohol, a warm room, and hours of sitting down...",
+"start": 31.633,
+"end": 34.656
+},
+{
+"i": 9,
+"who": "N",
+"text": "And suddenly, you're fighting to keep your eyes open.",
+"start": 35.006,
+"end": 37.683
+},
+{
+"i": 10,
+"who": "N",
+"text": "So the real reason you're falling asleep on the couch?",
+"start": 38.133,
+"end": 40.752
+},
+{
+"i": 11,
+"who": "N",
+"text": "It's the entire Christmas feast, not one slice of turkey.",
+"start": 41.102,
+"end": 44.337
+}
+],
+"words": [
+{
+"w": "Why",
+"start": 0.0,
+"end": 0.17,
+"line": 1,
+"who": "N"
+},
+{
+"w": "do",
+"start": 0.17,
+"end": 0.23,
+"line": 1,
+"who": "N"
+},
+{
+"w": "you",
+"start": 0.23,
+"end": 0.36,
+"line": 1,
+"who": "N"
+},
+{
+"w": "feel",
+"start": 0.36,
+"end": 0.62,
+"line": 1,
+"who": "N"
+},
+{
+"w": "incredibly",
+"start": 0.62,
+"end": 1.18,
+"line": 1,
+"who": "N"
+},
+{
+"w": "sleepy",
+"start": 1.18,
+"end": 1.73,
+"line": 1,
+"who": "N"
+},
+{
+"w": "after",
+"start": 1.87,
+"end": 2.12,
+"line": 1,
+"who": "N"
+},
+{
+"w": "Christmas",
+"start": 2.12,
+"end": 2.59,
+"line": 1,
+"who": "N"
+},
+{
+"w": "dinner?",
+"start": 2.59,
+"end": 2.95,
+"line": 1,
+"who": "N"
+},
+{
+"w": "And",
+"start": 3.329,
+"end": 3.519,
+"line": 2,
+"who": "N"
+},
+{
+"w": "no,",
+"start": 3.519,
+"end": 3.919,
+"line": 2,
+"who": "N"
+},
+{
+"w": "it's",
+"start": 4.009,
+"end": 4.189,
+"line": 2,
+"who": "N"
+},
+{
+"w": "not",
+"start": 4.189,
+"end": 4.389,
+"line": 2,
+"who": "N"
+},
+{
+"w": "just",
+"start": 4.389,
+"end": 4.559,
+"line": 2,
+"who": "N"
+},
+{
+"w": "the",
+"start": 4.559,
+"end": 4.639,
+"line": 2,
+"who": "N"
+},
+{
+"w": "turkey.",
+"start": 4.639,
+"end": 5.169,
+"line": 2,
+"who": "N"
+},
+{
+"w": "When",
+"start": 5.599,
+"end": 5.749,
+"line": 3,
+"who": "N"
+},
+{
+"w": "you",
+"start": 5.749,
+"end": 5.869,
+"line": 3,
+"who": "N"
+},
+{
+"w": "eat",
+"start": 5.869,
+"end": 6.069,
+"line": 3,
+"who": "N"
+},
+{
+"w": "a",
+"start": 6.069,
+"end": 6.119,
+"line": 3,
+"who": "N"
+},
+{
+"w": "huge",
+"start": 6.119,
+"end": 6.519,
+"line": 3,
+"who": "N"
+},
+{
+"w": "meal,",
+"start": 6.519,
+"end": 6.849,
+"line": 3,
+"who": "N"
+},
+{
+"w": "your",
+"start": 7.139,
+"end": 7.239,
+"line": 3,
+"who": "N"
+},
+{
+"w": "digestive",
+"start": 7.239,
+"end": 7.829,
+"line": 3,
+"who": "N"
+},
+{
+"w": "system",
+"start": 7.829,
+"end": 8.299,
+"line": 3,
+"who": "N"
+},
+{
+"w": "gets",
+"start": 8.299,
+"end": 8.569,
+"line": 3,
+"who": "N"
+},
+{
+"w": "to",
+"start": 8.569,
+"end": 8.669,
+"line": 3,
+"who": "N"
+},
+{
+"w": "work.",
+"start": 8.669,
+"end": 9.079,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 9.299,
+"end": 9.479,
+"line": 4,
+"who": "N"
+},
+{
+"w": "stomach",
+"start": 9.479,
+"end": 9.929,
+"line": 4,
+"who": "N"
+},
+{
+"w": "expands,",
+"start": 9.929,
+"end": 10.609,
+"line": 4,
+"who": "N"
+},
+{
+"w": "releasing",
+"start": 10.879,
+"end": 11.319,
+"line": 4,
+"who": "N"
+},
+{
+"w": "signals",
+"start": 11.319,
+"end": 11.809,
+"line": 4,
+"who": "N"
+},
+{
+"w": "that",
+"start": 11.809,
+"end": 11.959,
+"line": 4,
+"who": "N"
+},
+{
+"w": "tell",
+"start": 11.959,
+"end": 12.139,
+"line": 4,
+"who": "N"
+},
+{
+"w": "your",
+"start": 12.139,
+"end": 12.289,
+"line": 4,
+"who": "N"
+},
+{
+"w": "brain",
+"start": 12.289,
+"end": 12.569,
+"line": 4,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 12.569,
+"end": 12.679,
+"line": 4,
+"who": "N"
+},
+{
+"w": "full.",
+"start": 12.679,
+"end": 13.079,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 13.365,
+"end": 13.555,
+"line": 5,
+"who": "N"
+},
+{
+"w": "body",
+"start": 13.555,
+"end": 13.935,
+"line": 5,
+"who": "N"
+},
+{
+"w": "also",
+"start": 13.935,
+"end": 14.325,
+"line": 5,
+"who": "N"
+},
+{
+"w": "changes",
+"start": 14.325,
+"end": 15.005,
+"line": 5,
+"who": "N"
+},
+{
+"w": "how",
+"start": 15.115,
+"end": 15.325,
+"line": 5,
+"who": "N"
+},
+{
+"w": "it",
+"start": 15.325,
+"end": 15.385,
+"line": 5,
+"who": "N"
+},
+{
+"w": "regulates",
+"start": 15.385,
+"end": 15.995,
+"line": 5,
+"who": "N"
+},
+{
+"w": "blood",
+"start": 15.995,
+"end": 16.275,
+"line": 5,
+"who": "N"
+},
+{
+"w": "sugar",
+"start": 16.275,
+"end": 16.745,
+"line": 5,
+"who": "N"
+},
+{
+"w": "and",
+"start": 17.005,
+"end": 17.165,
+"line": 5,
+"who": "N"
+},
+{
+"w": "digestive",
+"start": 17.165,
+"end": 17.715,
+"line": 5,
+"who": "N"
+},
+{
+"w": "activity.",
+"start": 17.715,
+"end": 18.345,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Meanwhile,",
+"start": 18.677,
+"end": 19.327,
+"line": 6,
+"who": "N"
+},
+{
+"w": "foods",
+"start": 19.507,
+"end": 19.937,
+"line": 6,
+"who": "N"
+},
+{
+"w": "rich",
+"start": 19.937,
+"end": 20.227,
+"line": 6,
+"who": "N"
+},
+{
+"w": "in",
+"start": 20.227,
+"end": 20.367,
+"line": 6,
+"who": "N"
+},
+{
+"w": "carbohydrates",
+"start": 20.367,
+"end": 21.307,
+"line": 6,
+"who": "N"
+},
+{
+"w": "can",
+"start": 21.567,
+"end": 21.707,
+"line": 6,
+"who": "N"
+},
+{
+"w": "increase",
+"start": 21.707,
+"end": 22.197,
+"line": 6,
+"who": "N"
+},
+{
+"w": "the",
+"start": 22.197,
+"end": 22.357,
+"line": 6,
+"who": "N"
+},
+{
+"w": "availability",
+"start": 22.357,
+"end": 23.097,
+"line": 6,
+"who": "N"
+},
+{
+"w": "of",
+"start": 23.097,
+"end": 23.207,
+"line": 6,
+"who": "N"
+},
+{
+"w": "tryptophan",
+"start": 23.207,
+"end": 23.907,
+"line": 6,
+"who": "N"
+},
+{
+"w": "in",
+"start": 23.907,
+"end": 23.987,
+"line": 6,
+"who": "N"
+},
+{
+"w": "your",
+"start": 23.987,
+"end": 24.107,
+"line": 6,
+"who": "N"
+},
+{
+"w": "brain.",
+"start": 24.107,
+"end": 24.577,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Tryptophan",
+"start": 24.856,
+"end": 25.576,
+"line": 7,
+"who": "N"
+},
+{
+"w": "helps",
+"start": 25.576,
+"end": 25.946,
+"line": 7,
+"who": "N"
+},
+{
+"w": "your",
+"start": 25.946,
+"end": 26.036,
+"line": 7,
+"who": "N"
+},
+{
+"w": "body",
+"start": 26.036,
+"end": 26.396,
+"line": 7,
+"who": "N"
+},
+{
+"w": "produce",
+"start": 26.396,
+"end": 26.746,
+"line": 7,
+"who": "N"
+},
+{
+"w": "serotonin",
+"start": 26.746,
+"end": 27.486,
+"line": 7,
+"who": "N"
+},
+{
+"w": "and",
+"start": 27.486,
+"end": 27.676,
+"line": 7,
+"who": "N"
+},
+{
+"w": "melatonin,",
+"start": 27.676,
+"end": 28.396,
+"line": 7,
+"who": "N"
+},
+{
+"w": "chemicals",
+"start": 28.826,
+"end": 29.376,
+"line": 7,
+"who": "N"
+},
+{
+"w": "involved",
+"start": 29.376,
+"end": 29.976,
+"line": 7,
+"who": "N"
+},
+{
+"w": "in",
+"start": 29.976,
+"end": 30.106,
+"line": 7,
+"who": "N"
+},
+{
+"w": "sleep",
+"start": 30.106,
+"end": 30.476,
+"line": 7,
+"who": "N"
+},
+{
+"w": "regulation.",
+"start": 30.476,
+"end": 31.196,
+"line": 7,
+"who": "N"
+},
+{
+"w": "Add",
+"start": 31.583,
+"end": 31.793,
+"line": 8,
+"who": "N"
+},
+{
+"w": "alcohol,",
+"start": 31.793,
+"end": 32.433,
+"line": 8,
+"who": "N"
+},
+{
+"w": "a",
+"start": 32.643,
+"end": 32.703,
+"line": 8,
+"who": "N"
+},
+{
+"w": "warm",
+"start": 32.703,
+"end": 33.063,
+"line": 8,
+"who": "N"
+},
+{
+"w": "room,",
+"start": 33.063,
+"end": 33.353,
+"line": 8,
+"who": "N"
+},
+{
+"w": "and",
+"start": 33.353,
+"end": 33.573,
+"line": 8,
+"who": "N"
+},
+{
+"w": "hours",
+"start": 33.573,
+"end": 33.913,
+"line": 8,
+"who": "N"
+},
+{
+"w": "of",
+"start": 33.913,
+"end": 33.973,
+"line": 8,
+"who": "N"
+},
+{
+"w": "sitting",
+"start": 33.973,
+"end": 34.243,
+"line": 8,
+"who": "N"
+},
+{
+"w": "down...",
+"start": 34.243,
+"end": 34.633,
+"line": 8,
+"who": "N"
+},
+{
+"w": "And",
+"start": 34.956,
+"end": 35.126,
+"line": 9,
+"who": "N"
+},
+{
+"w": "suddenly,",
+"start": 35.126,
+"end": 35.656,
+"line": 9,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 35.876,
+"end": 35.976,
+"line": 9,
+"who": "N"
+},
+{
+"w": "fighting",
+"start": 35.976,
+"end": 36.496,
+"line": 9,
+"who": "N"
+},
+{
+"w": "to",
+"start": 36.496,
+"end": 36.586,
+"line": 9,
+"who": "N"
+},
+{
+"w": "keep",
+"start": 36.586,
+"end": 36.806,
+"line": 9,
+"who": "N"
+},
+{
+"w": "your",
+"start": 36.806,
+"end": 36.926,
+"line": 9,
+"who": "N"
+},
+{
+"w": "eyes",
+"start": 36.926,
+"end": 37.226,
+"line": 9,
+"who": "N"
+},
+{
+"w": "open.",
+"start": 37.226,
+"end": 37.656,
+"line": 9,
+"who": "N"
+},
+{
+"w": "So",
+"start": 38.143,
+"end": 38.263,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 38.263,
+"end": 38.373,
+"line": 10,
+"who": "N"
+},
+{
+"w": "real",
+"start": 38.373,
+"end": 38.733,
+"line": 10,
+"who": "N"
+},
+{
+"w": "reason",
+"start": 38.733,
+"end": 39.093,
+"line": 10,
+"who": "N"
+},
+{
+"w": "you're",
+"start": 39.093,
+"end": 39.213,
+"line": 10,
+"who": "N"
+},
+{
+"w": "falling",
+"start": 39.213,
+"end": 39.643,
+"line": 10,
+"who": "N"
+},
+{
+"w": "asleep",
+"start": 39.643,
+"end": 40.023,
+"line": 10,
+"who": "N"
+},
+{
+"w": "on",
+"start": 40.023,
+"end": 40.143,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 40.143,
+"end": 40.213,
+"line": 10,
+"who": "N"
+},
+{
+"w": "couch?",
+"start": 40.213,
+"end": 40.703,
+"line": 10,
+"who": "N"
+},
+{
+"w": "It's",
+"start": 41.052,
+"end": 41.272,
+"line": 11,
+"who": "N"
+},
+{
+"w": "the",
+"start": 41.272,
+"end": 41.422,
+"line": 11,
+"who": "N"
+},
+{
+"w": "entire",
+"start": 41.422,
+"end": 41.892,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Christmas",
+"start": 41.892,
+"end": 42.362,
+"line": 11,
+"who": "N"
+},
+{
+"w": "feast,",
+"start": 42.362,
+"end": 42.772,
+"line": 11,
+"who": "N"
+},
+{
+"w": "not",
+"start": 42.972,
+"end": 43.192,
+"line": 11,
+"who": "N"
+},
+{
+"w": "one",
+"start": 43.192,
+"end": 43.392,
+"line": 11,
+"who": "N"
+},
+{
+"w": "slice",
+"start": 43.392,
+"end": 43.722,
+"line": 11,
+"who": "N"
+},
+{
+"w": "of",
+"start": 43.722,
+"end": 43.802,
+"line": 11,
+"who": "N"
+},
+{
+"w": "turkey.",
+"start": 43.802,
+"end": 44.292,
+"line": 11,
+"who": "N"
+}
+]
+}

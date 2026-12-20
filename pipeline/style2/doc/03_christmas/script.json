@@ -1,0 +1,67 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "Why do you feel incredibly sleepy after Christmas dinner?",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "And no, it's not just the turkey.",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "When you eat a huge meal, your digestive system gets to work.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Your stomach expands, releasing signals that tell your brain you're full.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Your body also changes how it regulates blood sugar and digestive activity.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Meanwhile, foods rich in carbohydrates can increase the availability of tryptophan in your brain.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Tryptophan helps your body produce serotonin and melatonin, chemicals involved in sleep regulation.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "Add alcohol, a warm room, and hours of sitting down...",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "And suddenly, you're fighting to keep your eyes open.",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "So the real reason you're falling asleep on the couch?",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "It's the entire Christmas feast, not one slice of turkey.",
+   "pause": 0.2
+  }
+ ]
+}

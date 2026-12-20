@@ -1,0 +1,82 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "What if every electron in the universe suddenly disappeared for five seconds?",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "First, every atom would lose its negatively charged particles.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "The chemical bonds holding matter together would be disrupted.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Your body, the air, the ground...",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Everything would stop behaving like the matter you know.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "Electricity would no longer work normally.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Every electronic device would fail.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "And the forces holding atoms and molecules together would be thrown into chaos.",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "Then, five seconds later...",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "The electrons suddenly return.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "But here's the terrifying question:",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Would the universe simply go back to normal?",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "Probably not.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "Because removing every electron, even for a few seconds, would completely destroy the chemistry that makes our world possible.",
+   "pause": 0.2
+  }
+ ]
+}

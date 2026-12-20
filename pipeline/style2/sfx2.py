@@ -643,3 +643,45 @@ def grind(dur=1.2, gain=0.25):        # rock grinding / fault slipping
     return (x / max(1e-6, np.abs(x).max()) * gain).astype(np.float32)
 
 LIB.update(gong=gong, grind=grind)
+
+
+# ---------- documentary set (Dec 2026) ----------
+def whoosh(dur=0.7, gain=0.3, up=True):   # cinematic air whoosh: band-passed noise sweep + low body
+    n, t = _t(dur); x = noise(n); e = np.sin(np.pi * np.clip(t / dur, 0, 1)) ** 1.6
+    f = np.linspace(300, 2400, n) if up else np.linspace(2400, 300, n); y = np.zeros(n, np.float32)
+    for k in range(0, n, 960):
+        seg = x[k:k + 960]; y[k:k + 960] = _bp(seg, float(f[min(k, n - 1)]), 1.4)
+    body = lp(noise(n), 180) * 2.0
+    return ((y * 1.6 + body) * e * gain).astype(np.float32)
+
+def subhit(gain=0.5):                      # deep trailer hit: sub drop + transient + short tail
+    n, t = _t(1.6); f = 38 + 50 * np.exp(-t * 9)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 2.6)
+    tr = hp(noise(n), 1500) * np.exp(-t * 60) * 0.5
+    return ((x + tr) * gain).astype(np.float32)
+
+def freeze(dur=1.0, gain=0.22):            # ice forming: dense glassy crackle + rising shimmer
+    rr = np.random.default_rng(7); n, t = _t(dur); y = np.zeros(n, np.float32)
+    for k in range(int(70 * dur)):
+        i = int(rr.uniform(0, 0.95) * n); m = int(0.012 * SR); tt = np.arange(m) / SR; f = rr.uniform(2500, 7000)
+        y[i:i + m] += (np.sin(2 * np.pi * f * tt) * np.exp(-tt * 400) * rr.uniform(0.2, 1)).astype(np.float32)[: n - i]
+    sh = np.sin(2 * np.pi * np.cumsum(np.linspace(1800, 3200, n)) / SR) * 0.08 * np.minimum(1, t / dur)
+    return ((y + sh) * np.sin(np.pi * np.clip(t / dur, 0, 1)) ** 0.5 * gain).astype(np.float32)
+
+def ring(dur=2.0, gain=0.12, f=4200):      # ear ring after an impact
+    n, t = _t(dur); return (np.sin(2 * np.pi * f * t) * np.exp(-t * 1.4) * np.minimum(1, t / 0.05) * gain).astype(np.float32)
+
+def glitch(dur=0.5, gain=0.25):            # digital dropout: bit-crushed buzz bursts
+    rr = np.random.default_rng(3); n, t = _t(dur); x = np.sign(np.sin(2 * np.pi * 120 * t)) * 0.4 + noise(n) * 0.6
+    gate = (rr.uniform(0, 1, n // 480 + 1) > 0.45).repeat(480)[:n]
+    return (np.round(x * 4) / 4 * gate * gain).astype(np.float32)
+
+def heavybreath(dur=1.2, gain=0.2):        # one gasp in
+    n, t = _t(dur); x = _bp(noise(n), 900, 1.0) + _bp(noise(n), 2200, 2.0) * 0.5
+    e = np.minimum(1, t / (dur * 0.35)) * np.exp(-np.maximum(0, t - dur * 0.35) * 4)
+    return (x * e * gain).astype(np.float32)
+
+def cloth(gain=0.15):                      # fabric rustle
+    n, t = _t(0.35); return (hp(noise(n), 2500) * np.exp(-t * 12) * gain).astype(np.float32)
+
+LIB.update(whoosh=whoosh, subhit=subhit, freeze=freeze, ring=ring, glitch=glitch, heavybreath=heavybreath, cloth=cloth)

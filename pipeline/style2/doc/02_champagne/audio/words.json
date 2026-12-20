@@ -1,0 +1,875 @@
+{
+"duration": 40.468,
+"lines": [
+{
+"i": 1,
+"who": "N",
+"text": "A champagne cork can fly at speeds of up to fifty miles per hour.",
+"start": 0.0,
+"end": 3.582
+},
+{
+"i": 2,
+"who": "N",
+"text": "Now imagine it hitting your eye.",
+"start": 3.932,
+"end": 5.43
+},
+{
+"i": 3,
+"who": "N",
+"text": "The bottle pops.",
+"start": 5.93,
+"end": 6.949
+},
+{
+"i": 4,
+"who": "N",
+"text": "The cork shoots through the air, spinning at incredible speed.",
+"start": 7.249,
+"end": 10.422
+},
+{
+"i": 5,
+"who": "N",
+"text": "And in a fraction of a second, it strikes your eyeball.",
+"start": 10.672,
+"end": 13.344
+},
+{
+"i": 6,
+"who": "N",
+"text": "Your eye is surprisingly delicate.",
+"start": 13.844,
+"end": 15.721
+},
+{
+"i": 7,
+"who": "N",
+"text": "The sudden impact can cause bleeding inside the eye, damage the retina, or even rupture the eyeball.",
+"start": 15.971,
+"end": 21.915
+},
+{
+"i": 8,
+"who": "N",
+"text": "And here's what makes it terrifying.",
+"start": 22.365,
+"end": 24.068
+},
+{
+"i": 9,
+"who": "N",
+"text": "You might not realize how serious the injury is immediately.",
+"start": 24.368,
+"end": 27.782
+},
+{
+"i": 10,
+"who": "N",
+"text": "Your vision could become blurry, distorted, or disappear completely.",
+"start": 28.082,
+"end": 31.953
+},
+{
+"i": 11,
+"who": "N",
+"text": "So next time you open champagne, never point the bottle at someone's face.",
+"start": 32.403,
+"end": 36.452
+},
+{
+"i": 12,
+"who": "N",
+"text": "Because one celebration could permanently change someone's vision.",
+"start": 36.752,
+"end": 40.268
+}
+],
+"words": [
+{
+"w": "A",
+"start": 0.0,
+"end": 0.04,
+"line": 1,
+"who": "N"
+},
+{
+"w": "champagne",
+"start": 0.04,
+"end": 0.66,
+"line": 1,
+"who": "N"
+},
+{
+"w": "cork",
+"start": 0.66,
+"end": 0.96,
+"line": 1,
+"who": "N"
+},
+{
+"w": "can",
+"start": 0.96,
+"end": 1.2,
+"line": 1,
+"who": "N"
+},
+{
+"w": "fly",
+"start": 1.2,
+"end": 1.56,
+"line": 1,
+"who": "N"
+},
+{
+"w": "at",
+"start": 1.56,
+"end": 1.68,
+"line": 1,
+"who": "N"
+},
+{
+"w": "speeds",
+"start": 1.68,
+"end": 2.09,
+"line": 1,
+"who": "N"
+},
+{
+"w": "of",
+"start": 2.09,
+"end": 2.16,
+"line": 1,
+"who": "N"
+},
+{
+"w": "up",
+"start": 2.16,
+"end": 2.26,
+"line": 1,
+"who": "N"
+},
+{
+"w": "to",
+"start": 2.26,
+"end": 2.36,
+"line": 1,
+"who": "N"
+},
+{
+"w": "fifty",
+"start": 2.36,
+"end": 2.68,
+"line": 1,
+"who": "N"
+},
+{
+"w": "miles",
+"start": 2.68,
+"end": 3.04,
+"line": 1,
+"who": "N"
+},
+{
+"w": "per",
+"start": 3.04,
+"end": 3.21,
+"line": 1,
+"who": "N"
+},
+{
+"w": "hour.",
+"start": 3.21,
+"end": 3.56,
+"line": 1,
+"who": "N"
+},
+{
+"w": "Now",
+"start": 3.942,
+"end": 4.192,
+"line": 2,
+"who": "N"
+},
+{
+"w": "imagine",
+"start": 4.192,
+"end": 4.622,
+"line": 2,
+"who": "N"
+},
+{
+"w": "it",
+"start": 4.622,
+"end": 4.722,
+"line": 2,
+"who": "N"
+},
+{
+"w": "hitting",
+"start": 4.722,
+"end": 4.932,
+"line": 2,
+"who": "N"
+},
+{
+"w": "your",
+"start": 4.932,
+"end": 5.072,
+"line": 2,
+"who": "N"
+},
+{
+"w": "eye.",
+"start": 5.072,
+"end": 5.372,
+"line": 2,
+"who": "N"
+},
+{
+"w": "The",
+"start": 5.88,
+"end": 6.01,
+"line": 3,
+"who": "N"
+},
+{
+"w": "bottle",
+"start": 6.01,
+"end": 6.38,
+"line": 3,
+"who": "N"
+},
+{
+"w": "pops.",
+"start": 6.38,
+"end": 6.9,
+"line": 3,
+"who": "N"
+},
+{
+"w": "The",
+"start": 7.199,
+"end": 7.309,
+"line": 4,
+"who": "N"
+},
+{
+"w": "cork",
+"start": 7.309,
+"end": 7.619,
+"line": 4,
+"who": "N"
+},
+{
+"w": "shoots",
+"start": 7.619,
+"end": 7.959,
+"line": 4,
+"who": "N"
+},
+{
+"w": "through",
+"start": 7.959,
+"end": 8.119,
+"line": 4,
+"who": "N"
+},
+{
+"w": "the",
+"start": 8.119,
+"end": 8.249,
+"line": 4,
+"who": "N"
+},
+{
+"w": "air,",
+"start": 8.249,
+"end": 8.559,
+"line": 4,
+"who": "N"
+},
+{
+"w": "spinning",
+"start": 8.759,
+"end": 9.239,
+"line": 4,
+"who": "N"
+},
+{
+"w": "at",
+"start": 9.239,
+"end": 9.359,
+"line": 4,
+"who": "N"
+},
+{
+"w": "incredible",
+"start": 9.359,
+"end": 9.889,
+"line": 4,
+"who": "N"
+},
+{
+"w": "speed.",
+"start": 9.889,
+"end": 10.379,
+"line": 4,
+"who": "N"
+},
+{
+"w": "And",
+"start": 10.622,
+"end": 10.792,
+"line": 5,
+"who": "N"
+},
+{
+"w": "in",
+"start": 10.792,
+"end": 10.872,
+"line": 5,
+"who": "N"
+},
+{
+"w": "a",
+"start": 10.872,
+"end": 10.912,
+"line": 5,
+"who": "N"
+},
+{
+"w": "fraction",
+"start": 10.912,
+"end": 11.352,
+"line": 5,
+"who": "N"
+},
+{
+"w": "of",
+"start": 11.352,
+"end": 11.422,
+"line": 5,
+"who": "N"
+},
+{
+"w": "a",
+"start": 11.422,
+"end": 11.462,
+"line": 5,
+"who": "N"
+},
+{
+"w": "second,",
+"start": 11.462,
+"end": 11.982,
+"line": 5,
+"who": "N"
+},
+{
+"w": "it",
+"start": 12.222,
+"end": 12.332,
+"line": 5,
+"who": "N"
+},
+{
+"w": "strikes",
+"start": 12.332,
+"end": 12.712,
+"line": 5,
+"who": "N"
+},
+{
+"w": "your",
+"start": 12.712,
+"end": 12.822,
+"line": 5,
+"who": "N"
+},
+{
+"w": "eyeball.",
+"start": 12.822,
+"end": 13.302,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 13.794,
+"end": 14.014,
+"line": 6,
+"who": "N"
+},
+{
+"w": "eye",
+"start": 14.014,
+"end": 14.294,
+"line": 6,
+"who": "N"
+},
+{
+"w": "is",
+"start": 14.294,
+"end": 14.434,
+"line": 6,
+"who": "N"
+},
+{
+"w": "surprisingly",
+"start": 14.434,
+"end": 15.134,
+"line": 6,
+"who": "N"
+},
+{
+"w": "delicate.",
+"start": 15.134,
+"end": 15.674,
+"line": 6,
+"who": "N"
+},
+{
+"w": "The",
+"start": 15.921,
+"end": 16.031,
+"line": 7,
+"who": "N"
+},
+{
+"w": "sudden",
+"start": 16.031,
+"end": 16.401,
+"line": 7,
+"who": "N"
+},
+{
+"w": "impact",
+"start": 16.401,
+"end": 16.961,
+"line": 7,
+"who": "N"
+},
+{
+"w": "can",
+"start": 16.961,
+"end": 17.171,
+"line": 7,
+"who": "N"
+},
+{
+"w": "cause",
+"start": 17.171,
+"end": 17.531,
+"line": 7,
+"who": "N"
+},
+{
+"w": "bleeding",
+"start": 17.531,
+"end": 17.921,
+"line": 7,
+"who": "N"
+},
+{
+"w": "inside",
+"start": 17.921,
+"end": 18.331,
+"line": 7,
+"who": "N"
+},
+{
+"w": "the",
+"start": 18.331,
+"end": 18.461,
+"line": 7,
+"who": "N"
+},
+{
+"w": "eye,",
+"start": 18.461,
+"end": 18.781,
+"line": 7,
+"who": "N"
+},
+{
+"w": "damage",
+"start": 19.041,
+"end": 19.461,
+"line": 7,
+"who": "N"
+},
+{
+"w": "the",
+"start": 19.461,
+"end": 19.561,
+"line": 7,
+"who": "N"
+},
+{
+"w": "retina,",
+"start": 19.561,
+"end": 20.031,
+"line": 7,
+"who": "N"
+},
+{
+"w": "or",
+"start": 20.341,
+"end": 20.501,
+"line": 7,
+"who": "N"
+},
+{
+"w": "even",
+"start": 20.501,
+"end": 20.871,
+"line": 7,
+"who": "N"
+},
+{
+"w": "rupture",
+"start": 20.871,
+"end": 21.271,
+"line": 7,
+"who": "N"
+},
+{
+"w": "the",
+"start": 21.271,
+"end": 21.431,
+"line": 7,
+"who": "N"
+},
+{
+"w": "eyeball.",
+"start": 21.431,
+"end": 21.871,
+"line": 7,
+"who": "N"
+},
+{
+"w": "And",
+"start": 22.315,
+"end": 22.495,
+"line": 8,
+"who": "N"
+},
+{
+"w": "here's",
+"start": 22.495,
+"end": 22.855,
+"line": 8,
+"who": "N"
+},
+{
+"w": "what",
+"start": 22.855,
+"end": 23.005,
+"line": 8,
+"who": "N"
+},
+{
+"w": "makes",
+"start": 23.005,
+"end": 23.235,
+"line": 8,
+"who": "N"
+},
+{
+"w": "it",
+"start": 23.235,
+"end": 23.325,
+"line": 8,
+"who": "N"
+},
+{
+"w": "terrifying.",
+"start": 23.325,
+"end": 24.025,
+"line": 8,
+"who": "N"
+},
+{
+"w": "You",
+"start": 24.318,
+"end": 24.448,
+"line": 9,
+"who": "N"
+},
+{
+"w": "might",
+"start": 24.448,
+"end": 24.638,
+"line": 9,
+"who": "N"
+},
+{
+"w": "not",
+"start": 24.638,
+"end": 24.828,
+"line": 9,
+"who": "N"
+},
+{
+"w": "realize",
+"start": 24.828,
+"end": 25.378,
+"line": 9,
+"who": "N"
+},
+{
+"w": "how",
+"start": 25.498,
+"end": 25.668,
+"line": 9,
+"who": "N"
+},
+{
+"w": "serious",
+"start": 25.668,
+"end": 26.228,
+"line": 9,
+"who": "N"
+},
+{
+"w": "the",
+"start": 26.228,
+"end": 26.368,
+"line": 9,
+"who": "N"
+},
+{
+"w": "injury",
+"start": 26.368,
+"end": 26.838,
+"line": 9,
+"who": "N"
+},
+{
+"w": "is",
+"start": 26.838,
+"end": 27.078,
+"line": 9,
+"who": "N"
+},
+{
+"w": "immediately.",
+"start": 27.078,
+"end": 27.758,
+"line": 9,
+"who": "N"
+},
+{
+"w": "Your",
+"start": 28.032,
+"end": 28.242,
+"line": 10,
+"who": "N"
+},
+{
+"w": "vision",
+"start": 28.242,
+"end": 28.632,
+"line": 10,
+"who": "N"
+},
+{
+"w": "could",
+"start": 28.632,
+"end": 28.762,
+"line": 10,
+"who": "N"
+},
+{
+"w": "become",
+"start": 28.762,
+"end": 29.122,
+"line": 10,
+"who": "N"
+},
+{
+"w": "blurry,",
+"start": 29.122,
+"end": 29.722,
+"line": 10,
+"who": "N"
+},
+{
+"w": "distorted,",
+"start": 29.802,
+"end": 30.412,
+"line": 10,
+"who": "N"
+},
+{
+"w": "or",
+"start": 30.642,
+"end": 30.782,
+"line": 10,
+"who": "N"
+},
+{
+"w": "disappear",
+"start": 30.782,
+"end": 31.262,
+"line": 10,
+"who": "N"
+},
+{
+"w": "completely.",
+"start": 31.262,
+"end": 31.912,
+"line": 10,
+"who": "N"
+},
+{
+"w": "So",
+"start": 32.413,
+"end": 32.533,
+"line": 11,
+"who": "N"
+},
+{
+"w": "next",
+"start": 32.533,
+"end": 32.803,
+"line": 11,
+"who": "N"
+},
+{
+"w": "time",
+"start": 32.803,
+"end": 32.993,
+"line": 11,
+"who": "N"
+},
+{
+"w": "you",
+"start": 32.993,
+"end": 33.123,
+"line": 11,
+"who": "N"
+},
+{
+"w": "open",
+"start": 33.123,
+"end": 33.433,
+"line": 11,
+"who": "N"
+},
+{
+"w": "champagne,",
+"start": 33.433,
+"end": 34.103,
+"line": 11,
+"who": "N"
+},
+{
+"w": "never",
+"start": 34.433,
+"end": 34.723,
+"line": 11,
+"who": "N"
+},
+{
+"w": "point",
+"start": 34.723,
+"end": 35.003,
+"line": 11,
+"who": "N"
+},
+{
+"w": "the",
+"start": 35.003,
+"end": 35.073,
+"line": 11,
+"who": "N"
+},
+{
+"w": "bottle",
+"start": 35.073,
+"end": 35.483,
+"line": 11,
+"who": "N"
+},
+{
+"w": "at",
+"start": 35.483,
+"end": 35.573,
+"line": 11,
+"who": "N"
+},
+{
+"w": "someone's",
+"start": 35.573,
+"end": 35.973,
+"line": 11,
+"who": "N"
+},
+{
+"w": "face.",
+"start": 35.973,
+"end": 36.413,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Because",
+"start": 36.702,
+"end": 37.042,
+"line": 12,
+"who": "N"
+},
+{
+"w": "one",
+"start": 37.042,
+"end": 37.292,
+"line": 12,
+"who": "N"
+},
+{
+"w": "celebration",
+"start": 37.292,
+"end": 38.082,
+"line": 12,
+"who": "N"
+},
+{
+"w": "could",
+"start": 38.162,
+"end": 38.332,
+"line": 12,
+"who": "N"
+},
+{
+"w": "permanently",
+"start": 38.332,
+"end": 38.882,
+"line": 12,
+"who": "N"
+},
+{
+"w": "change",
+"start": 38.882,
+"end": 39.432,
+"line": 12,
+"who": "N"
+},
+{
+"w": "someone's",
+"start": 39.432,
+"end": 39.852,
+"line": 12,
+"who": "N"
+},
+{
+"w": "vision.",
+"start": 39.852,
+"end": 40.222,
+"line": 12,
+"who": "N"
+}
+]
+}

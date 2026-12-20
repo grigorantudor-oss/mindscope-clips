@@ -32,7 +32,7 @@ def build(D, look=False):
         mix2.finish(D, P, T, cue, S['events'](cue), S.get('music', {}))
     elif not os.path.exists(f'{P}/assets/mix.wav'):
         os.system(f'ffmpeg -v error -y -f lavfi -i anullsrc=r=48000:cl=stereo -t {T.DUR} {P}/assets/mix.wav')
-    html = open(f'{LIB}/template2.html').read()
+    html = open(f"{LIB}/{S.get('template', 'template2.html')}").read()
     if S.get('landscape'):
         for x, y in [('width:1080px;height:1920px', 'width:1920px;height:1080px'), ('width="864" height="1536"', 'width="1536" height="864"'),
                      ('data-width="1080" data-height="1920"', 'data-width="1920" data-height="1080"'), ('(R(i) * 1080)', '(R(i) * 1920)'), ('(R(i + 40) * 1920)', '(R(i + 40) * 1080)'),
@@ -47,7 +47,7 @@ def build(D, look=False):
     for a, b in rep.items(): html = html.replace(a, b)
     if S.get('scene'):  # kit mode: clip scene -> extra worlds -> kit, all inline and in this order
         talk = open(f'{D}/talk.js').read() + '\n' if os.path.exists(f'{D}/talk.js') else ''
-        eng = talk + open(f"{D}/{S['scene']}").read() + '\n' + open(f'{LIB}/duo.js').read() + '\n' + open(f'{LIB}/mascot.js').read() + '\n' + open(f'{LIB}/bear.js').read() + '\n' + open(f'{LIB}/envs.js').read() + '\n' + open(f'{LIB}/kit3d.js').read()
+        eng = talk + open(f"{D}/{S['scene']}").read() + '\n' + open(f'{LIB}/duo.js').read() + '\n' + open(f'{LIB}/mascot.js').read() + '\n' + open(f'{LIB}/bear.js').read() + '\n' + (open(f'{LIB}/doc.js').read() + '\n' if S.get('template') == 'template_doc.html' else '') + open(f'{LIB}/envs.js').read() + '\n' + open(f'{LIB}/kit3d.js').read()
     else:
         eng = open(f'{LIB}/warm3d.js').read()
     # inline: the render compiler hoists external scripts, so the engine must sit after the keys script

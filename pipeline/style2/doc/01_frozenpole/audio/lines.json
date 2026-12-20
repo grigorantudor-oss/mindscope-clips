@@ -1,0 +1,82 @@
+{
+ "duration": 35.924,
+ "lines": [
+  {
+   "i": 1,
+   "who": "N",
+   "text": "What happens if you lick a frozen metal pole?",
+   "start": 0.0,
+   "end": 2.395
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "At first, your tongue feels cold.",
+   "start": 2.845,
+   "end": 4.502
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "text": "But the moment it touches the metal, something dangerous happens.",
+   "start": 4.802,
+   "end": 8.226
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "Your tongue is warm and covered in moisture.",
+   "start": 8.576,
+   "end": 10.658
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "text": "The freezing metal rapidly pulls heat away from it, turning that moisture into ice.",
+   "start": 10.908,
+   "end": 15.601
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "And suddenly, your tongue is stuck.",
+   "start": 15.901,
+   "end": 17.576
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "text": "If you panic and pull away, you could tear the delicate tissue and leave yourself bleeding.",
+   "start": 18.076,
+   "end": 22.805
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "But here's the weird part.",
+   "start": 23.255,
+   "end": 24.582
+  },
+  {
+   "i": 9,
+   "who": "N",
+   "text": "Pouring warm water over the frozen area can release your tongue safely.",
+   "start": 24.882,
+   "end": 28.861
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "So remember: never pull it away by force.",
+   "start": 29.211,
+   "end": 31.82
+  },
+  {
+   "i": 11,
+   "who": "N",
+   "text": "Because that little winter experiment could cost you a piece of your tongue.",
+   "start": 32.12,
+   "end": 35.724
+  }
+ ]
+}

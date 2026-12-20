@@ -1,0 +1,966 @@
+{
+"duration": 44.7,
+"lines": [
+{
+"i": 1,
+"who": "N",
+"text": "What if every asteroid in the solar system suddenly hit Earth at once?",
+"start": 0.0,
+"end": 3.683
+},
+{
+"i": 2,
+"who": "N",
+"text": "At first, the sky would look like a meteor shower.",
+"start": 4.133,
+"end": 6.769
+},
+{
+"i": 3,
+"who": "N",
+"text": "But then, the rocks would get bigger.",
+"start": 7.069,
+"end": 8.822
+},
+{
+"i": 4,
+"who": "N",
+"text": "Much bigger.",
+"start": 9.122,
+"end": 9.91
+},
+{
+"i": 5,
+"who": "N",
+"text": "Thousands of asteroids would begin entering Earth's atmosphere.",
+"start": 10.31,
+"end": 13.717
+},
+{
+"i": 6,
+"who": "N",
+"text": "Some would burn up.",
+"start": 14.017,
+"end": 14.994
+},
+{
+"i": 7,
+"who": "N",
+"text": "Others would explode in the sky.",
+"start": 15.194,
+"end": 16.739
+},
+{
+"i": 8,
+"who": "N",
+"text": "But the largest ones?",
+"start": 17.039,
+"end": 18.19
+},
+{
+"i": 9,
+"who": "N",
+"text": "They would slam into the ground with unimaginable energy.",
+"start": 18.54,
+"end": 21.623
+},
+{
+"i": 10,
+"who": "N",
+"text": "Oceans would be displaced, enormous shockwaves would travel across continents, and dust would fill the atmosphere.",
+"start": 21.973,
+"end": 28.564
+},
+{
+"i": 11,
+"who": "N",
+"text": "Sunlight could be blocked for years.",
+"start": 28.914,
+"end": 30.739
+},
+{
+"i": 12,
+"who": "N",
+"text": "Plants would struggle to survive.",
+"start": 30.989,
+"end": 32.681
+},
+{
+"i": 13,
+"who": "N",
+"text": "Food chains would collapse.",
+"start": 32.881,
+"end": 34.252
+},
+{
+"i": 14,
+"who": "N",
+"text": "And depending on how much material actually hit Earth, the planet could face an extinction-level catastrophe.",
+"start": 34.602,
+"end": 40.735
+},
+{
+"i": 15,
+"who": "N",
+"text": "Earth might survive.",
+"start": 41.135,
+"end": 42.245
+},
+{
+"i": 16,
+"who": "N",
+"text": "But the world we know probably wouldn't.",
+"start": 42.545,
+"end": 44.5
+}
+],
+"words": [
+{
+"w": "What",
+"start": 0.0,
+"end": 0.13,
+"line": 1,
+"who": "N"
+},
+{
+"w": "if",
+"start": 0.13,
+"end": 0.26,
+"line": 1,
+"who": "N"
+},
+{
+"w": "every",
+"start": 0.26,
+"end": 0.6,
+"line": 1,
+"who": "N"
+},
+{
+"w": "asteroid",
+"start": 0.6,
+"end": 1.2,
+"line": 1,
+"who": "N"
+},
+{
+"w": "in",
+"start": 1.2,
+"end": 1.29,
+"line": 1,
+"who": "N"
+},
+{
+"w": "the",
+"start": 1.29,
+"end": 1.35,
+"line": 1,
+"who": "N"
+},
+{
+"w": "solar",
+"start": 1.35,
+"end": 1.68,
+"line": 1,
+"who": "N"
+},
+{
+"w": "system",
+"start": 1.68,
+"end": 2.12,
+"line": 1,
+"who": "N"
+},
+{
+"w": "suddenly",
+"start": 2.28,
+"end": 2.67,
+"line": 1,
+"who": "N"
+},
+{
+"w": "hit",
+"start": 2.67,
+"end": 2.87,
+"line": 1,
+"who": "N"
+},
+{
+"w": "Earth",
+"start": 2.87,
+"end": 3.09,
+"line": 1,
+"who": "N"
+},
+{
+"w": "at",
+"start": 3.09,
+"end": 3.19,
+"line": 1,
+"who": "N"
+},
+{
+"w": "once?",
+"start": 3.19,
+"end": 3.64,
+"line": 1,
+"who": "N"
+},
+{
+"w": "At",
+"start": 4.083,
+"end": 4.253,
+"line": 2,
+"who": "N"
+},
+{
+"w": "first,",
+"start": 4.253,
+"end": 4.723,
+"line": 2,
+"who": "N"
+},
+{
+"w": "the",
+"start": 4.723,
+"end": 4.873,
+"line": 2,
+"who": "N"
+},
+{
+"w": "sky",
+"start": 4.873,
+"end": 5.273,
+"line": 2,
+"who": "N"
+},
+{
+"w": "would",
+"start": 5.273,
+"end": 5.433,
+"line": 2,
+"who": "N"
+},
+{
+"w": "look",
+"start": 5.433,
+"end": 5.663,
+"line": 2,
+"who": "N"
+},
+{
+"w": "like",
+"start": 5.663,
+"end": 5.843,
+"line": 2,
+"who": "N"
+},
+{
+"w": "a",
+"start": 5.843,
+"end": 5.873,
+"line": 2,
+"who": "N"
+},
+{
+"w": "meteor",
+"start": 5.873,
+"end": 6.273,
+"line": 2,
+"who": "N"
+},
+{
+"w": "shower.",
+"start": 6.273,
+"end": 6.733,
+"line": 2,
+"who": "N"
+},
+{
+"w": "But",
+"start": 7.019,
+"end": 7.189,
+"line": 3,
+"who": "N"
+},
+{
+"w": "then,",
+"start": 7.189,
+"end": 7.549,
+"line": 3,
+"who": "N"
+},
+{
+"w": "the",
+"start": 7.549,
+"end": 7.729,
+"line": 3,
+"who": "N"
+},
+{
+"w": "rocks",
+"start": 7.729,
+"end": 8.099,
+"line": 3,
+"who": "N"
+},
+{
+"w": "would",
+"start": 8.099,
+"end": 8.199,
+"line": 3,
+"who": "N"
+},
+{
+"w": "get",
+"start": 8.199,
+"end": 8.379,
+"line": 3,
+"who": "N"
+},
+{
+"w": "bigger.",
+"start": 8.379,
+"end": 8.769,
+"line": 3,
+"who": "N"
+},
+{
+"w": "Much",
+"start": 9.132,
+"end": 9.442,
+"line": 4,
+"who": "N"
+},
+{
+"w": "bigger.",
+"start": 9.442,
+"end": 9.852,
+"line": 4,
+"who": "N"
+},
+{
+"w": "Thousands",
+"start": 10.26,
+"end": 10.79,
+"line": 5,
+"who": "N"
+},
+{
+"w": "of",
+"start": 10.79,
+"end": 10.85,
+"line": 5,
+"who": "N"
+},
+{
+"w": "asteroids",
+"start": 10.85,
+"end": 11.59,
+"line": 5,
+"who": "N"
+},
+{
+"w": "would",
+"start": 11.82,
+"end": 11.94,
+"line": 5,
+"who": "N"
+},
+{
+"w": "begin",
+"start": 11.94,
+"end": 12.24,
+"line": 5,
+"who": "N"
+},
+{
+"w": "entering",
+"start": 12.24,
+"end": 12.73,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Earth's",
+"start": 12.73,
+"end": 13.02,
+"line": 5,
+"who": "N"
+},
+{
+"w": "atmosphere.",
+"start": 13.02,
+"end": 13.69,
+"line": 5,
+"who": "N"
+},
+{
+"w": "Some",
+"start": 14.027,
+"end": 14.247,
+"line": 6,
+"who": "N"
+},
+{
+"w": "would",
+"start": 14.247,
+"end": 14.387,
+"line": 6,
+"who": "N"
+},
+{
+"w": "burn",
+"start": 14.387,
+"end": 14.657,
+"line": 6,
+"who": "N"
+},
+{
+"w": "up.",
+"start": 14.657,
+"end": 14.947,
+"line": 6,
+"who": "N"
+},
+{
+"w": "Others",
+"start": 15.204,
+"end": 15.524,
+"line": 7,
+"who": "N"
+},
+{
+"w": "would",
+"start": 15.524,
+"end": 15.614,
+"line": 7,
+"who": "N"
+},
+{
+"w": "explode",
+"start": 15.614,
+"end": 16.084,
+"line": 7,
+"who": "N"
+},
+{
+"w": "in",
+"start": 16.084,
+"end": 16.164,
+"line": 7,
+"who": "N"
+},
+{
+"w": "the",
+"start": 16.164,
+"end": 16.224,
+"line": 7,
+"who": "N"
+},
+{
+"w": "sky.",
+"start": 16.224,
+"end": 16.684,
+"line": 7,
+"who": "N"
+},
+{
+"w": "But",
+"start": 16.989,
+"end": 17.149,
+"line": 8,
+"who": "N"
+},
+{
+"w": "the",
+"start": 17.149,
+"end": 17.229,
+"line": 8,
+"who": "N"
+},
+{
+"w": "largest",
+"start": 17.229,
+"end": 17.779,
+"line": 8,
+"who": "N"
+},
+{
+"w": "ones?",
+"start": 17.779,
+"end": 18.149,
+"line": 8,
+"who": "N"
+},
+{
+"w": "They",
+"start": 18.49,
+"end": 18.63,
+"line": 9,
+"who": "N"
+},
+{
+"w": "would",
+"start": 18.63,
+"end": 18.77,
+"line": 9,
+"who": "N"
+},
+{
+"w": "slam",
+"start": 18.77,
+"end": 19.2,
+"line": 9,
+"who": "N"
+},
+{
+"w": "into",
+"start": 19.2,
+"end": 19.36,
+"line": 9,
+"who": "N"
+},
+{
+"w": "the",
+"start": 19.36,
+"end": 19.43,
+"line": 9,
+"who": "N"
+},
+{
+"w": "ground",
+"start": 19.43,
+"end": 19.93,
+"line": 9,
+"who": "N"
+},
+{
+"w": "with",
+"start": 20.1,
+"end": 20.23,
+"line": 9,
+"who": "N"
+},
+{
+"w": "unimaginable",
+"start": 20.32,
+"end": 21.11,
+"line": 9,
+"who": "N"
+},
+{
+"w": "energy.",
+"start": 21.11,
+"end": 21.58,
+"line": 9,
+"who": "N"
+},
+{
+"w": "Oceans",
+"start": 21.923,
+"end": 22.483,
+"line": 10,
+"who": "N"
+},
+{
+"w": "would",
+"start": 22.483,
+"end": 22.593,
+"line": 10,
+"who": "N"
+},
+{
+"w": "be",
+"start": 22.593,
+"end": 22.693,
+"line": 10,
+"who": "N"
+},
+{
+"w": "displaced,",
+"start": 22.693,
+"end": 23.383,
+"line": 10,
+"who": "N"
+},
+{
+"w": "enormous",
+"start": 23.683,
+"end": 24.143,
+"line": 10,
+"who": "N"
+},
+{
+"w": "shockwaves",
+"start": 24.143,
+"end": 24.853,
+"line": 10,
+"who": "N"
+},
+{
+"w": "would",
+"start": 24.853,
+"end": 24.983,
+"line": 10,
+"who": "N"
+},
+{
+"w": "travel",
+"start": 24.983,
+"end": 25.353,
+"line": 10,
+"who": "N"
+},
+{
+"w": "across",
+"start": 25.353,
+"end": 25.693,
+"line": 10,
+"who": "N"
+},
+{
+"w": "continents,",
+"start": 25.693,
+"end": 26.373,
+"line": 10,
+"who": "N"
+},
+{
+"w": "and",
+"start": 26.733,
+"end": 26.903,
+"line": 10,
+"who": "N"
+},
+{
+"w": "dust",
+"start": 26.903,
+"end": 27.303,
+"line": 10,
+"who": "N"
+},
+{
+"w": "would",
+"start": 27.303,
+"end": 27.443,
+"line": 10,
+"who": "N"
+},
+{
+"w": "fill",
+"start": 27.443,
+"end": 27.723,
+"line": 10,
+"who": "N"
+},
+{
+"w": "the",
+"start": 27.723,
+"end": 27.853,
+"line": 10,
+"who": "N"
+},
+{
+"w": "atmosphere.",
+"start": 27.853,
+"end": 28.533,
+"line": 10,
+"who": "N"
+},
+{
+"w": "Sunlight",
+"start": 28.924,
+"end": 29.424,
+"line": 11,
+"who": "N"
+},
+{
+"w": "could",
+"start": 29.424,
+"end": 29.544,
+"line": 11,
+"who": "N"
+},
+{
+"w": "be",
+"start": 29.544,
+"end": 29.644,
+"line": 11,
+"who": "N"
+},
+{
+"w": "blocked",
+"start": 29.644,
+"end": 30.074,
+"line": 11,
+"who": "N"
+},
+{
+"w": "for",
+"start": 30.074,
+"end": 30.164,
+"line": 11,
+"who": "N"
+},
+{
+"w": "years.",
+"start": 30.164,
+"end": 30.704,
+"line": 11,
+"who": "N"
+},
+{
+"w": "Plants",
+"start": 30.939,
+"end": 31.339,
+"line": 12,
+"who": "N"
+},
+{
+"w": "would",
+"start": 31.339,
+"end": 31.469,
+"line": 12,
+"who": "N"
+},
+{
+"w": "struggle",
+"start": 31.469,
+"end": 31.899,
+"line": 12,
+"who": "N"
+},
+{
+"w": "to",
+"start": 31.899,
+"end": 32.019,
+"line": 12,
+"who": "N"
+},
+{
+"w": "survive.",
+"start": 32.019,
+"end": 32.599,
+"line": 12,
+"who": "N"
+},
+{
+"w": "Food",
+"start": 32.891,
+"end": 33.141,
+"line": 13,
+"who": "N"
+},
+{
+"w": "chains",
+"start": 33.141,
+"end": 33.511,
+"line": 13,
+"who": "N"
+},
+{
+"w": "would",
+"start": 33.511,
+"end": 33.611,
+"line": 13,
+"who": "N"
+},
+{
+"w": "collapse.",
+"start": 33.611,
+"end": 34.211,
+"line": 13,
+"who": "N"
+},
+{
+"w": "And",
+"start": 34.552,
+"end": 34.702,
+"line": 14,
+"who": "N"
+},
+{
+"w": "depending",
+"start": 34.702,
+"end": 35.122,
+"line": 14,
+"who": "N"
+},
+{
+"w": "on",
+"start": 35.122,
+"end": 35.212,
+"line": 14,
+"who": "N"
+},
+{
+"w": "how",
+"start": 35.212,
+"end": 35.402,
+"line": 14,
+"who": "N"
+},
+{
+"w": "much",
+"start": 35.402,
+"end": 35.652,
+"line": 14,
+"who": "N"
+},
+{
+"w": "material",
+"start": 35.652,
+"end": 36.202,
+"line": 14,
+"who": "N"
+},
+{
+"w": "actually",
+"start": 36.202,
+"end": 36.712,
+"line": 14,
+"who": "N"
+},
+{
+"w": "hit",
+"start": 36.712,
+"end": 36.972,
+"line": 14,
+"who": "N"
+},
+{
+"w": "Earth,",
+"start": 36.972,
+"end": 37.362,
+"line": 14,
+"who": "N"
+},
+{
+"w": "the",
+"start": 37.752,
+"end": 37.842,
+"line": 14,
+"who": "N"
+},
+{
+"w": "planet",
+"start": 37.842,
+"end": 38.242,
+"line": 14,
+"who": "N"
+},
+{
+"w": "could",
+"start": 38.242,
+"end": 38.382,
+"line": 14,
+"who": "N"
+},
+{
+"w": "face",
+"start": 38.382,
+"end": 38.772,
+"line": 14,
+"who": "N"
+},
+{
+"w": "an",
+"start": 38.772,
+"end": 38.892,
+"line": 14,
+"who": "N"
+},
+{
+"w": "extinction-",
+"start": 38.892,
+"end": 39.562,
+"line": 14,
+"who": "N"
+},
+{
+"w": "level",
+"start": 39.562,
+"end": 39.882,
+"line": 14,
+"who": "N"
+},
+{
+"w": "catastrophe.",
+"start": 39.882,
+"end": 40.692,
+"line": 14,
+"who": "N"
+},
+{
+"w": "Earth",
+"start": 41.135,
+"end": 41.395,
+"line": 15,
+"who": "N"
+},
+{
+"w": "might",
+"start": 41.395,
+"end": 41.585,
+"line": 15,
+"who": "N"
+},
+{
+"w": "survive.",
+"start": 41.585,
+"end": 42.195,
+"line": 15,
+"who": "N"
+},
+{
+"w": "But",
+"start": 42.495,
+"end": 42.645,
+"line": 16,
+"who": "N"
+},
+{
+"w": "the",
+"start": 42.645,
+"end": 42.735,
+"line": 16,
+"who": "N"
+},
+{
+"w": "world",
+"start": 42.735,
+"end": 43.235,
+"line": 16,
+"who": "N"
+},
+{
+"w": "we",
+"start": 43.235,
+"end": 43.345,
+"line": 16,
+"who": "N"
+},
+{
+"w": "know",
+"start": 43.345,
+"end": 43.545,
+"line": 16,
+"who": "N"
+},
+{
+"w": "probably",
+"start": 43.545,
+"end": 44.025,
+"line": 16,
+"who": "N"
+},
+{
+"w": "wouldn't.",
+"start": 44.025,
+"end": 44.455,
+"line": 16,
+"who": "N"
+}
+]
+}

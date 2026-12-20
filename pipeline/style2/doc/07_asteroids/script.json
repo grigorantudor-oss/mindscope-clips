@@ -1,0 +1,92 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "What if every asteroid in the solar system suddenly hit Earth at once?",
+   "pause": 0.45
+  },
+  {
+   "who": "N",
+   "text": "At first, the sky would look like a meteor shower.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "But then, the rocks would get bigger.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Much bigger.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "Thousands of asteroids would begin entering Earth's atmosphere.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Some would burn up.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Others would explode in the sky.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "But the largest ones?",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "They would slam into the ground with unimaginable energy.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "Oceans would be displaced, enormous shockwaves would travel across continents, and dust would fill the atmosphere.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "Sunlight could be blocked for years.",
+   "pause": 0.25
+  },
+  {
+   "who": "N",
+   "text": "Plants would struggle to survive.",
+   "pause": 0.2
+  },
+  {
+   "who": "N",
+   "text": "Food chains would collapse.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "And depending on how much material actually hit Earth, the planet could face an extinction-level catastrophe.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "Earth might survive.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "But the world we know probably wouldn't.",
+   "pause": 0.2
+  }
+ ]
+}

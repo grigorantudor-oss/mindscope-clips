@@ -1,0 +1,67 @@
+{
+ "voices": {
+  "N": {
+   "mix": {
+    "af_heart": 1.0
+   },
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  {
+   "who": "N",
+   "text": "You are alive to witness one of humanity's strangest endings.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "A giant laboratory, about the size of a football field, is floating above Earth.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "It's the International Space Station.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "For decades, astronauts have lived and worked inside it, orbiting our planet thousands of times.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "But one day, its mission will end.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "Its orbit will be lowered, and the station will begin its final journey back toward Earth.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "As it enters the atmosphere, the incredible heat will destroy most of its structure.",
+   "pause": 0.3
+  },
+  {
+   "who": "N",
+   "text": "Parts of it will break apart and burn like artificial shooting stars.",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "The remaining debris will be directed toward a remote ocean region.",
+   "pause": 0.4
+  },
+  {
+   "who": "N",
+   "text": "A place that once represented humanity reaching for the stars...",
+   "pause": 0.35
+  },
+  {
+   "who": "N",
+   "text": "Will eventually disappear into the sea.",
+   "pause": 0.2
+  }
+ ]
+}

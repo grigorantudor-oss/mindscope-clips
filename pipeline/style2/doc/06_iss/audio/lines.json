@@ -1,0 +1,82 @@
+{
+ "duration": 43.155,
+ "lines": [
+  {
+   "i": 1,
+   "who": "N",
+   "text": "You are alive to witness one of humanity's strangest endings.",
+   "start": 0.0,
+   "end": 3.414
+  },
+  {
+   "i": 2,
+   "who": "N",
+   "text": "A giant laboratory, about the size of a football field, is floating above Earth.",
+   "start": 3.814,
+   "end": 8.339
+  },
+  {
+   "i": 3,
+   "who": "N",
+   "text": "It's the International Space Station.",
+   "start": 8.639,
+   "end": 10.475
+  },
+  {
+   "i": 4,
+   "who": "N",
+   "text": "For decades, astronauts have lived and worked inside it, orbiting our planet thousands of times.",
+   "start": 10.825,
+   "end": 16.342
+  },
+  {
+   "i": 5,
+   "who": "N",
+   "text": "But one day, its mission will end.",
+   "start": 16.742,
+   "end": 18.581
+  },
+  {
+   "i": 6,
+   "who": "N",
+   "text": "Its orbit will be lowered, and the station will begin its final journey back toward Earth.",
+   "start": 18.981,
+   "end": 23.674
+  },
+  {
+   "i": 7,
+   "who": "N",
+   "text": "As it enters the atmosphere, the incredible heat will destroy most of its structure.",
+   "start": 24.024,
+   "end": 28.597
+  },
+  {
+   "i": 8,
+   "who": "N",
+   "text": "Parts of it will break apart and burn like artificial shooting stars.",
+   "start": 28.897,
+   "end": 32.663
+  },
+  {
+   "i": 9,
+   "who": "N",
+   "text": "The remaining debris will be directed toward a remote ocean region.",
+   "start": 33.013,
+   "end": 36.827
+  },
+  {
+   "i": 10,
+   "who": "N",
+   "text": "A place that once represented humanity reaching for the stars...",
+   "start": 37.227,
+   "end": 40.671
+  },
+  {
+   "i": 11,
+   "who": "N",
+   "text": "Will eventually disappear into the sea.",
+   "start": 41.021,
+   "end": 42.955
+  }
+ ]
+}
